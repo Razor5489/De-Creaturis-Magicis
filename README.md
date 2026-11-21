@@ -1,40 +1,25 @@
 # De Creaturis Magicis
 
-Manuale scolastico di **Cura delle Creature Magiche**, autore fittizio **Ambrose Thornwick**. Hogwarts, ambientazione 1890.
+Libro scolastico di Ambrose Thornwick, autore fittizio, per Hogwarts nel 1890.
 
-**116 pagine A4**, nello stile sfogliabile della collana. Sette annualità, quattro incontri per anno: due lezioni a settimana per due settimane. Ogni incontro comprende spiegazione, nozioni e attività con domanda e risposta ragionata.
+[Apri il libro](https://razor5489.github.io/De-Creaturis-Magicis/)
 
-## Percorso
+116 pagine, sette annualità e 28 lezioni. Due lezioni a settimana per due settimane per anno. Spiegazioni, nozioni, attività, domande e risposte di ripasso. Dodici lezioni sulle creature e sedici su metodo e custodia. Tema verde bosco e rame.
 
-| Anno | Contenuti |
-| --- | --- |
-| I | Osservazione; Puffola (Puffskein); Kneazle; Jobberknoll |
-| II | Recinti; Snaso (Niffler); Diricawl; Mooncalf |
-| III | Distanza; alimentazione; Fwooper; Ippogrifo |
-| IV | Primo supporto non invasivo; Unicorno; registri e trasporto; lavoro in coppia |
-| V | Fenice; tracce; tutela della rarità; ambienti adatti |
-| VI | Graphorn; grandi spazi e squadra; territorio; creatura ferita |
-| VII | Thestral; ricerca sul campo; piani di tutela; professione del magizoologo |
+## Programma della fonte
 
-Le dodici specie hanno una lezione dedicata. Il repertorio finale contiene strumenti, diario di campo, classificazioni, quattro tavole di atlante, etica e lessico. Le tavole rimandano alle pagine delle rispettive lezioni.
+Anni, ordine e titoli delle 28 lezioni seguono il [programma Francis Lake](https://francislake.altervista.org/NightfallRP_Cura_Creature_1890_Nomi_Corretti.php). I testi sono rielaborati per questa edizione. La denominazione «La puffola pigmea» viene conservata come titolo della fonte, senza trasferire automaticamente proprietà o classificazioni da altre varietà.
 
-## Ispirazione e verifiche
+| Anno | Lezioni |
+|---|---|
+| 1 | Il primo sguardo; La puffola pigmea; Lo Kneazle; Jobberknoll |
+| 2 | Preparare un recinto sicuro; Lo Snaso; Il Diricawl; Il Mooncalf |
+| 3 | Avvicinarsi senza spaventare; Alimentazione e arricchimento; Il Fwooper; L'Ippogrifo |
+| 4 | Pronto soccorso non invasivo; L'Unicorno; Registri, quarantena e trasporto; Lavorare in coppia con una creatura |
+| 5 | La Fenice; Piume, tracce e segni di presenza; Etica della rarità e del segreto; Progettare ambienti adatti |
+| 6 | Il Graphorn; Grandi recinti e sicurezza di squadra; Prendersi cura del territorio; Gestire una creatura ferita |
+| 7 | Il Thestral; Ricerca sul campo; Piani di tutela; Il mestiere del magizoologo |
 
-- [Manuale di Cura delle Creature Magiche, edizione 1890](https://francislake.altervista.org/NightfallRP_Cura_Creature_1890_Nomi_Corretti.php): ispirazione per l’ordine delle 28 lezioni e la selezione delle 12 specie. Testi, domande e casi del nuovo volume sono rielaborati autonomamente. Non sono ripubblicate immagini o lunghe sezioni del sito.
-- PDF fornito dall’utente: *Gli Animali Fantastici e Dove Trovarli – Newt Scamander*. Riferimento per i caratteri delle specie e la classificazione; la prefazione moderna e gli avvenimenti successivi al 1890 non vengono introdotti nella narrazione. Il PDF non è ripubblicato nel repository.
-- [Puffskein, enciclopedia ufficiale](https://www.harrypotter.com/fact-file/creatures/puffskein): verifica della distinzione fra Puffskein e Pygmy Puff. La voce iniziale viene normalizzata a **Puffola (Puffskein)**; la successiva varietà dei gemelli Weasley non viene retrodatata al 1890.
-- [Thestrals, testo di J. K. Rowling](https://www.harrypotter.com/writing-by-jk-rowling/thestrals): verifica della percezione legata all’esperienza e comprensione della morte. Non vengono ripresi gli esempi con personaggi successivi al 1890.
+## Aggiornamento
 
-Le attività sono didattiche, su tavola o sotto supervisione. Il testo distingue la conoscenza delle specie da licenze, gestione specialistica, trattamenti e insegnamenti delle altre materie. Non introduce incantesimi o abilità nuove. Il gruppo dei cavalli alati ha classificazioni variabili, che non vengono sostituite con un grado unico per ogni varietà.
-
-## File modificabili
-
-- `content.json`: programma, spiegazioni, nozioni, attività e risposte.
-- `build-book.py`: generatore completo delle pagine SVG, dei dati e dell’indice incorporato.
-- `pages/`: pagine statiche già pronte.
-- `reader-theme.css`: tema verde bosco e rame.
-- `reader.js`, `reader-refinements.js`, `single-page-turn.js`: lettore, ricerca, segnalibri e navigazione.
-
-Per rigenerare: Python 3 con `reportlab`, quindi `python3 build-book.py`. La lettura online non richiede compilazione. GitHub Pages pubblica la cartella principale del ramo `main`.
-
-Creato per NightFall da Razor. Progetto amatoriale non ufficiale.
+Modificare `content.json`, quindi eseguire `python build-book.py` (Python e ReportLab). Il generatore aggiorna pagine SVG e dati del lettore. GitHub Pages: main, radice. Ricerca, indice, segnalibri e modalità a una o due pagine inclusi.

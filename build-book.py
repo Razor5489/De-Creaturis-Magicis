@@ -148,7 +148,7 @@ p.box('Un numero non racconta tutto','Il grado non misura il valore di una speci
 p.paragraph('I cavalli alati comprendono varietà con classificazioni diverse. Una voce generale non va trasferita indistintamente a ogni varietà.',10,MUTED);add(p,'Le classificazioni');SECTIONS.append(['Classi',len(PAGES)-1])
 
 ATLAS=[
- ('Puffola · Puffskein',1,'XX','Piccola, tondeggiante e dal pelo crema; lingua lunga e ronzio sommesso.','Confrontare riposo, esplorazione e consumo del cibo. La docilità non richiede contatto continuo.'),
+ ('La puffola pigmea',1,'Voce del programma','Piccola creatura soffice trattata nella lezione del primo anno.','Confrontare riposo, esplorazione e consumo del cibo. La docilità non richiede contatto continuo.'),
  ('Kneazle',2,'XXX','Aspetto felino, grandi orecchie e coda da leone; intelligente e indipendente.','Preparare riparo e possibilità di ritirata. Non leggere ogni reazione come un giudizio su una persona.'),
  ('Jobberknoll',3,'XX','Uccellino azzurro a macchie, insettivoro e silenzioso durante la vita.','Usare attività e alimentazione come riscontri. La capacità sonora descritta alla morte non si provoca.'),
  ('Snaso · Niffler',5,'XXX','Creatura scura, scavatrice e attratta dagli oggetti luccicanti.','Preparare oggetti e accessi prima dell’incontro. Affettuosità e compatibilità con la casa sono questioni diverse.'),
@@ -176,9 +176,9 @@ p=Leaf('Lexicon','Le parole della cura','Un lessico da usare con precisione')
 for h,t in [('Habitat','L’insieme di condizioni e relazioni che sostiene la presenza di una specie.'),('Routine','Successione riconoscibile di attività e controlli, utile a rilevare cambiamenti.'),('Arricchimento','Opportunità adatte alla specie per cercare, esplorare e scegliere.'),('Segnale','Cambiamento da interpretare nel contesto, senza ricavarne automaticamente una causa.'),('Quarantena','Organizzazione dell’osservazione e della separazione secondo valutazione competente.'),('Tutela','Progetto di protezione con obiettivi, responsabilità e riscontri.'),('Competenza','Preparazione effettiva rispetto a un compito; distinta dalla sola lettura di una descrizione.')]:p.heading(h);p.paragraph(t,11,leading=16)
 add(p,'Lessico essenziale');SECTIONS.append(['Lessico',len(PAGES)-1])
 p=Leaf('Nota dell’edizione','I materiali e il percorso','Una rielaborazione per l’insegnamento')
-p.heading('Il programma');p.paragraph('La successione del corso segue un percorso di ventotto incontri, distribuiti in sette anni. Dodici creature sono trattate in lezioni dedicate; le altre unità sviluppano metodo, ambiente, organizzazione e responsabilità.',11)
-p.heading('I repertori naturalistici');p.paragraph('Le schede riuniscono caratteri riconoscibili, abitudini e capacità, distinguendoli dalle attività proposte in aula. Le classificazioni orientano la lettura e non sostituiscono una valutazione della situazione.',11)
-p.heading('Nomi e orizzonte');p.paragraph('Puffola indica qui il Puffskein ordinario. Snaso e Niffler designano la stessa specie; i nomi di consultazione sono affiancati dove utili. L’orizzonte narrativo è Hogwarts nel 1890: non si introducono personaggi o avvenimenti successivi.',11)
+p.heading('Il programma');p.paragraph('Le ventotto lezioni conservano anni e ordine del programma di Cura delle Creature Magiche pubblicato da Francis Lake. Ogni annualità comprende quattro incontri: due lezioni a settimana per due settimane. Dodici incontri sono dedicati alle creature e gli altri sviluppano metodo e custodia.',11)
+p.heading('I repertori naturalistici');p.paragraph('Il programma di partenza è consultabile su francislake.altervista.org, alla voce NightfallRP_Cura_Creature_1890_Nomi_Corretti.php. I testi sono rielaborati per questa edizione. Le schede distinguono caratteristiche delle creature e attività proposte in aula. Le classificazioni orientano la lettura e non sostituiscono una valutazione della situazione.',11)
+p.heading('Nomi e orizzonte');p.paragraph('I titoli mantengono le denominazioni del programma di riferimento, compresa «La puffola pigmea». Nomi simili non autorizzano a trasferire automaticamente proprietà e classificazioni fra varietà diverse. Snaso e Niffler sono affiancati per la consultazione. L’orizzonte narrativo è Hogwarts nel 1890: non si introducono personaggi o avvenimenti successivi.',11)
 p.heading('Attività originali');p.paragraph('I casi dichiarati immaginari e le proposte su tavola servono a discutere. Non costituiscono procedure di trattamento, nuovi poteri o autorizzazioni al possesso e alla gestione delle creature.',11)
 p.paragraph('Edizione di Ambrose Thornwick · Hogwarts · MDCCCXC',10,GOLD);add(p,'I materiali del volume');SECTIONS.append(['Fonti',len(PAGES)-1])
 p=Leaf('Finis','Prima comprendere.','Poi avvicinarsi.')
@@ -208,7 +208,7 @@ p.paragraph('L’atlante contiene quattro tavole. La ricerca permette di trovare
 replace_leaf(2,p)
 assert len(PAGES)==116,len(PAGES)
 assert len(DATA['lessons'])==28
-for item in PAGES:item['image']+='?v=20261121-creature1'
+for item in PAGES:item['image']+='?v=20261121-programma2'
 packed={'pages':PAGES,'chapters':CHAPTERS,'sections':SECTIONS}
 (ROOT/'book-data.json').write_text(json.dumps(packed,ensure_ascii=False,indent=2)+'\n')
 index=ROOT/'index.html';embedded=json.dumps(packed,ensure_ascii=False).replace('</','<\\/')
