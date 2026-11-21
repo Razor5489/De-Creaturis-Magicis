@@ -1,0 +1,1045 @@
+{
+  "title": "De Creaturis Magicis",
+  "author": "Ambrose Thornwick",
+  "setting": 1890,
+  "years": [
+    {
+      "name": "Il primo incontro",
+      "goal": "Osservare le creature comuni, riconoscerne i bisogni e costruire una routine rispettosa."
+    },
+    {
+      "name": "Ambienti e abitudini",
+      "goal": "Preparare spazi adatti a comportamenti differenti, senza confondere contenimento e benessere."
+    },
+    {
+      "name": "Il linguaggio della distanza",
+      "goal": "Comprendere avvicinamento, alimentazione e rischi delle capacità magiche."
+    },
+    {
+      "name": "La cura organizzata",
+      "goal": "Documentare, coordinare e riconoscere i limiti dell’intervento scolastico."
+    },
+    {
+      "name": "Rarità e responsabilità",
+      "goal": "Conoscere creature straordinarie senza ridurle alle proprietà dei loro materiali."
+    },
+    {
+      "name": "Territorio e grandi creature",
+      "goal": "Pianificare il lavoro di squadra e distinguere soccorso, osservazione e intervento specialistico."
+    },
+    {
+      "name": "Il giudizio del naturalista",
+      "goal": "Condurre osservazioni attendibili e trasformarle in progetti di tutela motivati."
+    }
+  ],
+  "lessons": [
+    {
+      "year": 1,
+      "meeting": 1,
+      "week": 1,
+      "title": "Osservare prima di agire",
+      "subtitle": "Dare un nome ai fatti, prima delle intenzioni",
+      "theory": [
+        "La cura comincia dall’osservazione. Prima di toccare una creatura occorre riconoscerne posizione, attività e possibilità di allontanarsi. Riposo, attenzione e immobilità da timore possono apparire simili: una sola postura non basta a stabilire come stia l’animale.",
+        "Una descrizione utile collega il comportamento al contesto. Annotare che una creatura si ritira quando arriva un gruppo è più preciso che definirla scontrosa. Luce, rumori, passaggi e presenza di altri animali possono spiegare un cambiamento senza attribuirgli subito una causa.",
+        "Il taccuino separa osservazioni, ipotesi e decisioni. Quando mancano dati, si scrive che cosa non è stato verificato. La prima abilità del custode è lasciare alla creatura lo spazio necessario perché l’osservazione non diventi essa stessa un disturbo."
+      ],
+      "notions": [
+        [
+          "Osservazione",
+          "Un comportamento registrato con luogo e momento può essere confrontato da un altro osservatore."
+        ],
+        [
+          "Interpretazione",
+          "Un’emozione attribuita è un’ipotesi da sostenere con più indizi, non un fatto immediatamente visibile."
+        ],
+        [
+          "Distanza",
+          "La distanza utile dipende dalla specie, dall’individuo e dalla situazione; si concorda prima dell’incontro."
+        ]
+      ],
+      "opening": "Una creatura che non si muove è necessariamente tranquilla?",
+      "steps": [
+        "Osservare una dimostrazione o una scena descritta dal docente senza intervenire.",
+        "Annotare due fatti e una possibile interpretazione, mantenendoli separati.",
+        "Confrontare le descrizioni e individuare quali informazioni manchino."
+      ],
+      "question": "Perché “si è allontanata al rumore del secchio” è più utile di “era cattiva”?",
+      "answer": "Perché descrive una sequenza verificabile. Il giudizio sul carattere non indica quale condizione abbia influenzato l’incontro.",
+      "source": "Princìpi di custodia · Elaborazione didattica del corso.",
+      "species": null
+    },
+    {
+      "year": 1,
+      "meeting": 2,
+      "week": 1,
+      "title": "La Puffola",
+      "subtitle": "Puffskein · Docilità e bisogni quotidiani",
+      "theory": [
+        "La Puffola, chiamata Puffskein nei repertori, è una creatura tondeggiante dal pelo morbido color crema. La lunga lingua sottile le permette di raggiungere piccoli resti di cibo. È nota per il ronzio sommesso che accompagna situazioni di soddisfazione.",
+        "La classificazione XX ne segnala la relativa facilità di gestione, non l’assenza di bisogni. La sua tendenza a cercare avanzi non autorizza a offrirle qualunque materiale. La lezione distingue la dieta descritta per la specie dal compito del custode di predisporre cibo adatto e uno spazio pulito.",
+        "Un riparo accessibile, materiali integri e tempi di quiete permettono di osservarne esplorazione e riposo. La docilità non rende necessario sollevarla continuamente. Si lascia che il contatto avvenga nelle condizioni preparate dal docente, senza trasformare la resistenza della creatura in una prova da sfruttare."
+      ],
+      "notions": [
+        [
+          "Riconoscimento",
+          "Forma sferica, pelo chiaro e lingua molto lunga sono caratteri utili da descrivere insieme."
+        ],
+        [
+          "Routine",
+          "Un’abitudine regolare permette di notare variazioni nell’appetito e nell’attività."
+        ],
+        [
+          "Un nome preciso",
+          "Questo volume usa Puffola per il Puffskein ordinario, distinguendolo da denominazioni di varietà differenti."
+        ]
+      ],
+      "opening": "Un animale docile ha sempre voglia di essere preso in braccio?",
+      "steps": [
+        "Disegnare un piccolo ambiente con riparo, acqua e zona di esplorazione.",
+        "Indicare due oggetti inadatti al suo interno e motivarne la rimozione.",
+        "Osservare o descrivere una routine senza forzare il contatto."
+      ],
+      "question": "Essere facile da accudire significa poter trascurare ambiente e riposo?",
+      "answer": "No. La facilità relativa di gestione non sostituisce bisogni, pulizia e osservazione regolare.",
+      "source": "Repertorio naturalistico, voce Puffskein.",
+      "species": "Puffskein"
+    },
+    {
+      "year": 1,
+      "meeting": 3,
+      "week": 2,
+      "title": "Lo Kneazle",
+      "subtitle": "Intelligenza felina e spazio personale",
+      "theory": [
+        "Lo Kneazle ricorda un gatto, ma presenta grandi orecchie e una coda simile a quella di un leone. Il mantello può essere maculato o screziato. È intelligente e indipendente: la familiarità dell’aspetto non permette di trattarlo come un gatto qualsiasi.",
+        "Il repertorio gli attribuisce capacità di riconoscere persone sospette e di ricondurre a casa il proprio compagno. Queste qualità non fanno di ogni sua reazione una prova sul carattere di qualcuno. Anche spazio, rumore e incontri precedenti devono essere considerati.",
+        "La classificazione XXX e i requisiti di custodia richiamano una responsabilità maggiore. La fiducia si costruisce con una presenza prevedibile e la possibilità di sottrarsi al contatto. La lezione lavora su osservazione e preparazione dell’ambiente, non su prove di obbedienza."
+      ],
+      "notions": [
+        [
+          "Aspetto e identità",
+          "La somiglianza con un animale comune non annulla caratteristiche e necessità della specie magica."
+        ],
+        [
+          "Scelta del contatto",
+          "Una via di ritirata e un riparo aiutano a evitare un’interazione imposta."
+        ],
+        [
+          "Licenze",
+          "Il repertorio segnala requisiti di possesso: una conoscenza scolastica non costituisce un’autorizzazione."
+        ]
+      ],
+      "opening": "Se uno Kneazle evita una persona, possiamo già spiegare il motivo?",
+      "steps": [
+        "Descrivere orecchie, coda e postura in una tavola di studio.",
+        "Preparare due possibili spiegazioni per un allontanamento.",
+        "Indicare quali osservazioni aggiuntive permetterebbero di confrontarle."
+      ],
+      "question": "L’intelligenza di una creatura elimina il bisogno di un ambiente adatto?",
+      "answer": "No. Comprendere e ricordare gli incontri non rende superflui spazio, riparo e prevedibilità.",
+      "source": "Repertorio naturalistico, voce Kneazle.",
+      "species": "Kneazle"
+    },
+    {
+      "year": 1,
+      "meeting": 4,
+      "week": 2,
+      "title": "Il Jobberknoll",
+      "subtitle": "Un uccello silenzioso non è un uccello assente",
+      "theory": [
+        "Il Jobberknoll è un piccolo uccello azzurro a macchie, presente nell’Europa settentrionale e in America. Si nutre di piccoli insetti. Il suo silenzio durante la vita costituisce un carattere della specie, non un segnale di malessere da solo sufficiente.",
+        "Il repertorio descrive alla morte una restituzione dei suoni ascoltati, in ordine inverso. Questa proprietà viene studiata come nozione naturalistica. Non è un fenomeno da provocare né una dimostrazione da esigere da un animale vivo.",
+        "Il confronto con altre specie insegna a non usare un indicatore universale di benessere. Per il Jobberknoll si osservano attività, alimentazione e uso dei posatoi. Le proprietà delle piume appartengono anche allo studio delle pozioni, ma non giustificano un prelievo indiscriminato."
+      ],
+      "notions": [
+        [
+          "Silenzio naturale",
+          "Un’aspettativa umana sul canto può portare a interpretare male un comportamento normale."
+        ],
+        [
+          "Alimentazione",
+          "La dieta insettivora richiede un confronto con i bisogni della specie, non con quelli di tutti gli uccelli."
+        ],
+        [
+          "Materiali e cura",
+          "L’interesse per una piuma non deve sostituire l’attenzione all’animale che la produce."
+        ]
+      ],
+      "opening": "Come descrivereste un uccello del quale non potete usare il canto come indicatore?",
+      "steps": [
+        "Compilare una scheda con movimenti, posatoi e alimentazione osservabile.",
+        "Confrontarla con una scheda basata soltanto sui suoni.",
+        "Raccogliere il ripasso del primo anno: osservare, distinguere la specie e rispettare i tempi."
+      ],
+      "question": "Il silenzio dimostra necessariamente che un uccello stia male?",
+      "answer": "No. Occorre conoscere il comportamento normale della specie e confrontare più indicatori.",
+      "source": "Repertorio naturalistico, voce Jobberknoll.",
+      "species": "Jobberknoll"
+    },
+    {
+      "year": 2,
+      "meeting": 1,
+      "week": 1,
+      "title": "Progettare un ambiente",
+      "subtitle": "Il recinto come insieme di funzioni",
+      "theory": [
+        "Un recinto non è soltanto una barriera. Comprende zone di riposo, alimentazione, movimento e accesso per chi accudisce. Deve permettere i comportamenti compatibili con la specie e ridurre gli incontri che generano disturbo.",
+        "Prima dei materiali si definiscono le necessità. Un animale che scava, un uccello e una creatura capace di scomparire pongono problemi diversi. Non si presume che la stessa rete, altezza o chiusura funzioni per tutti.",
+        "La manutenzione fa parte del progetto: pulire una zona senza attraversare il riparo, verificare gli accessi e distinguere il passaggio dei visitatori da quello dei custodi. La sicurezza non si giudica soltanto nel momento in cui il recinto è vuoto."
+      ],
+      "notions": [
+        [
+          "Funzioni",
+          "Ogni area deve rispondere a un bisogno riconoscibile."
+        ],
+        [
+          "Accessi",
+          "Un ingresso comodo per i visitatori può essere inadatto al lavoro del custode."
+        ],
+        [
+          "Manutenzione",
+          "Una struttura difficile da controllare può accumulare problemi nascosti."
+        ]
+      ],
+      "opening": "Un recinto che impedisce la fuga è automaticamente un buon ambiente?",
+      "steps": [
+        "Disegnare una struttura per una specie già studiata.",
+        "Segnare percorso del custode, riparo e punti da controllare.",
+        "Individuare un conflitto tra osservazione dei visitatori e quiete della creatura."
+      ],
+      "question": "Perché contenimento e benessere non sono sinonimi?",
+      "answer": "Perché impedire l’uscita non garantisce riposo, movimento, alimentazione e possibilità di sottrarsi al disturbo.",
+      "source": "Princìpi di custodia · Elaborazione didattica del corso.",
+      "species": null
+    },
+    {
+      "year": 2,
+      "meeting": 2,
+      "week": 1,
+      "title": "Lo Snaso",
+      "subtitle": "Niffler · La ricerca di ciò che luccica",
+      "theory": [
+        "Lo Snaso è una creatura scura dal muso allungato e dalle abitudini sotterranee. La sua attrazione per gli oggetti brillanti guida molte delle sue esplorazioni. Non va interpretata come una colpa morale né confusa con un bisogno di alimentarsi di metalli.",
+        "Il repertorio ricorda il suo impiego nella ricerca di tesori e segnala che può danneggiare oggetti e ambienti domestici. La relativa affettuosità non risolve quindi il problema della sistemazione. Materiali, accessi e oggetti esposti devono essere preparati prima dell’incontro.",
+        "Con uno Snaso si studia la prevenzione: togliere oggetti personali dalla zona di lavoro e prevedere un’attività di esplorazione autorizzata. La dimostrazione non consiste nell’inseguire la creatura tra i banchi. Il custode modifica le condizioni che renderebbero probabile il disordine."
+      ],
+      "notions": [
+        [
+          "Comportamento caratteristico",
+          "L’interesse per il luccichio è un dato della specie, non un motivo per punirla."
+        ],
+        [
+          "Habitat",
+          "Scavare ed esplorare richiedono una sistemazione diversa da una stanza piena di oggetti."
+        ],
+        [
+          "Preparazione",
+          "L’ordine dei materiali precede la presenza dell’animale."
+        ]
+      ],
+      "opening": "Se conosciamo già ciò che attrae uno Snaso, quale errore possiamo prevenire?",
+      "steps": [
+        "Esaminare un banco immaginario con monete, fibbie e strumenti.",
+        "Separare ciò che serve alla dimostrazione da ciò che va riposto.",
+        "Progettare un’esplorazione guidata senza gare di inseguimento."
+      ],
+      "question": "Un animale affettuoso è necessariamente adatto a essere lasciato libero in casa?",
+      "answer": "No. Il comportamento verso le persone e le conseguenze sull’ambiente sono aspetti differenti.",
+      "source": "Repertorio naturalistico, voce Snaso (Niffler).",
+      "species": "Snaso (Niffler)"
+    },
+    {
+      "year": 2,
+      "meeting": 3,
+      "week": 2,
+      "title": "Il Diricawl",
+      "subtitle": "Scomparire come risposta al pericolo",
+      "theory": [
+        "Il Diricawl è un uccello originario di Mauritius, robusto e incapace di volare. La difesa più caratteristica consiste nello scomparire e ricomparire altrove, anziché affidarsi al volo.",
+        "Un’osservazione mal preparata può quindi interrompersi senza che l’animale lasci il luogo attraverso un passaggio visibile. Questa capacità non dimostra docilità né invita a provocare la fuga. La posizione degli osservatori e la quiete dell’ambiente restano importanti.",
+        "Nel confronto con una specie comune si impara che una barriera fisica non risolve necessariamente ogni problema di custodia. Le condizioni effettive di gestione vengono stabilite da persone competenti. La lezione scolastica riguarda riconoscimento, registrazione e scelta di non forzare l’incontro."
+      ],
+      "notions": [
+        [
+          "Riconoscimento",
+          "L’incapacità di volare non implica incapacità di sottrarsi rapidamente a un disturbo."
+        ],
+        [
+          "Difesa",
+          "Una capacità straordinaria può servire a evitare il contatto, non a cercarlo."
+        ],
+        [
+          "Registrazione",
+          "Si annota l’ultima posizione osservata senza inventare la destinazione."
+        ]
+      ],
+      "opening": "Che cosa cambierebbe nel progetto di un recinto se la creatura non dipendesse dalle sole uscite fisiche?",
+      "steps": [
+        "Confrontare un recinto ordinario con i problemi posti dal Diricawl.",
+        "Descrivere una scomparsa distinguendo ciò che è stato visto dalle ipotesi.",
+        "Indicare quali dettagli il docente dovrebbe chiarire prima di una dimostrazione."
+      ],
+      "question": "Una creatura scomparsa deve essere dichiarata fuggita attraverso una breccia?",
+      "answer": "No. La ricostruzione deve considerare le capacità della specie e i limiti dell’osservazione.",
+      "source": "Repertorio naturalistico, voce Diricawl.",
+      "species": "Diricawl"
+    },
+    {
+      "year": 2,
+      "meeting": 4,
+      "week": 2,
+      "title": "Il Mooncalf",
+      "subtitle": "Ritmi notturni e osservazione discreta",
+      "theory": [
+        "Il Mooncalf ha corpo chiaro, occhi sporgenti e piedi larghi. È schivo e viene osservato fuori dalla tana nelle notti di luna piena. I movimenti collettivi descritti nei repertori sono parte del suo interesse naturalistico.",
+        "L’osservazione richiede di rispettare orario e distanza: non si trasforma il ritmo della creatura per comodità della classe. Una mancata comparsa può avere più spiegazioni e non dimostra che il luogo sia privo di animali.",
+        "Il materiale lasciato dalla specie ha anche un interesse per la coltivazione magica. La cura del territorio viene prima della raccolta: non si attraversa o disturba un’area frequentata soltanto per ottenere una risorsa. Gli allievi lavorano su registri e progetti di osservazione autorizzati."
+      ],
+      "notions": [
+        [
+          "Ritmo",
+          "L’orario umano non è la misura universale delle attività delle creature."
+        ],
+        [
+          "Tracce",
+          "Un segno di presenza richiede luogo, condizioni e possibilità di confronto."
+        ],
+        [
+          "Risorse",
+          "Un’utilità agricola non equivale a un permesso di prelievo."
+        ]
+      ],
+      "opening": "È corretto giudicare inattiva una creatura notturna soltanto perché di giorno non si mostra?",
+      "steps": [
+        "Preparare una scheda con fase lunare, ora e condizioni del luogo.",
+        "Proporre un punto di osservazione che lasci libera l’area frequentata.",
+        "Riprendere recinto, Snaso e Diricawl per confrontare tre necessità differenti."
+      ],
+      "question": "Se non vediamo un Mooncalf, possiamo escluderne la presenza?",
+      "answer": "No. Ritmo, riparo e condizioni dell’osservazione possono limitarne la visibilità.",
+      "source": "Repertorio naturalistico, voce Mooncalf.",
+      "species": "Mooncalf"
+    },
+    {
+      "year": 3,
+      "meeting": 1,
+      "week": 1,
+      "title": "Chiedere spazio",
+      "subtitle": "La distanza come parte dell’incontro",
+      "theory": [
+        "Avvicinarsi non significa avanzare fino a ottenere una reazione. Prima si osserva se la creatura interrompe un’attività, si ritira o orienta l’attenzione verso il gruppo. Il confronto va fatto con il comportamento abituale della specie e dell’individuo.",
+        "Rumori, oggetti portati in mano e presenza di più persone possono cambiare l’incontro. Un custode prevedibile prepara i movimenti e mantiene gli accessi liberi. Se l’animale arretra, colmare subito la distanza può togliere valore alla sua possibilità di ritirarsi.",
+        "Non esiste un saluto valido per tutte le creature. Il corso distingue i princìpi generali dalle procedure specifiche che saranno mostrate dal docente. Fermarsi prima del contatto può essere il risultato corretto di una buona osservazione."
+      ],
+      "notions": [
+        [
+          "Prevedibilità",
+          "Movimenti preparati riducono cambiamenti bruschi della situazione."
+        ],
+        [
+          "Segnale e contesto",
+          "Un singolo gesto non va interpretato separatamente dall’ambiente."
+        ],
+        [
+          "Interruzione",
+          "Sospendere l’avvicinamento non equivale a fallire la lezione."
+        ]
+      ],
+      "opening": "Se l’animale si ritira, che cosa accade se noi avanziamo della stessa distanza?",
+      "steps": [
+        "Distribuire i ruoli di osservatore, custode e registratore in una scena senza animali.",
+        "Segnare una zona di quiete e un limite per il gruppo.",
+        "Decidere in anticipo quale cambiamento richieda di fermarsi."
+      ],
+      "question": "Perché una dimostrazione può riuscire anche senza toccare la creatura?",
+      "answer": "Perché il suo obiettivo può essere comprendere i limiti dell’avvicinamento e conservare condizioni adatte all’animale.",
+      "source": "Princìpi di custodia · Elaborazione didattica del corso.",
+      "species": null
+    },
+    {
+      "year": 3,
+      "meeting": 2,
+      "week": 1,
+      "title": "Nutrire e stimolare",
+      "subtitle": "Dieta, ricerca e arricchimento dell’ambiente",
+      "theory": [
+        "Conoscere ciò di cui una specie si nutre è diverso dall’indovinare la sua dieta dall’aspetto. Il Jobberknoll e la Fenice sono entrambi uccelli, ma i repertori ne descrivono alimentazioni differenti. Quantità, conservazione e gestione concreta vengono stabilite dal custode competente.",
+        "L’arricchimento offre possibilità di esplorare, cercare o scegliere compatibili con i comportamenti della creatura. Non serve soltanto a intrattenere chi osserva. Un oggetto nuovo può anche generare evitamento, perciò la sua introduzione richiede riscontro.",
+        "Il registro collega cibo offerto, consumo osservato e condizioni della giornata. Una ciotola vuota non prova da sola che l’animale abbia mangiato: altre creature o uno spostamento possono spiegare il risultato. La continuità permette confronti più utili di una sola impressione."
+      ],
+      "notions": [
+        [
+          "Dieta",
+          "La parentela nell’aspetto non rende identiche le necessità alimentari."
+        ],
+        [
+          "Arricchimento",
+          "Introduce opportunità adatte alla specie, con possibilità di scelta e ritiro."
+        ],
+        [
+          "Verifica",
+          "Il materiale offerto e quello effettivamente consumato sono dati distinti."
+        ]
+      ],
+      "opening": "Un’attività interessante per i visitatori è necessariamente utile alla creatura?",
+      "steps": [
+        "Scegliere una specie studiata e proporre un’attività compatibile con le sue abitudini.",
+        "Indicare un possibile segnale di utilizzo e uno di evitamento.",
+        "Compilare una riga di registro distinguendo offerta, consumo e dubbi."
+      ],
+      "question": "Perché non basta copiare la dieta di una creatura simile?",
+      "answer": "Perché bisogni e abitudini devono essere ricostruiti per la specie e l’individuo, non dedotti da una somiglianza esterna.",
+      "source": "Princìpi di custodia · Elaborazione didattica del corso.",
+      "species": null
+    },
+    {
+      "year": 3,
+      "meeting": 3,
+      "week": 2,
+      "title": "Il Fwooper",
+      "subtitle": "Piumaggio vistoso e rischio sonoro",
+      "theory": [
+        "Il Fwooper è un uccello africano dal piumaggio vivace. L’interesse per il suo aspetto non deve far dimenticare la caratteristica più delicata: l’ascolto del canto può compromettere gravemente chi vi è esposto.",
+        "Il repertorio associa la custodia a licenza e a un controllo magico del suono mantenuto da persone competenti. Queste condizioni appartengono alla gestione specialistica. La lezione non insegna una nuova formula di Incantesimi e non propone un ascolto diretto per verificare il pericolo.",
+        "Si lavora su descrizioni, tavole e verifica delle condizioni predisposte dal docente. Il caso chiarisce che una protezione è parte di un’organizzazione: la sua presenza non autorizza gli studenti a modificare autonomamente la gestione della creatura."
+      ],
+      "notions": [
+        [
+          "Rischio non visibile",
+          "Un animale può apparire calmo e presentare comunque un pericolo legato alle sue capacità."
+        ],
+        [
+          "Custodia specialistica",
+          "Il requisito di un controllo competente non viene sostituito dall’interesse dello studente."
+        ],
+        [
+          "Conoscenza e permesso",
+          "Riconoscere una misura protettiva non equivale a saperla mantenere."
+        ]
+      ],
+      "opening": "Perché il canto di un uccello non è sempre un’esperienza innocua?",
+      "steps": [
+        "Individuare in una scheda preparata i controlli di competenza del docente.",
+        "Separare osservazione del piumaggio ed esposizione al suono.",
+        "Preparare un caso teorico nel quale la dimostrazione debba essere rinviata."
+      ],
+      "question": "Bisogna ascoltare il canto per dimostrare di conoscere il Fwooper?",
+      "answer": "No. La conoscenza del rischio permette proprio di evitare un’esposizione inutile.",
+      "source": "Repertorio naturalistico, voce Fwooper.",
+      "species": "Fwooper"
+    },
+    {
+      "year": 3,
+      "meeting": 4,
+      "week": 2,
+      "title": "L’Ippogrifo",
+      "subtitle": "Il rispetto non è un gesto meccanico",
+      "theory": [
+        "L’Ippogrifo unisce caratteri equini e aviarî: corpo da cavallo, capo, becco e arti anteriori da grande aquila. Il repertorio lo classifica XXX e ne affida la gestione a persone preparate.",
+        "Il contatto visivo e l’inchino appartengono alla descrizione del suo avvicinamento. La risposta della creatura deve essere attesa e valutata: ripetere un gesto non garantisce che ogni individuo e ogni situazione siano pronti al contatto. La presenza del docente resta parte della dimostrazione.",
+        "È una specie che si nutre anche di insetti e piccoli animali; il suo nido e le fasi di crescita richiedono spazio e attenzione. Il corso tratta cura e riconoscimento, senza trasformare l’incontro in una prova di volo o di coraggio personale."
+      ],
+      "notions": [
+        [
+          "Struttura",
+          "La descrizione deve considerare insieme parti aviarie ed equine."
+        ],
+        [
+          "Risposta",
+          "Un avvicinamento prevede anche la possibilità di non procedere."
+        ],
+        [
+          "Competenza",
+          "Un gesto appreso non sostituisce la gestione dell’incontro da parte dell’esperto."
+        ]
+      ],
+      "opening": "Eseguire correttamente un saluto basta se la creatura non ricambia?",
+      "steps": [
+        "Ricostruire su tavola la sequenza di un avvicinamento guidato.",
+        "Indicare il punto nel quale attendere il riscontro del docente.",
+        "Confrontare l’incontro con il Fwooper: capacità diverse richiedono controlli diversi."
+      ],
+      "question": "Il mancato contatto può costituire una decisione corretta?",
+      "answer": "Sì. Il rispetto comprende riconoscere quando le condizioni non permettono di avanzare.",
+      "source": "Repertorio naturalistico, voce Ippogrifo (Hippogriff).",
+      "species": "Ippogrifo (Hippogriff)"
+    },
+    {
+      "year": 4,
+      "meeting": 1,
+      "week": 1,
+      "title": "Quando qualcosa non va",
+      "subtitle": "Osservazione e primo supporto non invasivo",
+      "theory": [
+        "Una creatura che cambia postura, alimentazione o attività richiede attenzione, ma lo studente non deve trasformare ogni variazione in una diagnosi. Si confrontano condizioni abituali, eventi recenti e possibili fonti di disturbo.",
+        "Il primo compito è avvisare il docente e rendere chiara la scena. Non si somministrano preparati, non si tentano incantesimi curativi e non si manipola un animale per ottenere una reazione. La competenza specialistica riguarda sia la creatura sia le conseguenze dell’intervento.",
+        "Una comunicazione utile specifica specie, luogo, momento e cambiamento osservato. Il gruppo può ridurre il proprio disturbo e mantenere ordinati gli accessi seguendo le indicazioni ricevute. Questo supporto è distinto dal trattamento della lesione."
+      ],
+      "notions": [
+        [
+          "Segnalazione",
+          "Riferisce dati e sequenze senza attribuire già una causa certa."
+        ],
+        [
+          "Supporto",
+          "Organizzare lo spazio è diverso dal curare una lesione."
+        ],
+        [
+          "Competenza",
+          "Una conoscenza generale delle creature non autorizza interventi medici."
+        ]
+      ],
+      "opening": "Quali informazioni servono a un esperto che non era presente?",
+      "steps": [
+        "Leggere un caso immaginario con un cambiamento improvviso di comportamento.",
+        "Preparare un messaggio con fatti, luogo e momento.",
+        "Separare i compiti degli osservatori dalle decisioni del docente competente."
+      ],
+      "question": "Perché evitare una diagnosi affrettata non significa ignorare il problema?",
+      "answer": "Perché si può segnalare tempestivamente una variazione senza inventarne la causa e senza aggiungere un intervento inadeguato.",
+      "source": "Princìpi di custodia · Elaborazione didattica del corso.",
+      "species": null
+    },
+    {
+      "year": 4,
+      "meeting": 2,
+      "week": 1,
+      "title": "L’Unicorno",
+      "subtitle": "Età, diffidenza e rispetto della distanza",
+      "theory": [
+        "L’Unicorno vive nelle foreste dell’Europa settentrionale. Gli adulti presentano un manto bianco e un solo corno; il repertorio descrive puledri dorati e una fase argentea prima della maturità. La colorazione deve quindi essere letta insieme all’età.",
+        "È una creatura veloce e generalmente restia al contatto umano. La preferenza descritta per alcuni tipi di avvicinamento non rende uniforme il comportamento di ogni individuo. La dimostrazione si prepara senza accerchiamento e senza inseguimento.",
+        "Pelo, corno e sangue sono associati a proprietà magiche. La lezione li studia come nozioni, non come un elenco di materiali da ottenere. L’animale non perde le proprie necessità perché una sua parte interessa a un’altra disciplina."
+      ],
+      "notions": [
+        [
+          "Crescita",
+          "Il colore del manto può indicare una fase vitale, non una specie differente."
+        ],
+        [
+          "Classificazione",
+          "Il grado XXXX richiede conoscenza specialistica e non va letto come semplice cattiveria."
+        ],
+        [
+          "Prelievo",
+          "Il valore di un materiale non costituisce autorizzazione a raccoglierlo o procurarlo."
+        ]
+      ],
+      "opening": "Una creatura molto celebrata può avere bisogno soprattutto di essere lasciata in quiete?",
+      "steps": [
+        "Confrontare tre descrizioni di manto nelle diverse età.",
+        "Preparare un punto di osservazione che non chiuda la via di ritirata.",
+        "Distinguere riconoscimento di una proprietà e decisione sulla raccolta di materiali."
+      ],
+      "question": "Il colore dorato di un giovane esclude che si tratti di un Unicorno?",
+      "answer": "No. Il repertorio descrive cambiamenti del manto durante la crescita.",
+      "source": "Repertorio naturalistico, voce Unicorno (Unicorn).",
+      "species": "Unicorno (Unicorn)"
+    },
+    {
+      "year": 4,
+      "meeting": 3,
+      "week": 2,
+      "title": "Il registro di custodia",
+      "subtitle": "Quarantena, spostamenti e passaggi di consegne",
+      "theory": [
+        "La cura può coinvolgere persone che lavorano in momenti diversi. Il registro conserva informazioni su alimentazione, attività, interventi e cambiamenti dell’ambiente. Un passaggio di consegne deve rendere riconoscibile anche ciò che non è stato verificato.",
+        "L’osservazione separata di un nuovo arrivo richiede un’organizzazione stabilita dall’esperto. Specie, condizioni e contatti precedenti influenzano le decisioni: non si inventa un numero di giorni valido per ogni creatura.",
+        "Il trasporto comprende destinazione, percorso, responsabilità e necessità dell’animale. Lo studente può confrontare un piano e individuarne le lacune. Preparare un contenitore non equivale ad avere il permesso o la competenza per spostare una specie."
+      ],
+      "notions": [
+        [
+          "Consegna",
+          "Deve permettere a un’altra persona di capire che cosa sia stato fatto e che cosa resti da controllare."
+        ],
+        [
+          "Quarantena",
+          "È una misura gestita secondo indicazioni specifiche, non una durata universale scelta dagli studenti."
+        ],
+        [
+          "Trasporto",
+          "Le esigenze dipendono dalla specie e dalla situazione del singolo animale."
+        ]
+      ],
+      "opening": "Chi subentra a un custode può lavorare bene con la sola frase “tutto normale”?",
+      "steps": [
+        "Compilare una scheda con identificazione, osservazioni e compiti ancora aperti.",
+        "Leggere un piano di spostamento immaginario e individuare un’informazione mancante.",
+        "Separare la pianificazione scolastica dall’esecuzione autorizzata."
+      ],
+      "question": "Perché una durata unica di osservazione separata non basta per tutte le creature?",
+      "answer": "Perché condizioni, specie e storia dei contatti richiedono valutazione specifica.",
+      "source": "Princìpi di custodia · Elaborazione didattica del corso.",
+      "species": null
+    },
+    {
+      "year": 4,
+      "meeting": 4,
+      "week": 2,
+      "title": "Due custodi, un compito",
+      "subtitle": "Comunicazioni semplici e responsabilità riconoscibili",
+      "theory": [
+        "Lavorare in coppia non significa avvicinarsi in due contemporaneamente. Un custode può seguire la creatura mentre l’altro tiene il registro e osserva le condizioni del gruppo. I ruoli vengono stabiliti prima di iniziare.",
+        "Un segnale concordato deve avere un significato chiaro: attendere, fermarsi o chiedere il docente. Più voci che impartiscono indicazioni diverse possono rendere confusa una situazione già delicata.",
+        "Al termine si confrontano ciò che ciascuno ha osservato e le decisioni prese. Le differenze non servono a eleggere il miglior osservatore, ma a migliorare la ricostruzione. L’affidabilità comprende la capacità di riferire anche il proprio dubbio."
+      ],
+      "notions": [
+        [
+          "Ruoli",
+          "Separare osservazione, registrazione e comunicazione riduce sovrapposizioni."
+        ],
+        [
+          "Segnali",
+          "Una parola breve deve corrispondere a una decisione già concordata."
+        ],
+        [
+          "Bilancio",
+          "Il confronto finale distingue fatti comuni, differenze e questioni aperte."
+        ]
+      ],
+      "opening": "Due persone che vogliono entrambe guidare l’incontro rendono il lavoro più ordinato?",
+      "steps": [
+        "Simulare un controllo del recinto senza animali, assegnando due ruoli.",
+        "Inserire un cambiamento del quale solo l’osservatore si accorga.",
+        "Concludere con una consegna scritta e il ripasso del quarto anno."
+      ],
+      "question": "Perché un buon lavoro di squadra comincia prima dell’arrivo della creatura?",
+      "answer": "Perché ruoli, segnali e limiti devono essere chiari prima che sia necessario usarli.",
+      "source": "Princìpi di custodia · Elaborazione didattica del corso.",
+      "species": null
+    },
+    {
+      "year": 5,
+      "meeting": 1,
+      "week": 1,
+      "title": "La Fenice",
+      "subtitle": "Un ciclo vitale straordinario",
+      "theory": [
+        "La Fenice è un uccello scarlatto con coda, becco e artigli dorati. Nei repertori è associata a regioni montuose di Egitto, India e Cina e a una dieta vegetale.",
+        "La rigenerazione attraverso il fuoco fa parte del suo ciclo: la creatura risorge dalle ceneri come pulcino. Conoscere questo fenomeno non autorizza a provocarlo. Una condizione propria di una specie non diventa una procedura applicabile ad altri animali.",
+        "Canto, lacrime e capacità di apparire altrove contribuiscono al suo carattere straordinario. La classificazione XXXX richiama una conoscenza specialistica, pur in presenza di un temperamento descritto come gentile. Il corso distingue ammirazione, cura e uso di materiali magici."
+      ],
+      "notions": [
+        [
+          "Ciclo",
+          "Una trasformazione naturale della specie si studia senza cercare di accelerarla."
+        ],
+        [
+          "Proprietà",
+          "Le nozioni sulle lacrime non costituiscono una lezione di cura medica."
+        ],
+        [
+          "Specializzazione",
+          "Gentilezza e semplicità di gestione non sono sinonimi."
+        ]
+      ],
+      "opening": "Una capacità straordinaria di rigenerazione elimina la responsabilità di chi accudisce?",
+      "steps": [
+        "Distinguere su scheda aspetto, alimentazione e ciclo vitale.",
+        "Indicare una domanda alla quale risponda il repertorio e una riservata al custode esperto.",
+        "Confrontare la dieta con quella del Jobberknoll, evitando generalizzazioni sugli uccelli."
+      ],
+      "question": "La Fenice permette di trattare come innocuo il fuoco per qualunque creatura?",
+      "answer": "No. Una capacità specifica non si trasferisce ad altre specie.",
+      "source": "Repertorio naturalistico, voce Fenice (Phoenix).",
+      "species": "Fenice (Phoenix)"
+    },
+    {
+      "year": 5,
+      "meeting": 2,
+      "week": 1,
+      "title": "Leggere i segni di presenza",
+      "subtitle": "Piume, impronte e materiali lasciati",
+      "theory": [
+        "Una piuma o un’impronta possono indicare una presenza senza identificarla con certezza. Vento, acqua, passaggi precedenti e altri animali possono spostare o modificare un segno.",
+        "Il rilievo comincia dal luogo: posizione, condizioni del terreno e relazione con altre tracce. Un disegno misurato conserva informazioni prima di qualunque raccolta. Prelevare non è sempre necessario e può eliminare un indizio utile al confronto.",
+        "Il naturalista segnala anche i limiti. Una traccia descritta con precisione ma lasciata senza nome può valere più di una rara attribuzione priva di riscontri. Si confrontano forme e contesto senza promettere che un solo frammento riveli l’intera storia."
+      ],
+      "notions": [
+        [
+          "Provenienza",
+          "Il luogo del ritrovamento e il luogo d’origine possono non coincidere."
+        ],
+        [
+          "Documentazione",
+          "Uno schizzo con riferimenti è più controllabile di un aggettivo generico."
+        ],
+        [
+          "Raccolta",
+          "Un materiale apparentemente abbandonato resta soggetto alle regole del luogo."
+        ]
+      ],
+      "opening": "Trovare una piuma in un prato dimostra che l’uccello vi abbia appena sostato?",
+      "steps": [
+        "Esaminare una traccia fittizia su tavola o un materiale autorizzato.",
+        "Annotare forma, posizione e due spiegazioni possibili.",
+        "Indicare quale ulteriore riscontro potrebbe aiutare l’identificazione."
+      ],
+      "question": "Perché lasciare incerta un’attribuzione può essere una scelta accurata?",
+      "answer": "Perché evita di trasformare un indizio limitato in una certezza non sostenuta.",
+      "source": "Princìpi di custodia · Elaborazione didattica del corso.",
+      "species": null
+    },
+    {
+      "year": 5,
+      "meeting": 3,
+      "week": 2,
+      "title": "La rarità non è un trofeo",
+      "subtitle": "Tutela, discrezione e curiosità",
+      "theory": [
+        "Una creatura rara può attirare visite, raccolte e richieste di possesso. La comunicazione della sua presenza ha conseguenze sul luogo e sull’animale. Il naturalista valuta quali informazioni debbano raggiungere il custode competente senza trasformarle in un invito all’affollamento.",
+        "L’interesse per una specie non costituisce diritto di avvicinamento. Il segreto del mondo magico aggiunge un problema organizzativo, ma non rende irrilevanti l’habitat e il benessere.",
+        "Un progetto di tutela deve precisare ciò che intende proteggere: sito, riproduzione, quiete o continuità delle osservazioni. Nascondere ogni informazione indiscriminatamente può impedire anche gli interventi utili; occorre riconoscere i destinatari e lo scopo della comunicazione."
+      ],
+      "notions": [
+        [
+          "Rarità",
+          "Non misura il valore morale di una creatura e non autorizza il possesso."
+        ],
+        [
+          "Comunicazione",
+          "Destinatario e dettaglio della notizia cambiano le conseguenze della divulgazione."
+        ],
+        [
+          "Tutela",
+          "Richiede un obiettivo verificabile e responsabilità individuate."
+        ]
+      ],
+      "opening": "Una scoperta interessante deve essere raccontata nello stesso modo a chiunque?",
+      "steps": [
+        "Preparare due comunicazioni immaginarie: una per il custode e una per una bacheca.",
+        "Individuare quali dettagli potrebbero esporre inutilmente un luogo sensibile.",
+        "Motivare la scelta senza inventare obblighi ministeriali specifici."
+      ],
+      "question": "La discrezione serve soltanto a impedire la conoscenza?",
+      "answer": "No. Può proteggere luoghi e creature, purché non impedisca le comunicazioni necessarie a chi deve occuparsene.",
+      "source": "Princìpi di custodia · Elaborazione didattica del corso.",
+      "species": null
+    },
+    {
+      "year": 5,
+      "meeting": 4,
+      "week": 2,
+      "title": "Progettare secondo la specie",
+      "subtitle": "Il buon ambiente non è uguale per tutti",
+      "theory": [
+        "La progettazione integra riparo, attività, alimentazione e possibilità di scelta. Una struttura ordinata per gli esseri umani può lasciare alla creatura poche occasioni di usare lo spazio.",
+        "Si confrontano bisogni diversi: la quiete notturna del Mooncalf, l’esplorazione dello Snaso e i posatoi di un uccello. La semplice aggiunta di oggetti non rende un ambiente migliore; ogni scelta deve essere collegata a una funzione.",
+        "Il controllo continua dopo l’allestimento. Zone non frequentate, materiali spostati e cambiamenti di routine possono indicare un problema o richiedere ulteriori osservazioni. Il progetto resta modificabile sulla base di riscontri, non del solo gusto del custode."
+      ],
+      "notions": [
+        [
+          "Funzione",
+          "La scelta di un materiale deve rispondere a un bisogno identificato."
+        ],
+        [
+          "Uso reale",
+          "L’intenzione del progettista va confrontata con il comportamento osservato."
+        ],
+        [
+          "Revisione",
+          "Un buon progetto include come valutarne gli effetti e quando riesaminarlo."
+        ]
+      ],
+      "opening": "Un recinto bello da vedere è necessariamente adatto alla creatura che ospita?",
+      "steps": [
+        "Scegliere una specie e disegnare due sistemazioni possibili.",
+        "Motivare tre differenze sulla base delle sue abitudini.",
+        "Indicare che cosa osservare per giudicare il progetto dopo l’allestimento."
+      ],
+      "question": "Perché controllare il progetto dopo averlo realizzato?",
+      "answer": "Perché il comportamento dell’animale può rivelare limiti non previsti nel disegno iniziale.",
+      "source": "Princìpi di custodia · Elaborazione didattica del corso.",
+      "species": null
+    },
+    {
+      "year": 6,
+      "meeting": 1,
+      "week": 1,
+      "title": "Il Graphorn",
+      "subtitle": "Forza, territorio e competenza specialistica",
+      "theory": [
+        "Il Graphorn è una grande creatura delle regioni montuose europee. Il repertorio ne descrive le lunghe corna, il corpo robusto e una pelle particolarmente resistente agli incantesimi.",
+        "Il temperamento e la forza rendono inadeguata un’improvvisazione scolastica. La classificazione XXXX orienta verso persone preparate e strutture appropriate. La lezione non propone tentativi di domarlo né di mettere alla prova la sua resistenza magica.",
+        "Il suo interesse per altre discipline non autorizza il prelievo di materiali. Si studia il rapporto tra grande taglia, spazio di movimento e organizzazione del gruppo, attraverso tavole e progetti. L’osservazione non deve diventare una sfida alla creatura."
+      ],
+      "notions": [
+        [
+          "Territorio",
+          "L’ambiente montuoso e gli spazi disponibili vanno considerati insieme alla forza dell’animale."
+        ],
+        [
+          "Resistenza",
+          "Una capacità descritta non va verificata lanciando incantesimi per esperimento."
+        ],
+        [
+          "Osservazione teorica",
+          "Un progetto su tavola permette di comprendere problemi senza eseguire un incontro diretto."
+        ]
+      ],
+      "opening": "Che cosa cambia se la creatura è più forte delle strutture sulle quali avevamo fatto affidamento?",
+      "steps": [
+        "Progettare su scheda zone di lavoro e osservazione senza fissare misure non documentate.",
+        "Indicare un motivo per affidare l’esecuzione a specialisti.",
+        "Separare un dato del repertorio da una prova che non spetta agli studenti."
+      ],
+      "question": "Il completamento di una lezione dà la capacità di gestire un Graphorn?",
+      "answer": "No. La conoscenza teorica non sostituisce esperienza, strutture e autorizzazioni.",
+      "source": "Repertorio naturalistico, voce Graphorn.",
+      "species": "Graphorn"
+    },
+    {
+      "year": 6,
+      "meeting": 2,
+      "week": 1,
+      "title": "Organizzare una squadra",
+      "subtitle": "Grandi spazi, accessi e decisioni condivise",
+      "theory": [
+        "Con una grande creatura aumentano anche le conseguenze di materiali fuori posto e comunicazioni confuse. L’organizzazione deve distinguere operatori, osservatori e persone incaricate di mantenere liberi gli accessi.",
+        "Una via di uscita per gli esseri umani non coincide con una zona di movimento per l’animale. La distribuzione dei compiti viene progettata da chi conosce la specie e verificata prima di introdurla nello spazio.",
+        "Il responsabile deve poter fermare la dimostrazione senza discussioni improvvisate. Il lavoro scolastico consiste nel comprendere il piano e nel riconoscerne le lacune. Aumentare il numero delle persone non rende automaticamente maggiore la competenza disponibile."
+      ],
+      "notions": [
+        [
+          "Coordinamento",
+          "Le comunicazioni seguono responsabilità stabilite."
+        ],
+        [
+          "Accessi",
+          "Un percorso libero può essere necessario anche quando nessuno lo sta usando."
+        ],
+        [
+          "Dimensioni",
+          "La taglia modifica le conseguenze di un errore, senza essere l’unico elemento del rischio."
+        ]
+      ],
+      "opening": "Una squadra più numerosa è sempre una squadra meglio preparata?",
+      "steps": [
+        "Distribuire ruoli in un disegno di grande recinto.",
+        "Inserire un accesso ostruito e chiedere come segnalarlo.",
+        "Rivedere il piano prima di qualunque dimostrazione reale."
+      ],
+      "question": "Perché gli osservatori non devono decidere ciascuno per sé quando avvicinarsi?",
+      "answer": "Perché il movimento del gruppo cambia le condizioni dell’intero incontro e può ostacolare chi lavora.",
+      "source": "Princìpi di custodia · Elaborazione didattica del corso.",
+      "species": null
+    },
+    {
+      "year": 6,
+      "meeting": 3,
+      "week": 2,
+      "title": "La cura del territorio",
+      "subtitle": "Habitat, stagioni e continuità",
+      "theory": [
+        "La tutela non riguarda soltanto l’animale visibile. Acqua, vegetazione, ripari e collegamenti tra aree sostengono la sua presenza. Un intervento locale può modificare anche le condizioni di altre creature.",
+        "Le stagioni cambiano ombra, disponibilità di cibo e uso del terreno. Un’osservazione in un solo momento non descrive necessariamente l’intero anno. La manutenzione deve considerare ciò che viene rimosso e ciò che si desidera conservare.",
+        "Il naturalista collega le proprie annotazioni a un luogo riconoscibile e riferisce le variazioni al custode. Prima di modificare un habitat si chiarisce lo scopo: rendere più comodo il passaggio umano non è sempre un miglioramento per le specie presenti."
+      ],
+      "notions": [
+        [
+          "Habitat",
+          "È un insieme di condizioni e relazioni, non un semplice sfondo."
+        ],
+        [
+          "Stagionalità",
+          "Lo stesso luogo può offrire risorse diverse in momenti differenti."
+        ],
+        [
+          "Interdipendenza",
+          "Una modifica può interessare più specie, comprese quelle non osservate direttamente."
+        ]
+      ],
+      "opening": "Rimuovere tutti i cespugli rende un ambiente migliore o soltanto più facile da attraversare?",
+      "steps": [
+        "Disegnare una piccola area con acqua, vegetazione e ripari.",
+        "Proporre una manutenzione e prevedere un possibile effetto su un’altra specie.",
+        "Elencare i dati da raccogliere prima di intervenire."
+      ],
+      "question": "Un luogo privo di creature visibili può comunque essere importante per la loro tutela?",
+      "answer": "Sì. Può offrire risorse, passaggi o ripari usati in altri momenti.",
+      "source": "Princìpi di custodia · Elaborazione didattica del corso.",
+      "species": null
+    },
+    {
+      "year": 6,
+      "meeting": 4,
+      "week": 2,
+      "title": "Una creatura ferita",
+      "subtitle": "Aiutare senza aggravare la situazione",
+      "theory": [
+        "Una ferita può cambiare le reazioni di un animale anche familiare. Il disagio non annulla le capacità della specie e non rende automaticamente sicuro il contatto. Si riferiscono posizione, movimenti e condizioni del luogo al responsabile competente.",
+        "Il gruppo evita accerchiamento e tentativi autonomi di cattura o trattamento. Un intervento appropriato dipende dalla specie e dalla situazione. Gli studenti possono contribuire mantenendo ordine e offrendo una descrizione chiara.",
+        "Il caso conclude il sesto anno distinguendo intenzione e risultato. Voler aiutare non dimostra che il gesto scelto sia adeguato. La preparazione consiste anche nel riconoscere quando il contributo migliore è fermarsi e consentire il lavoro dello specialista."
+      ],
+      "notions": [
+        [
+          "Variazione",
+          "Un comportamento diverso può dipendere dalla condizione presente, non da un cambiamento del carattere."
+        ],
+        [
+          "Soccorso e trattamento",
+          "La segnalazione organizzata non equivale alla cura della lesione."
+        ],
+        [
+          "Resoconto",
+          "Le decisioni prese e ciò che è stato osservato vanno registrati senza colmare le lacune."
+        ]
+      ],
+      "opening": "L’urgenza rende adeguato qualsiasi tentativo di aiuto?",
+      "steps": [
+        "Esaminare un caso immaginario senza formulare una diagnosi.",
+        "Preparare una comunicazione e indicare i compiti riservati all’esperto.",
+        "Riprendere i princìpi di squadra e territorio per valutare l’insieme della scena."
+      ],
+      "question": "Perché una buona intenzione non basta a giudicare l’intervento?",
+      "answer": "Perché bisogna considerare competenze, conseguenze e condizioni della creatura, non soltanto lo scopo.",
+      "source": "Princìpi di custodia · Elaborazione didattica del corso.",
+      "species": null
+    },
+    {
+      "year": 7,
+      "meeting": 1,
+      "week": 1,
+      "title": "Il Thestral",
+      "subtitle": "Visibilità, conoscenza e pregiudizio",
+      "theory": [
+        "Il Thestral è un cavallo alato scuro, dall’aspetto scheletrico e dalle grandi ali membranose. Nei repertori rientra nel più ampio gruppo dei cavalli alati, le cui necessità non sono identiche per tutte le varietà.",
+        "Non tutti possono vederlo: la percezione è legata all’esperienza della morte e alla sua comprensione. La differenza tra osservatori non dimostra un inganno. L’aspetto e la reputazione infausta non ne definiscono da soli il comportamento.",
+        "Il corso affronta osservazione rispettosa e coordinamento del gruppo. Non chiede agli studenti di raccontare esperienze personali dolorose né di ottenere la capacità di vedere la creatura. Una descrizione condivisa può aiutare il lavoro senza imporre a tutti la stessa percezione."
+      ],
+      "notions": [
+        [
+          "Percezione",
+          "Un limite dell’osservatore non equivale all’assenza della creatura."
+        ],
+        [
+          "Pregiudizio",
+          "Un’apparenza inquietante non è una prova di intenzioni ostili."
+        ],
+        [
+          "Riservatezza",
+          "La lezione riguarda la specie, non l’esposizione delle esperienze personali dei compagni."
+        ]
+      ],
+      "opening": "Due osservatori possono descrivere diversamente lo stesso luogo senza che uno dei due menta?",
+      "steps": [
+        "Confrontare su tavola la descrizione di chi vede il Thestral e quella di chi non lo distingue.",
+        "Stabilire come comunicare posizione e movimenti nel gruppo.",
+        "Separare reputazione, caratteri osservabili e deduzioni non sostenute."
+      ],
+      "question": "Non vedere il Thestral permette di negarne la presenza?",
+      "answer": "No. La percezione della creatura non è uguale per tutti; si lavora rispettando questa differenza.",
+      "source": "Repertorio naturalistico, voce Cavallo alato · Thestral.",
+      "species": "Cavallo alato · Thestral"
+    },
+    {
+      "year": 7,
+      "meeting": 2,
+      "week": 1,
+      "title": "Il quaderno del naturalista",
+      "subtitle": "Una domanda, un metodo e limiti dichiarati",
+      "theory": [
+        "Una ricerca sul campo comincia con una domanda abbastanza precisa da poter essere confrontata con le osservazioni. “Quale parte del recinto viene usata al mattino?” è più controllabile di una richiesta generica sul carattere dell’animale.",
+        "Si stabiliscono durata, punto di osservazione e informazioni da annotare. Cambiare tutte le condizioni tra una visita e l’altra rende difficile interpretare le differenze. Anche una mancata comparsa va registrata senza inventarne la causa.",
+        "Il resoconto distingue dati, interpretazioni e limitazioni del lavoro. Più osservazioni aiutano il confronto, ma non trasformano automaticamente una coincidenza in una causa. Il metodo deve rimanere compatibile con la quiete delle creature."
+      ],
+      "notions": [
+        [
+          "Domanda",
+          "Deve indicare che cosa si intende osservare."
+        ],
+        [
+          "Confrontabilità",
+          "Condizioni annotate permettono di capire somiglianze e differenze."
+        ],
+        [
+          "Limite",
+          "Una conclusione proporzionata ai dati è più utile di una risposta completa inventata."
+        ]
+      ],
+      "opening": "Come potreste capire se un cambiamento dipenda dall’orario o dalla presenza del gruppo?",
+      "steps": [
+        "Formulare una domanda su una specie già studiata.",
+        "Predisporre tre righe di osservazione con condizioni confrontabili.",
+        "Scrivere una conclusione possibile e un’informazione ancora necessaria."
+      ],
+      "question": "Una sola differenza tra due visite dimostra già la sua causa?",
+      "answer": "No. Occorre considerare altre condizioni e raccogliere riscontri.",
+      "source": "Princìpi di custodia · Elaborazione didattica del corso.",
+      "species": null
+    },
+    {
+      "year": 7,
+      "meeting": 3,
+      "week": 2,
+      "title": "Un piano di tutela",
+      "subtitle": "Dall’intenzione al controllo dei risultati",
+      "theory": [
+        "Un piano di tutela precisa specie o ambiente interessati, problema osservato e cambiamento desiderato. La generica volontà di proteggere non dice ancora quali azioni siano necessarie.",
+        "Le misure devono essere confrontate con possibilità, competenze e conseguenze per le altre specie. Un intervento utile in un punto può spostare il problema altrove. La decisione richiede responsabilità individuate e un modo per riesaminarla.",
+        "Gli indicatori permettono di valutare il lavoro: uso di un riparo, minore disturbo o continuità di una risorsa. Il piano scolastico rimane una proposta da discutere, non un’autorizzazione a modificare territori e custodie."
+      ],
+      "notions": [
+        [
+          "Obiettivo",
+          "Descrive un risultato riconoscibile, non soltanto un valore generale."
+        ],
+        [
+          "Responsabilità",
+          "Ogni attività richiede una persona competente e un compito definito."
+        ],
+        [
+          "Riscontro",
+          "Si decide in anticipo come valutare gli effetti e quando rivedere la proposta."
+        ]
+      ],
+      "opening": "Come sapreste se il vostro progetto abbia davvero migliorato la situazione?",
+      "steps": [
+        "Scegliere un problema immaginario di habitat o disturbo.",
+        "Proporre una misura, una responsabilità e un indicatore.",
+        "Indicare una conseguenza indesiderata da controllare."
+      ],
+      "question": "La bontà dell’obiettivo rende superfluo verificare il risultato?",
+      "answer": "No. L’intervento va giudicato anche attraverso ciò che produce, comprese le conseguenze inattese.",
+      "source": "Princìpi di custodia · Elaborazione didattica del corso.",
+      "species": null
+    },
+    {
+      "year": 7,
+      "meeting": 4,
+      "week": 2,
+      "title": "Il mestiere del magizoologo",
+      "subtitle": "Sapere, cura e responsabilità",
+      "theory": [
+        "Il magizoologo collega conoscenza delle specie, osservazione e confronto con altri professionisti. Non deve conoscere soltanto le proprietà straordinarie: riconosce habitat, ritmi, segnali e limiti del proprio intervento.",
+        "Un rapporto affidabile permette a chi non era presente di capire la situazione. La collaborazione con custodi, docenti e specialisti non riduce il valore del lavoro: rende più chiaro quale competenza risponda a ciascuna domanda.",
+        "Il percorso termina con un progetto motivato su una creatura studiata. Si ricostruiscono bisogni, condizioni dell’incontro e decisioni da affidare a un esperto. La preparazione si misura nella precisione del giudizio, non nella rarità della creatura che si pretende di avvicinare."
+      ],
+      "notions": [
+        [
+          "Conoscenza",
+          "Descrivere una specie non equivale a saper gestire ogni suo individuo."
+        ],
+        [
+          "Collaborazione",
+          "Richiedere una competenza adatta è parte del lavoro, non una rinuncia."
+        ],
+        [
+          "Continuità",
+          "La buona cura si costruisce con riscontri e consegne, non con un solo gesto spettacolare."
+        ]
+      ],
+      "opening": "Quale decisione vi farebbe considerare affidabile un custode anche senza una dimostrazione spettacolare?",
+      "steps": [
+        "Presentare una specie con aspetto, comportamento e bisogno ambientale.",
+        "Motivare un progetto di osservazione e un limite all’intervento.",
+        "Concludere con il confronto tra fatti, ipotesi e responsabilità."
+      ],
+      "question": "Che cosa unisce il primo sguardo e il lavoro del magizoologo?",
+      "answer": "L’attenzione ai fatti, il rispetto per la creatura e la capacità di scegliere un intervento proporzionato alle proprie competenze.",
+      "source": "Princìpi di custodia · Elaborazione didattica del corso.",
+      "species": null
+    }
+  ]
+}
