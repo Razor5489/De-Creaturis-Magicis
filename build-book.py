@@ -148,7 +148,7 @@ p.box('Un numero non racconta tutto','Il grado non misura il valore di una speci
 p.paragraph('I cavalli alati comprendono varietà con classificazioni diverse. Una voce generale non va trasferita indistintamente a ogni varietà.',10,MUTED);add(p,'Le classificazioni');SECTIONS.append(['Classi',len(PAGES)-1])
 
 ATLAS=[
- ('La puffola pigmea',1,'Voce del programma','Piccola creatura soffice trattata nella lezione del primo anno.','Confrontare riposo, esplorazione e consumo del cibo. La docilità non richiede contatto continuo.'),
+ ('La puffola pigmea',1,'Osservazione e custodia','Piccola creatura soffice; la cura richiede una routine regolare e rispetto dei tempi di riposo.','Confrontare riposo, esplorazione e consumo del cibo. La docilità non richiede contatto continuo.'),
  ('Kneazle',2,'XXX','Aspetto felino, grandi orecchie e coda da leone; intelligente e indipendente.','Preparare riparo e possibilità di ritirata. Non leggere ogni reazione come un giudizio su una persona.'),
  ('Jobberknoll',3,'XX','Uccellino azzurro a macchie, insettivoro e silenzioso durante la vita.','Usare attività e alimentazione come riscontri. La capacità sonora descritta alla morte non si provoca.'),
  ('Snaso · Niffler',5,'XXX','Creatura scura, scavatrice e attratta dagli oggetti luccicanti.','Preparare oggetti e accessi prima dell’incontro. Affettuosità e compatibilità con la casa sono questioni diverse.'),
@@ -175,12 +175,13 @@ p.box('Il compito del custode','Proteggere le condizioni di vita della creatura,
 p=Leaf('Lexicon','Le parole della cura','Un lessico da usare con precisione')
 for h,t in [('Habitat','L’insieme di condizioni e relazioni che sostiene la presenza di una specie.'),('Routine','Successione riconoscibile di attività e controlli, utile a rilevare cambiamenti.'),('Arricchimento','Opportunità adatte alla specie per cercare, esplorare e scegliere.'),('Segnale','Cambiamento da interpretare nel contesto, senza ricavarne automaticamente una causa.'),('Quarantena','Organizzazione dell’osservazione e della separazione secondo valutazione competente.'),('Tutela','Progetto di protezione con obiettivi, responsabilità e riscontri.'),('Competenza','Preparazione effettiva rispetto a un compito; distinta dalla sola lettura di una descrizione.')]:p.heading(h);p.paragraph(t,11,leading=16)
 add(p,'Lessico essenziale');SECTIONS.append(['Lessico',len(PAGES)-1])
-p=Leaf('Nota dell’edizione','I materiali e il percorso','Una rielaborazione per l’insegnamento')
-p.heading('Il programma');p.paragraph('Le ventotto lezioni conservano anni e ordine del programma di Cura delle Creature Magiche pubblicato da Francis Lake. Ogni annualità comprende quattro incontri: due lezioni a settimana per due settimane. Dodici incontri sono dedicati alle creature e gli altri sviluppano metodo e custodia.',11)
-p.heading('I repertori naturalistici');p.paragraph('Il programma di partenza è consultabile su francislake.altervista.org, alla voce NightfallRP_Cura_Creature_1890_Nomi_Corretti.php. I testi sono rielaborati per questa edizione. Le schede distinguono caratteristiche delle creature e attività proposte in aula. Le classificazioni orientano la lettura e non sostituiscono una valutazione della situazione.',11)
-p.heading('Nomi e orizzonte');p.paragraph('I titoli mantengono le denominazioni del programma di riferimento, compresa «La puffola pigmea». Nomi simili non autorizzano a trasferire automaticamente proprietà e classificazioni fra varietà diverse. Snaso e Niffler sono affiancati per la consultazione. L’orizzonte narrativo è Hogwarts nel 1890: non si introducono personaggi o avvenimenti successivi.',11)
-p.heading('Attività originali');p.paragraph('I casi dichiarati immaginari e le proposte su tavola servono a discutere. Non costituiscono procedure di trattamento, nuovi poteri o autorizzazioni al possesso e alla gestione delle creature.',11)
-p.paragraph('Edizione di Ambrose Thornwick · Hogwarts · MDCCCXC',10,GOLD);add(p,'I materiali del volume');SECTIONS.append(['Fonti',len(PAGES)-1])
+p=Leaf('Consilium Custodis','Il consiglio del custode','Al termine delle sette annualità')
+p.heading('Osservare');p.paragraph('Il primo compito del custode rimane quello di guardare con attenzione. Una buona descrizione permette a un compagno di comprendere ciò che è accaduto anche quando non era presente.',11)
+p.heading('Riconoscere');p.paragraph('Nomi simili possono indicare creature con necessità differenti. Non trasferite una classificazione o un’abitudine soltanto per somiglianza: confrontate più caratteri e chiedete consiglio quando l’identificazione è incerta.',11)
+p.heading('Custodire');p.paragraph('La cura comprende ambiente, quiete e possibilità di scelta. L’interesse per una proprietà magica non deve mai far dimenticare la creatura dalla quale proviene.',11)
+p.heading('Proseguire');p.paragraph('Conservate il diario di campo, confrontate le osservazioni e dichiarate i limiti delle vostre conclusioni. Chi sa riferire un dubbio con precisione rende un servizio migliore di chi nasconde un’incertezza.',11)
+p.paragraph('Professor Ambrose Thornwick · Hogwarts · MDCCCXC',11,GREEN,True)
+add(p,'Il consiglio del custode');SECTIONS.append(['Consiglio',len(PAGES)-1])
 p=Leaf('Finis','Prima comprendere.','Poi avvicinarsi.')
 p.y=370;p.paragraph('Sette annualità. Quattordici settimane. Ventotto lezioni per conoscere le creature, rispettarne gli ambienti e diventare custodi affidabili.',19,GREEN,True,29)
 p.y+=42;p.paragraph('Ambrose Thornwick',15,GREEN);p.paragraph('Hogwarts · MDCCCXC',10,GOLD);add(p,'Finis')
@@ -203,12 +204,12 @@ for index,year in ANNUAL:
     replace_leaf(index,p)
 chapter_pages={c['title']:c['page'] for c in CHAPTERS}
 p=Leaf('Tabula Materiarum','Indice del volume','Sette annualità · Ventotto lezioni')
-for title in ['Prefazione','Il percorso delle due settimane','Il metodo del custode']+['Anno '+ROMAN[i]+' · '+y['name'] for i,y in enumerate(DATA['years'])]+['Gli strumenti del custode','Il diario di campo','Le classificazioni','Atlante · I','Lessico essenziale','I materiali del volume','Finis']:p.row(title,str(chapter_pages[title]))
+for title in ['Prefazione','Il percorso delle due settimane','Il metodo del custode']+['Anno '+ROMAN[i]+' · '+y['name'] for i,y in enumerate(DATA['years'])]+['Gli strumenti del custode','Il diario di campo','Le classificazioni','Atlante · I','Lessico essenziale','Il consiglio del custode','Finis']:p.row(title,str(chapter_pages[title]))
 p.paragraph('L’atlante contiene quattro tavole. La ricerca permette di trovare specie, argomenti e singole lezioni.',10,MUTED)
 replace_leaf(2,p)
 assert len(PAGES)==116,len(PAGES)
 assert len(DATA['lessons'])==28
-for item in PAGES:item['image']+='?v=20261121-programma2'
+for item in PAGES:item['image']+='?v=20261122-inrole4'
 packed={'pages':PAGES,'chapters':CHAPTERS,'sections':SECTIONS}
 (ROOT/'book-data.json').write_text(json.dumps(packed,ensure_ascii=False,indent=2)+'\n')
 index=ROOT/'index.html';embedded=json.dumps(packed,ensure_ascii=False).replace('</','<\\/')

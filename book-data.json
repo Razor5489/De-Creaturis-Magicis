@@ -1,812 +1,812 @@
 {
   "pages": [
     {
-      "image": "pages/page-01.svg?v=20261121-programma2",
+      "image": "pages/page-01.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAmbrose Thornwick\nHogwarts · 1890\nOsservazione, cura e tutela",
       "title": "Copertina",
       "folio": "Copertina",
       "kind": "cover"
     },
     {
-      "image": "pages/page-02.svg?v=20261121-programma2",
+      "image": "pages/page-02.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nPraefatio\nConoscere prima di custodire\nPrefazione di Ambrose Thornwick\nUna creatura non è una dimostrazione in attesa di uno spettatore. Possiede ritmi, necessità e possibilità di scelta. La buona cura comincia quando smettiamo di chiederle soltanto che cosa sappia fare e impariamo a riconoscere le condizioni nelle quali vive.\nQueste pagine accompagnano sette annualità. Ogni anno comprende quattro incontri in due settimane, due lezioni per settimana. Alle dodici creature studiate si affiancano il lavoro sull’ambiente, i registri, il confronto in squadra e la tutela del territorio.\nIl sapere diventa giudizio\nL’aspetto aiuta a riconoscere; le abitudini aiutano a comprendere; le osservazioni permettono di scegliere. Una creatura familiare non è priva di bisogni e una creatura rara non vale più delle altre soltanto perché è difficile incontrarla.\nHogwarts · 1890\nIl corso distingue ciò che si studia, ciò che si osserva e ciò che richiede una persona esperta. Le proprietà magiche non sono un invito a procurarsi materiali o a sperimentare interventi.\nIl custode affidabile non promette di risolvere ogni problema. Sa descriverlo con precisione, riconoscere il limite del proprio compito e chiedere la competenza adatta.\nAmbrose Thornwick",
       "title": "Conoscere prima di custodire",
       "folio": "02",
       "kind": "theory"
     },
     {
-      "image": "pages/page-03.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nTabula Materiarum\nIndice del volume\nSette annualità · Ventotto lezioni\nPrefazione 2\nIl percorso delle due settimane 4\nIl metodo del custode 5\nAnno I · Imparare a guardare 6\nAnno II · Comprendere le abitudini 20\nAnno III · Prime responsabilità 34\nAnno IV · Tutela e metodo 48\nAnno V · Specie eccezionali 62\nAnno VI · Forza, territorio e squadra 76\nAnno VII · Il giudizio del naturalista 90\nGli strumenti del custode 104\nIl diario di campo 105\nLe classificazioni 106\nAtlante · I 107\nLessico essenziale 112\nI materiali del volume 113\nFinis 114\nL’atlante contiene quattro tavole. La ricerca permette di trovare specie, argomenti e singole lezioni.",
+      "image": "pages/page-03.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nTabula Materiarum\nIndice del volume\nSette annualità · Ventotto lezioni\nPrefazione 2\nIl percorso delle due settimane 4\nIl metodo del custode 5\nAnno I · Imparare a guardare 6\nAnno II · Comprendere le abitudini 20\nAnno III · Prime responsabilità 34\nAnno IV · Tutela e metodo 48\nAnno V · Specie eccezionali 62\nAnno VI · Forza, territorio e squadra 76\nAnno VII · Il giudizio del naturalista 90\nGli strumenti del custode 104\nIl diario di campo 105\nLe classificazioni 106\nAtlante · I 107\nLessico essenziale 112\nIl consiglio del custode 113\nFinis 114\nL’atlante contiene quattro tavole. La ricerca permette di trovare specie, argomenti e singole lezioni.",
       "title": "Indice del volume",
       "folio": "03",
       "kind": "theory"
     },
     {
-      "image": "pages/page-04.svg?v=20261121-programma2",
+      "image": "pages/page-04.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nCursus Septem Annorum\nIl percorso delle due settimane\nQuattro lezioni per ciascuna annualità\nSettimana I\nPrimo incontro: introdurre il problema o la specie. Secondo incontro: sviluppare riconoscimento, ambiente e abitudini attraverso un confronto concreto.\nSettimana II\nTerzo incontro: approfondire comportamenti e responsabilità. Quarto incontro: applicare il metodo e raccogliere il ripasso dell’annualità.\nQuindici minuti in aula\n2 minuti per la domanda iniziale; 5 per spiegazione e nozioni; 5 per attività o dimostrazione; 3 per confronto e risposta ragionata.\nTre pagine, un solo incontro\nOgni lezione comprende spiegazione, nozioni e scheda per l’aula. Le tavole finali aiutano la consultazione; non introducono incontri aggiuntivi.\nGli appunti sostengono studio e recupero. Dimostrazioni, verifiche e attività reali seguono le disposizioni della scuola.",
       "title": "Il percorso delle due settimane",
       "folio": "04",
       "kind": "theory"
     },
     {
-      "image": "pages/page-05.svg?v=20261121-programma2",
+      "image": "pages/page-05.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nMethodus\nIl metodo del custode\nQuattro passaggi da portare sul campo\nIdentificare\nRiconoscere la specie e le caratteristiche del singolo individuo. Un nome plausibile non basta quando gli indizi sono insufficienti.\nPreparare\nChiarire compito, persone presenti, materiali e limiti dell’osservazione. Il luogo deve permettere anche di interrompere il lavoro.\nOsservare e registrare\nAnnotare posizione, attività, condizioni e cambiamenti. Tenere distinti ciò che si è visto e la spiegazione che si propone.\nConfrontare e decidere\nValutare i dati con il docente, senza forzare un contatto o un intervento per completare a ogni costo una dimostrazione.\nIl principio comune\nUna scelta si giudica dai bisogni della creatura e dalle condizioni dell’incontro, non soltanto dall’intenzione di chi agisce.",
       "title": "Il metodo del custode",
       "folio": "05",
       "kind": "theory"
     },
     {
-      "image": "pages/page-06.svg?v=20261121-programma2",
+      "image": "pages/page-06.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno I\nImparare a guardare\nAnnus Primus\nOsservare le creature comuni, riconoscerne i bisogni e costruire una routine rispettosa.\nL’annualità\nDue settimane. Due lezioni ogni settimana. Quattro incontri, ciascuno con spiegazione, nozioni e lavoro in aula.",
       "title": "Imparare a guardare",
       "folio": "06",
       "kind": "divider"
     },
     {
-      "image": "pages/page-07.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno I\nIl programma dell’anno\nDue settimane · Quattro lezioni\nSettimana I\nLezione 1 · Il primo sguardo 8\nDare un nome ai fatti, prima delle intenzioni\nLezione 2 · La puffola pigmea 11\nLa piccola creatura del programma · Routine, fiducia e cura quotidiana\nSettimana II\nLezione 3 · Lo Kneazle 14\nIntelligenza felina e spazio personale\nLezione 4 · Jobberknoll 17\nUn uccello silenzioso non è un uccello assente\nTraguardo\nOsservare le creature comuni, riconoscerne i bisogni e costruire una routine rispettosa.\nLe tre pagine di ogni lezione uniscono spiegazione, nozioni e confronto. Dopo il quarto incontro si passa all’annualità successiva.",
+      "image": "pages/page-07.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno I\nIl programma dell’anno\nDue settimane · Quattro lezioni\nSettimana I\nLezione 1 · Il primo sguardo 8\nDare un nome ai fatti, prima delle intenzioni\nLezione 2 · La puffola pigmea 11\nRoutine, fiducia e cura quotidiana\nSettimana II\nLezione 3 · Lo Kneazle 14\nIntelligenza felina e spazio personale\nLezione 4 · Jobberknoll 17\nUn uccello silenzioso non è un uccello assente\nTraguardo\nOsservare le creature comuni, riconoscerne i bisogni e costruire una routine rispettosa.\nLe tre pagine di ogni lezione uniscono spiegazione, nozioni e confronto. Dopo il quarto incontro si passa all’annualità successiva.",
       "title": "Il programma dell’anno",
       "folio": "07",
       "kind": "theory"
     },
     {
-      "image": "pages/page-08.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno I · Settimana I\nIl primo sguardo\nDare un nome ai fatti, prima delle intenzioni\nLa cura comincia dall’osservazione. Prima di toccare una creatura occorre riconoscerne posizione, attività e possibilità di allontanarsi. Riposo, attenzione e immobilità da timore possono apparire simili: una sola postura non basta a stabilire come stia l’animale.\nUna descrizione utile collega il comportamento al contesto. Annotare che una creatura si ritira quando arriva un gruppo è più preciso che definirla scontrosa. Luce, rumori, passaggi e presenza di altri animali possono spiegare un cambiamento senza attribuirgli subito una causa.\nIl taccuino separa osservazioni, ipotesi e decisioni. Quando mancano dati, si scrive che cosa non è stato verificato. La prima abilità del custode è lasciare alla creatura lo spazio necessario perché l’osservazione non diventi essa stessa un disturbo.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 1 · Lezione 1",
+      "image": "pages/page-08.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno I · Settimana I\nIl primo sguardo\nDare un nome ai fatti, prima delle intenzioni\nLa cura comincia dall’osservazione. Prima di toccare una creatura occorre riconoscerne posizione, attività e possibilità di allontanarsi. Riposo, attenzione e immobilità da timore possono apparire simili: una sola postura non basta a stabilire come stia l’animale.\nUna descrizione utile collega il comportamento al contesto. Annotare che una creatura si ritira quando arriva un gruppo è più preciso che definirla scontrosa. Luce, rumori, passaggi e presenza di altri animali possono spiegare un cambiamento senza attribuirgli subito una causa.\nIl taccuino separa osservazioni, ipotesi e decisioni. Quando mancano dati, si scrive che cosa non è stato verificato. La prima abilità del custode è lasciare alla creatura lo spazio necessario perché l’osservazione non diventi essa stessa un disturbo.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "Il primo sguardo",
       "folio": "08",
       "kind": "theory"
     },
     {
-      "image": "pages/page-09.svg?v=20261121-programma2",
+      "image": "pages/page-09.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno I · Lectio 1\nLe nozioni da ricordare\nIl primo sguardo\nOsservazione\nUn comportamento registrato con luogo e momento può essere confrontato da un altro osservatore.\nInterpretazione\nUn’emozione attribuita è un’ipotesi da sostenere con più indizi, non un fatto immediatamente visibile.\nDistanza\nLa distanza utile dipende dalla specie, dall’individuo e dalla situazione; si concorda prima dell’incontro.\nDomanda da discutere\nUna creatura che non si muove è necessariamente tranquilla?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "Il primo sguardo · Nozioni",
       "folio": "09",
       "kind": "theory"
     },
     {
-      "image": "pages/page-10.svg?v=20261121-programma2",
+      "image": "pages/page-10.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno I · Lectio 1\nIl confronto in aula\nIl primo sguardo · Scheda della lezione\nApertura\nUna creatura che non si muove è necessariamente tranquilla?\n1. Osservare una dimostrazione o una scena descritta dal docente senza intervenire.\n2. Annotare due fatti e una possibile interpretazione, mantenendoli separati.\n3. Confrontare le descrizioni e individuare quali informazioni manchino.\nDomanda di ripasso\nPerché “si è allontanata al rumore del secchio” è più utile di “era cattiva”?\nRisposta ragionata\nPerché descrive una sequenza verificabile. Il giudizio sul carattere non indica quale condizione abbia influenzato l’incontro.",
       "title": "Il primo sguardo · Attività e ripasso",
       "folio": "10",
       "kind": "theory"
     },
     {
-      "image": "pages/page-11.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno I · Settimana I\nLa puffola pigmea\nLa piccola creatura del programma · Routine, fiducia e cura quotidiana\nLa lezione conserva il nome «puffola pigmea» usato dal programma di riferimento. L’attenzione si concentra sulla piccola creatura soffice descritta nella fonte e sui suoi bisogni quotidiani. Un aspetto gradevole non dice da solo quando sia opportuno avvicinarsi o toccarla.\nLa facilità apparente di gestione non elimina la necessità di identificare correttamente la creatura e verificarne le esigenze. L’abitudine a cercare cibo non autorizza a offrire qualunque materiale. Il compito del custode è predisporre alimentazione adatta, pulizia e uno spazio coerente con le indicazioni ricevute.\nUn riparo accessibile, materiali integri e tempi di quiete permettono di osservarne esplorazione e riposo. La docilità non rende necessario sollevarla continuamente. Si lascia che il contatto avvenga nelle condizioni preparate dal docente, senza trasformare la resistenza della creatura in una prova da sfruttare.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 1 · Lezione 2",
+      "image": "pages/page-11.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno I · Settimana I\nLa puffola pigmea\nRoutine, fiducia e cura quotidiana\nLa puffola pigmea è una piccola creatura soffice, la cui cura richiede regolarità e attenzione. Un aspetto gradevole non dice da solo quando sia opportuno avvicinarsi o toccarla. Il custode osserva le sue abitudini e le condizioni in cui sceglie il contatto.\nLa facilità apparente di gestione non elimina la necessità di identificare correttamente la creatura e verificarne le esigenze. L’abitudine a cercare cibo non autorizza a offrire qualunque materiale. Il compito del custode è predisporre alimentazione adatta, pulizia e uno spazio coerente con le indicazioni ricevute.\nUn riparo accessibile, materiali integri e tempi di quiete permettono di osservarne esplorazione e riposo. La docilità non rende necessario sollevarla continuamente. Si lascia che il contatto avvenga nelle condizioni preparate dal docente, senza trasformare la resistenza della creatura in una prova da sfruttare.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "La puffola pigmea",
       "folio": "11",
       "kind": "theory"
     },
     {
-      "image": "pages/page-12.svg?v=20261121-programma2",
+      "image": "pages/page-12.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno I · Lectio 2\nLe nozioni da ricordare\nLa puffola pigmea\nRiconoscimento\nIl nome impiegato dal programma va accompagnato da una descrizione della creatura osservata.\nRoutine\nUn’abitudine regolare permette di notare variazioni nell’appetito e nell’attività.\nIdentificazione\nUna denominazione simile non basta per attribuire a varietà diverse le stesse proprietà, origini o classificazioni.\nDomanda da discutere\nUn animale docile ha sempre voglia di essere preso in braccio?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "La puffola pigmea · Nozioni",
       "folio": "12",
       "kind": "theory"
     },
     {
-      "image": "pages/page-13.svg?v=20261121-programma2",
+      "image": "pages/page-13.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno I · Lectio 2\nIl confronto in aula\nLa puffola pigmea · Scheda della lezione\nApertura\nUn animale docile ha sempre voglia di essere preso in braccio?\n1. Disegnare un piccolo ambiente con riparo, acqua e zona di esplorazione.\n2. Indicare due oggetti inadatti al suo interno e motivarne la rimozione.\n3. Osservare o descrivere una routine senza forzare il contatto.\nDomanda di ripasso\nEssere facile da accudire significa poter trascurare ambiente e riposo?\nRisposta ragionata\nNo. La facilità relativa di gestione non sostituisce bisogni, pulizia e osservazione regolare.",
       "title": "La puffola pigmea · Attività e ripasso",
       "folio": "13",
       "kind": "theory"
     },
     {
-      "image": "pages/page-14.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno I · Settimana II\nLo Kneazle\nIntelligenza felina e spazio personale\nLo Kneazle ricorda un gatto, ma presenta grandi orecchie e una coda simile a quella di un leone. Il mantello può essere maculato o screziato. È intelligente e indipendente: la familiarità dell’aspetto non permette di trattarlo come un gatto qualsiasi.\nIl repertorio gli attribuisce capacità di riconoscere persone sospette e di ricondurre a casa il proprio compagno. Queste qualità non fanno di ogni sua reazione una prova sul carattere di qualcuno. Anche spazio, rumore e incontri precedenti devono essere considerati.\nLa classificazione XXX e i requisiti di custodia richiamano una responsabilità maggiore. La fiducia si costruisce con una presenza prevedibile e la possibilità di sottrarsi al contatto. La lezione lavora su osservazione e preparazione dell’ambiente, non su prove di obbedienza.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 1 · Lezione 3",
+      "image": "pages/page-14.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno I · Settimana II\nLo Kneazle\nIntelligenza felina e spazio personale\nLo Kneazle ricorda un gatto, ma presenta grandi orecchie e una coda simile a quella di un leone. Il mantello può essere maculato o screziato. È intelligente e indipendente: la familiarità dell’aspetto non permette di trattarlo come un gatto qualsiasi.\nIl repertorio gli attribuisce capacità di riconoscere persone sospette e di ricondurre a casa il proprio compagno. Queste qualità non fanno di ogni sua reazione una prova sul carattere di qualcuno. Anche spazio, rumore e incontri precedenti devono essere considerati.\nLa classificazione XXX e i requisiti di custodia richiamano una responsabilità maggiore. La fiducia si costruisce con una presenza prevedibile e la possibilità di sottrarsi al contatto. La lezione lavora su osservazione e preparazione dell’ambiente, non su prove di obbedienza.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "Lo Kneazle",
       "folio": "14",
       "kind": "theory"
     },
     {
-      "image": "pages/page-15.svg?v=20261121-programma2",
+      "image": "pages/page-15.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno I · Lectio 3\nLe nozioni da ricordare\nLo Kneazle\nAspetto e identità\nLa somiglianza con un animale comune non annulla caratteristiche e necessità della specie magica.\nScelta del contatto\nUna via di ritirata e un riparo aiutano a evitare un’interazione imposta.\nLicenze\nIl repertorio segnala requisiti di possesso: una conoscenza scolastica non costituisce un’autorizzazione.\nDomanda da discutere\nSe uno Kneazle evita una persona, possiamo già spiegare il motivo?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "Lo Kneazle · Nozioni",
       "folio": "15",
       "kind": "theory"
     },
     {
-      "image": "pages/page-16.svg?v=20261121-programma2",
+      "image": "pages/page-16.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno I · Lectio 3\nIl confronto in aula\nLo Kneazle · Scheda della lezione\nApertura\nSe uno Kneazle evita una persona, possiamo già spiegare il motivo?\n1. Descrivere orecchie, coda e postura in una tavola di studio.\n2. Preparare due possibili spiegazioni per un allontanamento.\n3. Indicare quali osservazioni aggiuntive permetterebbero di confrontarle.\nDomanda di ripasso\nL’intelligenza di una creatura elimina il bisogno di un ambiente adatto?\nRisposta ragionata\nNo. Comprendere e ricordare gli incontri non rende superflui spazio, riparo e prevedibilità.",
       "title": "Lo Kneazle · Attività e ripasso",
       "folio": "16",
       "kind": "theory"
     },
     {
-      "image": "pages/page-17.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno I · Settimana II\nJobberknoll\nUn uccello silenzioso non è un uccello assente\nIl Jobberknoll è un piccolo uccello azzurro a macchie, presente nell’Europa settentrionale e in America. Si nutre di piccoli insetti. Il suo silenzio durante la vita costituisce un carattere della specie, non un segnale di malessere da solo sufficiente.\nIl repertorio descrive alla morte una restituzione dei suoni ascoltati, in ordine inverso. Questa proprietà viene studiata come nozione naturalistica. Non è un fenomeno da provocare né una dimostrazione da esigere da un animale vivo.\nIl confronto con altre specie insegna a non usare un indicatore universale di benessere. Per il Jobberknoll si osservano attività, alimentazione e uso dei posatoi. Le proprietà delle piume appartengono anche allo studio delle pozioni, ma non giustificano un prelievo indiscriminato.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 1 · Lezione 4",
+      "image": "pages/page-17.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno I · Settimana II\nJobberknoll\nUn uccello silenzioso non è un uccello assente\nIl Jobberknoll è un piccolo uccello azzurro a macchie, presente nell’Europa settentrionale e in America. Si nutre di piccoli insetti. Il suo silenzio durante la vita costituisce un carattere della specie, non un segnale di malessere da solo sufficiente.\nIl repertorio descrive alla morte una restituzione dei suoni ascoltati, in ordine inverso. Questa proprietà viene studiata come nozione naturalistica. Non è un fenomeno da provocare né una dimostrazione da esigere da un animale vivo.\nIl confronto con altre specie insegna a non usare un indicatore universale di benessere. Per il Jobberknoll si osservano attività, alimentazione e uso dei posatoi. Le proprietà delle piume appartengono anche allo studio delle pozioni, ma non giustificano un prelievo indiscriminato.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "Jobberknoll",
       "folio": "17",
       "kind": "theory"
     },
     {
-      "image": "pages/page-18.svg?v=20261121-programma2",
+      "image": "pages/page-18.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno I · Lectio 4\nLe nozioni da ricordare\nJobberknoll\nSilenzio naturale\nUn’aspettativa umana sul canto può portare a interpretare male un comportamento normale.\nAlimentazione\nLa dieta insettivora richiede un confronto con i bisogni della specie, non con quelli di tutti gli uccelli.\nMateriali e cura\nL’interesse per una piuma non deve sostituire l’attenzione all’animale che la produce.\nDomanda da discutere\nCome descrivereste un uccello del quale non potete usare il canto come indicatore?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "Jobberknoll · Nozioni",
       "folio": "18",
       "kind": "theory"
     },
     {
-      "image": "pages/page-19.svg?v=20261121-programma2",
+      "image": "pages/page-19.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno I · Lectio 4\nIl confronto in aula\nJobberknoll · Scheda della lezione\nApertura\nCome descrivereste un uccello del quale non potete usare il canto come indicatore?\n1. Compilare una scheda con movimenti, posatoi e alimentazione osservabile.\n2. Confrontarla con una scheda basata soltanto sui suoni.\n3. Raccogliere il ripasso del primo anno: osservare, distinguere la specie e rispettare i tempi.\nDomanda di ripasso\nIl silenzio dimostra necessariamente che un uccello stia male?\nRisposta ragionata\nNo. Occorre conoscere il comportamento normale della specie e confrontare più indicatori.\nConcluso il ciclo di due settimane. Si prosegue con l’anno II.",
       "title": "Jobberknoll · Attività e ripasso",
       "folio": "19",
       "kind": "theory"
     },
     {
-      "image": "pages/page-20.svg?v=20261121-programma2",
+      "image": "pages/page-20.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno II\nComprendere le abitudini\nAnnus Secundus\nPreparare spazi adatti a comportamenti differenti, senza confondere contenimento e benessere.\nL’annualità\nDue settimane. Due lezioni ogni settimana. Quattro incontri, ciascuno con spiegazione, nozioni e lavoro in aula.",
       "title": "Comprendere le abitudini",
       "folio": "20",
       "kind": "divider"
     },
     {
-      "image": "pages/page-21.svg?v=20261121-programma2",
+      "image": "pages/page-21.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno II\nIl programma dell’anno\nDue settimane · Quattro lezioni\nSettimana I\nLezione 1 · Preparare un recinto sicuro 22\nIl recinto come insieme di funzioni\nLezione 2 · Lo Snaso 25\nNiffler · La ricerca di ciò che luccica\nSettimana II\nLezione 3 · Il Diricawl 28\nScomparire come risposta al pericolo\nLezione 4 · Il Mooncalf 31\nRitmi notturni e osservazione discreta\nTraguardo\nPreparare spazi adatti a comportamenti differenti, senza confondere contenimento e benessere.\nLe tre pagine di ogni lezione uniscono spiegazione, nozioni e confronto. Dopo il quarto incontro si passa all’annualità successiva.",
       "title": "Il programma dell’anno",
       "folio": "21",
       "kind": "theory"
     },
     {
-      "image": "pages/page-22.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno II · Settimana I\nPreparare un recinto sicuro\nIl recinto come insieme di funzioni\nUn recinto non è soltanto una barriera. Comprende zone di riposo, alimentazione, movimento e accesso per chi accudisce. Deve permettere i comportamenti compatibili con la specie e ridurre gli incontri che generano disturbo.\nPrima dei materiali si definiscono le necessità. Un animale che scava, un uccello e una creatura capace di scomparire pongono problemi diversi. Non si presume che la stessa rete, altezza o chiusura funzioni per tutti.\nLa manutenzione fa parte del progetto: pulire una zona senza attraversare il riparo, verificare gli accessi e distinguere il passaggio dei visitatori da quello dei custodi. La sicurezza non si giudica soltanto nel momento in cui il recinto è vuoto.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 2 · Lezione 1",
+      "image": "pages/page-22.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno II · Settimana I\nPreparare un recinto sicuro\nIl recinto come insieme di funzioni\nUn recinto non è soltanto una barriera. Comprende zone di riposo, alimentazione, movimento e accesso per chi accudisce. Deve permettere i comportamenti compatibili con la specie e ridurre gli incontri che generano disturbo.\nPrima dei materiali si definiscono le necessità. Un animale che scava, un uccello e una creatura capace di scomparire pongono problemi diversi. Non si presume che la stessa rete, altezza o chiusura funzioni per tutti.\nLa manutenzione fa parte del progetto: pulire una zona senza attraversare il riparo, verificare gli accessi e distinguere il passaggio dei visitatori da quello dei custodi. La sicurezza non si giudica soltanto nel momento in cui il recinto è vuoto.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "Preparare un recinto sicuro",
       "folio": "22",
       "kind": "theory"
     },
     {
-      "image": "pages/page-23.svg?v=20261121-programma2",
+      "image": "pages/page-23.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno II · Lectio 1\nLe nozioni da ricordare\nPreparare un recinto sicuro\nFunzioni\nOgni area deve rispondere a un bisogno riconoscibile.\nAccessi\nUn ingresso comodo per i visitatori può essere inadatto al lavoro del custode.\nManutenzione\nUna struttura difficile da controllare può accumulare problemi nascosti.\nDomanda da discutere\nUn recinto che impedisce la fuga è automaticamente un buon ambiente?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "Preparare un recinto sicuro · Nozioni",
       "folio": "23",
       "kind": "theory"
     },
     {
-      "image": "pages/page-24.svg?v=20261121-programma2",
+      "image": "pages/page-24.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno II · Lectio 1\nIl confronto in aula\nPreparare un recinto sicuro · Scheda della lezione\nApertura\nUn recinto che impedisce la fuga è automaticamente un buon ambiente?\n1. Disegnare una struttura per una specie già studiata.\n2. Segnare percorso del custode, riparo e punti da controllare.\n3. Individuare un conflitto tra osservazione dei visitatori e quiete della creatura.\nDomanda di ripasso\nPerché contenimento e benessere non sono sinonimi?\nRisposta ragionata\nPerché impedire l’uscita non garantisce riposo, movimento, alimentazione e possibilità di sottrarsi al disturbo.",
       "title": "Preparare un recinto sicuro · Attività e ripasso",
       "folio": "24",
       "kind": "theory"
     },
     {
-      "image": "pages/page-25.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno II · Settimana I\nLo Snaso\nNiffler · La ricerca di ciò che luccica\nLo Snaso è una creatura scura dal muso allungato e dalle abitudini sotterranee. La sua attrazione per gli oggetti brillanti guida molte delle sue esplorazioni. Non va interpretata come una colpa morale né confusa con un bisogno di alimentarsi di metalli.\nIl repertorio ricorda il suo impiego nella ricerca di tesori e segnala che può danneggiare oggetti e ambienti domestici. La relativa affettuosità non risolve quindi il problema della sistemazione. Materiali, accessi e oggetti esposti devono essere preparati prima dell’incontro.\nCon uno Snaso si studia la prevenzione: togliere oggetti personali dalla zona di lavoro e prevedere un’attività di esplorazione autorizzata. La dimostrazione non consiste nell’inseguire la creatura tra i banchi. Il custode modifica le condizioni che renderebbero probabile il disordine.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 2 · Lezione 2",
+      "image": "pages/page-25.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno II · Settimana I\nLo Snaso\nNiffler · La ricerca di ciò che luccica\nLo Snaso è una creatura scura dal muso allungato e dalle abitudini sotterranee. La sua attrazione per gli oggetti brillanti guida molte delle sue esplorazioni. Non va interpretata come una colpa morale né confusa con un bisogno di alimentarsi di metalli.\nIl repertorio ricorda il suo impiego nella ricerca di tesori e segnala che può danneggiare oggetti e ambienti domestici. La relativa affettuosità non risolve quindi il problema della sistemazione. Materiali, accessi e oggetti esposti devono essere preparati prima dell’incontro.\nCon uno Snaso si studia la prevenzione: togliere oggetti personali dalla zona di lavoro e prevedere un’attività di esplorazione autorizzata. La dimostrazione non consiste nell’inseguire la creatura tra i banchi. Il custode modifica le condizioni che renderebbero probabile il disordine.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "Lo Snaso",
       "folio": "25",
       "kind": "theory"
     },
     {
-      "image": "pages/page-26.svg?v=20261121-programma2",
+      "image": "pages/page-26.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno II · Lectio 2\nLe nozioni da ricordare\nLo Snaso\nComportamento caratteristico\nL’interesse per il luccichio è un dato della specie, non un motivo per punirla.\nHabitat\nScavare ed esplorare richiedono una sistemazione diversa da una stanza piena di oggetti.\nPreparazione\nL’ordine dei materiali precede la presenza dell’animale.\nDomanda da discutere\nSe conosciamo già ciò che attrae uno Snaso, quale errore possiamo prevenire?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "Lo Snaso · Nozioni",
       "folio": "26",
       "kind": "theory"
     },
     {
-      "image": "pages/page-27.svg?v=20261121-programma2",
+      "image": "pages/page-27.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno II · Lectio 2\nIl confronto in aula\nLo Snaso · Scheda della lezione\nApertura\nSe conosciamo già ciò che attrae uno Snaso, quale errore possiamo prevenire?\n1. Esaminare un banco immaginario con monete, fibbie e strumenti.\n2. Separare ciò che serve alla dimostrazione da ciò che va riposto.\n3. Progettare un’esplorazione guidata senza gare di inseguimento.\nDomanda di ripasso\nUn animale affettuoso è necessariamente adatto a essere lasciato libero in casa?\nRisposta ragionata\nNo. Il comportamento verso le persone e le conseguenze sull’ambiente sono aspetti differenti.",
       "title": "Lo Snaso · Attività e ripasso",
       "folio": "27",
       "kind": "theory"
     },
     {
-      "image": "pages/page-28.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno II · Settimana II\nIl Diricawl\nScomparire come risposta al pericolo\nIl Diricawl è un uccello originario di Mauritius, robusto e incapace di volare. La difesa più caratteristica consiste nello scomparire e ricomparire altrove, anziché affidarsi al volo.\nUn’osservazione mal preparata può quindi interrompersi senza che l’animale lasci il luogo attraverso un passaggio visibile. Questa capacità non dimostra docilità né invita a provocare la fuga. La posizione degli osservatori e la quiete dell’ambiente restano importanti.\nNel confronto con una specie comune si impara che una barriera fisica non risolve necessariamente ogni problema di custodia. Le condizioni effettive di gestione vengono stabilite da persone competenti. La lezione scolastica riguarda riconoscimento, registrazione e scelta di non forzare l’incontro.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 2 · Lezione 3",
+      "image": "pages/page-28.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno II · Settimana II\nIl Diricawl\nScomparire come risposta al pericolo\nIl Diricawl è un uccello originario di Mauritius, robusto e incapace di volare. La difesa più caratteristica consiste nello scomparire e ricomparire altrove, anziché affidarsi al volo.\nUn’osservazione mal preparata può quindi interrompersi senza che l’animale lasci il luogo attraverso un passaggio visibile. Questa capacità non dimostra docilità né invita a provocare la fuga. La posizione degli osservatori e la quiete dell’ambiente restano importanti.\nNel confronto con una specie comune si impara che una barriera fisica non risolve necessariamente ogni problema di custodia. Le condizioni effettive di gestione vengono stabilite da persone competenti. La lezione scolastica riguarda riconoscimento, registrazione e scelta di non forzare l’incontro.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "Il Diricawl",
       "folio": "28",
       "kind": "theory"
     },
     {
-      "image": "pages/page-29.svg?v=20261121-programma2",
+      "image": "pages/page-29.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno II · Lectio 3\nLe nozioni da ricordare\nIl Diricawl\nRiconoscimento\nL’incapacità di volare non implica incapacità di sottrarsi rapidamente a un disturbo.\nDifesa\nUna capacità straordinaria può servire a evitare il contatto, non a cercarlo.\nRegistrazione\nSi annota l’ultima posizione osservata senza inventare la destinazione.\nDomanda da discutere\nChe cosa cambierebbe nel progetto di un recinto se la creatura non dipendesse dalle sole uscite fisiche?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "Il Diricawl · Nozioni",
       "folio": "29",
       "kind": "theory"
     },
     {
-      "image": "pages/page-30.svg?v=20261121-programma2",
+      "image": "pages/page-30.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno II · Lectio 3\nIl confronto in aula\nIl Diricawl · Scheda della lezione\nApertura\nChe cosa cambierebbe nel progetto di un recinto se la creatura non dipendesse dalle sole uscite fisiche?\n1. Confrontare un recinto ordinario con i problemi posti dal Diricawl.\n2. Descrivere una scomparsa distinguendo ciò che è stato visto dalle ipotesi.\n3. Indicare quali dettagli il docente dovrebbe chiarire prima di una dimostrazione.\nDomanda di ripasso\nUna creatura scomparsa deve essere dichiarata fuggita attraverso una breccia?\nRisposta ragionata\nNo. La ricostruzione deve considerare le capacità della specie e i limiti dell’osservazione.",
       "title": "Il Diricawl · Attività e ripasso",
       "folio": "30",
       "kind": "theory"
     },
     {
-      "image": "pages/page-31.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno II · Settimana II\nIl Mooncalf\nRitmi notturni e osservazione discreta\nIl Mooncalf ha corpo chiaro, occhi sporgenti e piedi larghi. È schivo e viene osservato fuori dalla tana nelle notti di luna piena. I movimenti collettivi descritti nei repertori sono parte del suo interesse naturalistico.\nL’osservazione richiede di rispettare orario e distanza: non si trasforma il ritmo della creatura per comodità della classe. Una mancata comparsa può avere più spiegazioni e non dimostra che il luogo sia privo di animali.\nIl materiale lasciato dalla specie ha anche un interesse per la coltivazione magica. La cura del territorio viene prima della raccolta: non si attraversa o disturba un’area frequentata soltanto per ottenere una risorsa. Gli allievi lavorano su registri e progetti di osservazione autorizzati.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 2 · Lezione 4",
+      "image": "pages/page-31.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno II · Settimana II\nIl Mooncalf\nRitmi notturni e osservazione discreta\nIl Mooncalf ha corpo chiaro, occhi sporgenti e piedi larghi. È schivo e viene osservato fuori dalla tana nelle notti di luna piena. I movimenti collettivi descritti nei repertori sono parte del suo interesse naturalistico.\nL’osservazione richiede di rispettare orario e distanza: non si trasforma il ritmo della creatura per comodità della classe. Una mancata comparsa può avere più spiegazioni e non dimostra che il luogo sia privo di animali.\nIl materiale lasciato dalla specie ha anche un interesse per la coltivazione magica. La cura del territorio viene prima della raccolta: non si attraversa o disturba un’area frequentata soltanto per ottenere una risorsa. Gli allievi lavorano su registri e progetti di osservazione autorizzati.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "Il Mooncalf",
       "folio": "31",
       "kind": "theory"
     },
     {
-      "image": "pages/page-32.svg?v=20261121-programma2",
+      "image": "pages/page-32.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno II · Lectio 4\nLe nozioni da ricordare\nIl Mooncalf\nRitmo\nL’orario umano non è la misura universale delle attività delle creature.\nTracce\nUn segno di presenza richiede luogo, condizioni e possibilità di confronto.\nRisorse\nUn’utilità agricola non equivale a un permesso di prelievo.\nDomanda da discutere\nÈ corretto giudicare inattiva una creatura notturna soltanto perché di giorno non si mostra?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "Il Mooncalf · Nozioni",
       "folio": "32",
       "kind": "theory"
     },
     {
-      "image": "pages/page-33.svg?v=20261121-programma2",
+      "image": "pages/page-33.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno II · Lectio 4\nIl confronto in aula\nIl Mooncalf · Scheda della lezione\nApertura\nÈ corretto giudicare inattiva una creatura notturna soltanto perché di giorno non si mostra?\n1. Preparare una scheda con fase lunare, ora e condizioni del luogo.\n2. Proporre un punto di osservazione che lasci libera l’area frequentata.\n3. Riprendere recinto, Snaso e Diricawl per confrontare tre necessità differenti.\nDomanda di ripasso\nSe non vediamo un Mooncalf, possiamo escluderne la presenza?\nRisposta ragionata\nNo. Ritmo, riparo e condizioni dell’osservazione possono limitarne la visibilità.\nConcluso il ciclo di due settimane. Si prosegue con l’anno III.",
       "title": "Il Mooncalf · Attività e ripasso",
       "folio": "33",
       "kind": "theory"
     },
     {
-      "image": "pages/page-34.svg?v=20261121-programma2",
+      "image": "pages/page-34.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno III\nPrime responsabilità\nAnnus Tertius\nComprendere avvicinamento, alimentazione e rischi delle capacità magiche.\nL’annualità\nDue settimane. Due lezioni ogni settimana. Quattro incontri, ciascuno con spiegazione, nozioni e lavoro in aula.",
       "title": "Prime responsabilità",
       "folio": "34",
       "kind": "divider"
     },
     {
-      "image": "pages/page-35.svg?v=20261121-programma2",
+      "image": "pages/page-35.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno III\nIl programma dell’anno\nDue settimane · Quattro lezioni\nSettimana I\nLezione 1 · Avvicinarsi senza spaventare 36\nLa distanza come parte dell’incontro\nLezione 2 · Alimentazione e arricchimento 39\nDieta, ricerca e arricchimento dell’ambiente\nSettimana II\nLezione 3 · Il Fwooper 42\nPiumaggio vistoso e rischio sonoro\nLezione 4 · L'Ippogrifo 45\nIl rispetto non è un gesto meccanico\nTraguardo\nComprendere avvicinamento, alimentazione e rischi delle capacità magiche.\nLe tre pagine di ogni lezione uniscono spiegazione, nozioni e confronto. Dopo il quarto incontro si passa all’annualità successiva.",
       "title": "Il programma dell’anno",
       "folio": "35",
       "kind": "theory"
     },
     {
-      "image": "pages/page-36.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno III · Settimana I\nAvvicinarsi senza spaventare\nLa distanza come parte dell’incontro\nAvvicinarsi non significa avanzare fino a ottenere una reazione. Prima si osserva se la creatura interrompe un’attività, si ritira o orienta l’attenzione verso il gruppo. Il confronto va fatto con il comportamento abituale della specie e dell’individuo.\nRumori, oggetti portati in mano e presenza di più persone possono cambiare l’incontro. Un custode prevedibile prepara i movimenti e mantiene gli accessi liberi. Se l’animale arretra, colmare subito la distanza può togliere valore alla sua possibilità di ritirarsi.\nNon esiste un saluto valido per tutte le creature. Il corso distingue i princìpi generali dalle procedure specifiche che saranno mostrate dal docente. Fermarsi prima del contatto può essere il risultato corretto di una buona osservazione.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 3 · Lezione 1",
+      "image": "pages/page-36.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno III · Settimana I\nAvvicinarsi senza spaventare\nLa distanza come parte dell’incontro\nAvvicinarsi non significa avanzare fino a ottenere una reazione. Prima si osserva se la creatura interrompe un’attività, si ritira o orienta l’attenzione verso il gruppo. Il confronto va fatto con il comportamento abituale della specie e dell’individuo.\nRumori, oggetti portati in mano e presenza di più persone possono cambiare l’incontro. Un custode prevedibile prepara i movimenti e mantiene gli accessi liberi. Se l’animale arretra, colmare subito la distanza può togliere valore alla sua possibilità di ritirarsi.\nNon esiste un saluto valido per tutte le creature. Il corso distingue i princìpi generali dalle procedure specifiche che saranno mostrate dal docente. Fermarsi prima del contatto può essere il risultato corretto di una buona osservazione.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "Avvicinarsi senza spaventare",
       "folio": "36",
       "kind": "theory"
     },
     {
-      "image": "pages/page-37.svg?v=20261121-programma2",
+      "image": "pages/page-37.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno III · Lectio 1\nLe nozioni da ricordare\nAvvicinarsi senza spaventare\nPrevedibilità\nMovimenti preparati riducono cambiamenti bruschi della situazione.\nSegnale e contesto\nUn singolo gesto non va interpretato separatamente dall’ambiente.\nInterruzione\nSospendere l’avvicinamento non equivale a fallire la lezione.\nDomanda da discutere\nSe l’animale si ritira, che cosa accade se noi avanziamo della stessa distanza?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "Avvicinarsi senza spaventare · Nozioni",
       "folio": "37",
       "kind": "theory"
     },
     {
-      "image": "pages/page-38.svg?v=20261121-programma2",
+      "image": "pages/page-38.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno III · Lectio 1\nIl confronto in aula\nAvvicinarsi senza spaventare · Scheda della lezione\nApertura\nSe l’animale si ritira, che cosa accade se noi avanziamo della stessa distanza?\n1. Distribuire i ruoli di osservatore, custode e registratore in una scena senza animali.\n2. Segnare una zona di quiete e un limite per il gruppo.\n3. Decidere in anticipo quale cambiamento richieda di fermarsi.\nDomanda di ripasso\nPerché una dimostrazione può riuscire anche senza toccare la creatura?\nRisposta ragionata\nPerché il suo obiettivo può essere comprendere i limiti dell’avvicinamento e conservare condizioni adatte all’animale.",
       "title": "Avvicinarsi senza spaventare · Attività e ripasso",
       "folio": "38",
       "kind": "theory"
     },
     {
-      "image": "pages/page-39.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno III · Settimana I\nAlimentazione e arricchimento\nDieta, ricerca e arricchimento dell’ambiente\nConoscere ciò di cui una specie si nutre è diverso dall’indovinare la sua dieta dall’aspetto. Il Jobberknoll e la Fenice sono entrambi uccelli, ma i repertori ne descrivono alimentazioni differenti. Quantità, conservazione e gestione concreta vengono stabilite dal custode competente.\nL’arricchimento offre possibilità di esplorare, cercare o scegliere compatibili con i comportamenti della creatura. Non serve soltanto a intrattenere chi osserva. Un oggetto nuovo può anche generare evitamento, perciò la sua introduzione richiede riscontro.\nIl registro collega cibo offerto, consumo osservato e condizioni della giornata. Una ciotola vuota non prova da sola che l’animale abbia mangiato: altre creature o uno spostamento possono spiegare il risultato. La continuità permette confronti più utili di una sola impressione.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 3 · Lezione 2",
+      "image": "pages/page-39.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno III · Settimana I\nAlimentazione e arricchimento\nDieta, ricerca e arricchimento dell’ambiente\nConoscere ciò di cui una specie si nutre è diverso dall’indovinare la sua dieta dall’aspetto. Il Jobberknoll e la Fenice sono entrambi uccelli, ma i repertori ne descrivono alimentazioni differenti. Quantità, conservazione e gestione concreta vengono stabilite dal custode competente.\nL’arricchimento offre possibilità di esplorare, cercare o scegliere compatibili con i comportamenti della creatura. Non serve soltanto a intrattenere chi osserva. Un oggetto nuovo può anche generare evitamento, perciò la sua introduzione richiede riscontro.\nIl registro collega cibo offerto, consumo osservato e condizioni della giornata. Una ciotola vuota non prova da sola che l’animale abbia mangiato: altre creature o uno spostamento possono spiegare il risultato. La continuità permette confronti più utili di una sola impressione.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "Alimentazione e arricchimento",
       "folio": "39",
       "kind": "theory"
     },
     {
-      "image": "pages/page-40.svg?v=20261121-programma2",
+      "image": "pages/page-40.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno III · Lectio 2\nLe nozioni da ricordare\nAlimentazione e arricchimento\nDieta\nLa parentela nell’aspetto non rende identiche le necessità alimentari.\nArricchimento\nIntroduce opportunità adatte alla specie, con possibilità di scelta e ritiro.\nVerifica\nIl materiale offerto e quello effettivamente consumato sono dati distinti.\nDomanda da discutere\nUn’attività interessante per i visitatori è necessariamente utile alla creatura?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "Alimentazione e arricchimento · Nozioni",
       "folio": "40",
       "kind": "theory"
     },
     {
-      "image": "pages/page-41.svg?v=20261121-programma2",
+      "image": "pages/page-41.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno III · Lectio 2\nIl confronto in aula\nAlimentazione e arricchimento · Scheda della lezione\nApertura\nUn’attività interessante per i visitatori è necessariamente utile alla creatura?\n1. Scegliere una specie studiata e proporre un’attività compatibile con le sue abitudini.\n2. Indicare un possibile segnale di utilizzo e uno di evitamento.\n3. Compilare una riga di registro distinguendo offerta, consumo e dubbi.\nDomanda di ripasso\nPerché non basta copiare la dieta di una creatura simile?\nRisposta ragionata\nPerché bisogni e abitudini devono essere ricostruiti per la specie e l’individuo, non dedotti da una somiglianza esterna.",
       "title": "Alimentazione e arricchimento · Attività e ripasso",
       "folio": "41",
       "kind": "theory"
     },
     {
-      "image": "pages/page-42.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno III · Settimana II\nIl Fwooper\nPiumaggio vistoso e rischio sonoro\nIl Fwooper è un uccello africano dal piumaggio vivace. L’interesse per il suo aspetto non deve far dimenticare la caratteristica più delicata: l’ascolto del canto può compromettere gravemente chi vi è esposto.\nIl repertorio associa la custodia a licenza e a un controllo magico del suono mantenuto da persone competenti. Queste condizioni appartengono alla gestione specialistica. La lezione non insegna una nuova formula di Incantesimi e non propone un ascolto diretto per verificare il pericolo.\nSi lavora su descrizioni, tavole e verifica delle condizioni predisposte dal docente. Il caso chiarisce che una protezione è parte di un’organizzazione: la sua presenza non autorizza gli studenti a modificare autonomamente la gestione della creatura.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 3 · Lezione 3",
+      "image": "pages/page-42.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno III · Settimana II\nIl Fwooper\nPiumaggio vistoso e rischio sonoro\nIl Fwooper è un uccello africano dal piumaggio vivace. L’interesse per il suo aspetto non deve far dimenticare la caratteristica più delicata: l’ascolto del canto può compromettere gravemente chi vi è esposto.\nIl repertorio associa la custodia a licenza e a un controllo magico del suono mantenuto da persone competenti. Queste condizioni appartengono alla gestione specialistica. La lezione non insegna una nuova formula di Incantesimi e non propone un ascolto diretto per verificare il pericolo.\nSi lavora su descrizioni, tavole e verifica delle condizioni predisposte dal docente. Il caso chiarisce che una protezione è parte di un’organizzazione: la sua presenza non autorizza gli studenti a modificare autonomamente la gestione della creatura.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "Il Fwooper",
       "folio": "42",
       "kind": "theory"
     },
     {
-      "image": "pages/page-43.svg?v=20261121-programma2",
+      "image": "pages/page-43.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno III · Lectio 3\nLe nozioni da ricordare\nIl Fwooper\nRischio non visibile\nUn animale può apparire calmo e presentare comunque un pericolo legato alle sue capacità.\nCustodia specialistica\nIl requisito di un controllo competente non viene sostituito dall’interesse dello studente.\nConoscenza e permesso\nRiconoscere una misura protettiva non equivale a saperla mantenere.\nDomanda da discutere\nPerché il canto di un uccello non è sempre un’esperienza innocua?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "Il Fwooper · Nozioni",
       "folio": "43",
       "kind": "theory"
     },
     {
-      "image": "pages/page-44.svg?v=20261121-programma2",
+      "image": "pages/page-44.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno III · Lectio 3\nIl confronto in aula\nIl Fwooper · Scheda della lezione\nApertura\nPerché il canto di un uccello non è sempre un’esperienza innocua?\n1. Individuare in una scheda preparata i controlli di competenza del docente.\n2. Separare osservazione del piumaggio ed esposizione al suono.\n3. Preparare un caso teorico nel quale la dimostrazione debba essere rinviata.\nDomanda di ripasso\nBisogna ascoltare il canto per dimostrare di conoscere il Fwooper?\nRisposta ragionata\nNo. La conoscenza del rischio permette proprio di evitare un’esposizione inutile.",
       "title": "Il Fwooper · Attività e ripasso",
       "folio": "44",
       "kind": "theory"
     },
     {
-      "image": "pages/page-45.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno III · Settimana II\nL'Ippogrifo\nIl rispetto non è un gesto meccanico\nL’Ippogrifo unisce caratteri equini e aviarî: corpo da cavallo, capo, becco e arti anteriori da grande aquila. Il repertorio lo classifica XXX e ne affida la gestione a persone preparate.\nIl contatto visivo e l’inchino appartengono alla descrizione del suo avvicinamento. La risposta della creatura deve essere attesa e valutata: ripetere un gesto non garantisce che ogni individuo e ogni situazione siano pronti al contatto. La presenza del docente resta parte della dimostrazione.\nÈ una specie che si nutre anche di insetti e piccoli animali; il suo nido e le fasi di crescita richiedono spazio e attenzione. Il corso tratta cura e riconoscimento, senza trasformare l’incontro in una prova di volo o di coraggio personale.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 3 · Lezione 4",
+      "image": "pages/page-45.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno III · Settimana II\nL'Ippogrifo\nIl rispetto non è un gesto meccanico\nL’Ippogrifo unisce caratteri equini e aviarî: corpo da cavallo, capo, becco e arti anteriori da grande aquila. Il repertorio lo classifica XXX e ne affida la gestione a persone preparate.\nIl contatto visivo e l’inchino appartengono alla descrizione del suo avvicinamento. La risposta della creatura deve essere attesa e valutata: ripetere un gesto non garantisce che ogni individuo e ogni situazione siano pronti al contatto. La presenza del docente resta parte della dimostrazione.\nÈ una specie che si nutre anche di insetti e piccoli animali; il suo nido e le fasi di crescita richiedono spazio e attenzione. Il corso tratta cura e riconoscimento, senza trasformare l’incontro in una prova di volo o di coraggio personale.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "L'Ippogrifo",
       "folio": "45",
       "kind": "theory"
     },
     {
-      "image": "pages/page-46.svg?v=20261121-programma2",
+      "image": "pages/page-46.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno III · Lectio 4\nLe nozioni da ricordare\nL'Ippogrifo\nStruttura\nLa descrizione deve considerare insieme parti aviarie ed equine.\nRisposta\nUn avvicinamento prevede anche la possibilità di non procedere.\nCompetenza\nUn gesto appreso non sostituisce la gestione dell’incontro da parte dell’esperto.\nDomanda da discutere\nEseguire correttamente un saluto basta se la creatura non ricambia?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "L'Ippogrifo · Nozioni",
       "folio": "46",
       "kind": "theory"
     },
     {
-      "image": "pages/page-47.svg?v=20261121-programma2",
+      "image": "pages/page-47.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno III · Lectio 4\nIl confronto in aula\nL'Ippogrifo · Scheda della lezione\nApertura\nEseguire correttamente un saluto basta se la creatura non ricambia?\n1. Ricostruire su tavola la sequenza di un avvicinamento guidato.\n2. Indicare il punto nel quale attendere il riscontro del docente.\n3. Confrontare l’incontro con il Fwooper: capacità diverse richiedono controlli diversi.\nDomanda di ripasso\nIl mancato contatto può costituire una decisione corretta?\nRisposta ragionata\nSì. Il rispetto comprende riconoscere quando le condizioni non permettono di avanzare.\nConcluso il ciclo di due settimane. Si prosegue con l’anno IV.",
       "title": "L'Ippogrifo · Attività e ripasso",
       "folio": "47",
       "kind": "theory"
     },
     {
-      "image": "pages/page-48.svg?v=20261121-programma2",
+      "image": "pages/page-48.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno IV\nTutela e metodo\nAnnus Quartus\nDocumentare, coordinare e riconoscere i limiti dell’intervento scolastico.\nL’annualità\nDue settimane. Due lezioni ogni settimana. Quattro incontri, ciascuno con spiegazione, nozioni e lavoro in aula.",
       "title": "Tutela e metodo",
       "folio": "48",
       "kind": "divider"
     },
     {
-      "image": "pages/page-49.svg?v=20261121-programma2",
+      "image": "pages/page-49.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno IV\nIl programma dell’anno\nDue settimane · Quattro lezioni\nSettimana I\nLezione 1 · Pronto soccorso non invasivo 50\nOsservazione e primo supporto non invasivo\nLezione 2 · L'Unicorno 53\nEtà, diffidenza e rispetto della distanza\nSettimana II\nLezione 3 · Registri, quarantena e trasporto 56\nQuarantena, spostamenti e passaggi di consegne\nLezione 4 · Lavorare in coppia con una creatura 59\nComunicazioni semplici e responsabilità riconoscibili\nTraguardo\nDocumentare, coordinare e riconoscere i limiti dell’intervento scolastico.\nLe tre pagine di ogni lezione uniscono spiegazione, nozioni e confronto. Dopo il quarto incontro si passa all’annualità successiva.",
       "title": "Il programma dell’anno",
       "folio": "49",
       "kind": "theory"
     },
     {
-      "image": "pages/page-50.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno IV · Settimana I\nPronto soccorso non invasivo\nOsservazione e primo supporto non invasivo\nUna creatura che cambia postura, alimentazione o attività richiede attenzione, ma lo studente non deve trasformare ogni variazione in una diagnosi. Si confrontano condizioni abituali, eventi recenti e possibili fonti di disturbo.\nIl primo compito è avvisare il docente e rendere chiara la scena. Non si somministrano preparati, non si tentano incantesimi curativi e non si manipola un animale per ottenere una reazione. La competenza specialistica riguarda sia la creatura sia le conseguenze dell’intervento.\nUna comunicazione utile specifica specie, luogo, momento e cambiamento osservato. Il gruppo può ridurre il proprio disturbo e mantenere ordinati gli accessi seguendo le indicazioni ricevute. Questo supporto è distinto dal trattamento della lesione.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 4 · Lezione 1",
+      "image": "pages/page-50.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno IV · Settimana I\nPronto soccorso non invasivo\nOsservazione e primo supporto non invasivo\nUna creatura che cambia postura, alimentazione o attività richiede attenzione, ma lo studente non deve trasformare ogni variazione in una diagnosi. Si confrontano condizioni abituali, eventi recenti e possibili fonti di disturbo.\nIl primo compito è avvisare il docente e rendere chiara la scena. Non si somministrano preparati, non si tentano incantesimi curativi e non si manipola un animale per ottenere una reazione. La competenza specialistica riguarda sia la creatura sia le conseguenze dell’intervento.\nUna comunicazione utile specifica specie, luogo, momento e cambiamento osservato. Il gruppo può ridurre il proprio disturbo e mantenere ordinati gli accessi seguendo le indicazioni ricevute. Questo supporto è distinto dal trattamento della lesione.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "Pronto soccorso non invasivo",
       "folio": "50",
       "kind": "theory"
     },
     {
-      "image": "pages/page-51.svg?v=20261121-programma2",
+      "image": "pages/page-51.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno IV · Lectio 1\nLe nozioni da ricordare\nPronto soccorso non invasivo\nSegnalazione\nRiferisce dati e sequenze senza attribuire già una causa certa.\nSupporto\nOrganizzare lo spazio è diverso dal curare una lesione.\nCompetenza\nUna conoscenza generale delle creature non autorizza interventi medici.\nDomanda da discutere\nQuali informazioni servono a un esperto che non era presente?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "Pronto soccorso non invasivo · Nozioni",
       "folio": "51",
       "kind": "theory"
     },
     {
-      "image": "pages/page-52.svg?v=20261121-programma2",
+      "image": "pages/page-52.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno IV · Lectio 1\nIl confronto in aula\nPronto soccorso non invasivo · Scheda della lezione\nApertura\nQuali informazioni servono a un esperto che non era presente?\n1. Leggere un caso immaginario con un cambiamento improvviso di comportamento.\n2. Preparare un messaggio con fatti, luogo e momento.\n3. Separare i compiti degli osservatori dalle decisioni del docente competente.\nDomanda di ripasso\nPerché evitare una diagnosi affrettata non significa ignorare il problema?\nRisposta ragionata\nPerché si può segnalare tempestivamente una variazione senza inventarne la causa e senza aggiungere un intervento inadeguato.",
       "title": "Pronto soccorso non invasivo · Attività e ripasso",
       "folio": "52",
       "kind": "theory"
     },
     {
-      "image": "pages/page-53.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno IV · Settimana I\nL'Unicorno\nEtà, diffidenza e rispetto della distanza\nL’Unicorno vive nelle foreste dell’Europa settentrionale. Gli adulti presentano un manto bianco e un solo corno; il repertorio descrive puledri dorati e una fase argentea prima della maturità. La colorazione deve quindi essere letta insieme all’età.\nÈ una creatura veloce e generalmente restia al contatto umano. La preferenza descritta per alcuni tipi di avvicinamento non rende uniforme il comportamento di ogni individuo. La dimostrazione si prepara senza accerchiamento e senza inseguimento.\nPelo, corno e sangue sono associati a proprietà magiche. La lezione li studia come nozioni, non come un elenco di materiali da ottenere. L’animale non perde le proprie necessità perché una sua parte interessa a un’altra disciplina.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 4 · Lezione 2",
+      "image": "pages/page-53.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno IV · Settimana I\nL'Unicorno\nEtà, diffidenza e rispetto della distanza\nL’Unicorno vive nelle foreste dell’Europa settentrionale. Gli adulti presentano un manto bianco e un solo corno; il repertorio descrive puledri dorati e una fase argentea prima della maturità. La colorazione deve quindi essere letta insieme all’età.\nÈ una creatura veloce e generalmente restia al contatto umano. La preferenza descritta per alcuni tipi di avvicinamento non rende uniforme il comportamento di ogni individuo. La dimostrazione si prepara senza accerchiamento e senza inseguimento.\nPelo, corno e sangue sono associati a proprietà magiche. La lezione li studia come nozioni, non come un elenco di materiali da ottenere. L’animale non perde le proprie necessità perché una sua parte interessa a un’altra disciplina.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "L'Unicorno",
       "folio": "53",
       "kind": "theory"
     },
     {
-      "image": "pages/page-54.svg?v=20261121-programma2",
+      "image": "pages/page-54.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno IV · Lectio 2\nLe nozioni da ricordare\nL'Unicorno\nCrescita\nIl colore del manto può indicare una fase vitale, non una specie differente.\nClassificazione\nIl grado XXXX richiede conoscenza specialistica e non va letto come semplice cattiveria.\nPrelievo\nIl valore di un materiale non costituisce autorizzazione a raccoglierlo o procurarlo.\nDomanda da discutere\nUna creatura molto celebrata può avere bisogno soprattutto di essere lasciata in quiete?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "L'Unicorno · Nozioni",
       "folio": "54",
       "kind": "theory"
     },
     {
-      "image": "pages/page-55.svg?v=20261121-programma2",
+      "image": "pages/page-55.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno IV · Lectio 2\nIl confronto in aula\nL'Unicorno · Scheda della lezione\nApertura\nUna creatura molto celebrata può avere bisogno soprattutto di essere lasciata in quiete?\n1. Confrontare tre descrizioni di manto nelle diverse età.\n2. Preparare un punto di osservazione che non chiuda la via di ritirata.\n3. Distinguere riconoscimento di una proprietà e decisione sulla raccolta di materiali.\nDomanda di ripasso\nIl colore dorato di un giovane esclude che si tratti di un Unicorno?\nRisposta ragionata\nNo. Il repertorio descrive cambiamenti del manto durante la crescita.",
       "title": "L'Unicorno · Attività e ripasso",
       "folio": "55",
       "kind": "theory"
     },
     {
-      "image": "pages/page-56.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno IV · Settimana II\nRegistri, quarantena e trasporto\nQuarantena, spostamenti e passaggi di consegne\nLa cura può coinvolgere persone che lavorano in momenti diversi. Il registro conserva informazioni su alimentazione, attività, interventi e cambiamenti dell’ambiente. Un passaggio di consegne deve rendere riconoscibile anche ciò che non è stato verificato.\nL’osservazione separata di un nuovo arrivo richiede un’organizzazione stabilita dall’esperto. Specie, condizioni e contatti precedenti influenzano le decisioni: non si inventa un numero di giorni valido per ogni creatura.\nIl trasporto comprende destinazione, percorso, responsabilità e necessità dell’animale. Lo studente può confrontare un piano e individuarne le lacune. Preparare un contenitore non equivale ad avere il permesso o la competenza per spostare una specie.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 4 · Lezione 3",
+      "image": "pages/page-56.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno IV · Settimana II\nRegistri, quarantena e trasporto\nQuarantena, spostamenti e passaggi di consegne\nLa cura può coinvolgere persone che lavorano in momenti diversi. Il registro conserva informazioni su alimentazione, attività, interventi e cambiamenti dell’ambiente. Un passaggio di consegne deve rendere riconoscibile anche ciò che non è stato verificato.\nL’osservazione separata di un nuovo arrivo richiede un’organizzazione stabilita dall’esperto. Specie, condizioni e contatti precedenti influenzano le decisioni: non si inventa un numero di giorni valido per ogni creatura.\nIl trasporto comprende destinazione, percorso, responsabilità e necessità dell’animale. Lo studente può confrontare un piano e individuarne le lacune. Preparare un contenitore non equivale ad avere il permesso o la competenza per spostare una specie.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "Registri, quarantena e trasporto",
       "folio": "56",
       "kind": "theory"
     },
     {
-      "image": "pages/page-57.svg?v=20261121-programma2",
+      "image": "pages/page-57.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno IV · Lectio 3\nLe nozioni da ricordare\nRegistri, quarantena e trasporto\nConsegna\nDeve permettere a un’altra persona di capire che cosa sia stato fatto e che cosa resti da controllare.\nQuarantena\nÈ una misura gestita secondo indicazioni specifiche, non una durata universale scelta dagli studenti.\nTrasporto\nLe esigenze dipendono dalla specie e dalla situazione del singolo animale.\nDomanda da discutere\nChi subentra a un custode può lavorare bene con la sola frase “tutto normale”?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "Registri, quarantena e trasporto · Nozioni",
       "folio": "57",
       "kind": "theory"
     },
     {
-      "image": "pages/page-58.svg?v=20261121-programma2",
+      "image": "pages/page-58.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno IV · Lectio 3\nIl confronto in aula\nRegistri, quarantena e trasporto · Scheda della lezione\nApertura\nChi subentra a un custode può lavorare bene con la sola frase “tutto normale”?\n1. Compilare una scheda con identificazione, osservazioni e compiti ancora aperti.\n2. Leggere un piano di spostamento immaginario e individuare un’informazione mancante.\n3. Separare la pianificazione scolastica dall’esecuzione autorizzata.\nDomanda di ripasso\nPerché una durata unica di osservazione separata non basta per tutte le creature?\nRisposta ragionata\nPerché condizioni, specie e storia dei contatti richiedono valutazione specifica.",
       "title": "Registri, quarantena e trasporto · Attività e ripasso",
       "folio": "58",
       "kind": "theory"
     },
     {
-      "image": "pages/page-59.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno IV · Settimana II\nLavorare in coppia con una creatura\nComunicazioni semplici e responsabilità riconoscibili\nLavorare in coppia non significa avvicinarsi in due contemporaneamente. Un custode può seguire la creatura mentre l’altro tiene il registro e osserva le condizioni del gruppo. I ruoli vengono stabiliti prima di iniziare.\nUn segnale concordato deve avere un significato chiaro: attendere, fermarsi o chiedere il docente. Più voci che impartiscono indicazioni diverse possono rendere confusa una situazione già delicata.\nAl termine si confrontano ciò che ciascuno ha osservato e le decisioni prese. Le differenze non servono a eleggere il miglior osservatore, ma a migliorare la ricostruzione. L’affidabilità comprende la capacità di riferire anche il proprio dubbio.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 4 · Lezione 4",
+      "image": "pages/page-59.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno IV · Settimana II\nLavorare in coppia con una creatura\nComunicazioni semplici e responsabilità riconoscibili\nLavorare in coppia non significa avvicinarsi in due contemporaneamente. Un custode può seguire la creatura mentre l’altro tiene il registro e osserva le condizioni del gruppo. I ruoli vengono stabiliti prima di iniziare.\nUn segnale concordato deve avere un significato chiaro: attendere, fermarsi o chiedere il docente. Più voci che impartiscono indicazioni diverse possono rendere confusa una situazione già delicata.\nAl termine si confrontano ciò che ciascuno ha osservato e le decisioni prese. Le differenze non servono a eleggere il miglior osservatore, ma a migliorare la ricostruzione. L’affidabilità comprende la capacità di riferire anche il proprio dubbio.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "Lavorare in coppia con una creatura",
       "folio": "59",
       "kind": "theory"
     },
     {
-      "image": "pages/page-60.svg?v=20261121-programma2",
+      "image": "pages/page-60.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno IV · Lectio 4\nLe nozioni da ricordare\nLavorare in coppia con una creatura\nRuoli\nSeparare osservazione, registrazione e comunicazione riduce sovrapposizioni.\nSegnali\nUna parola breve deve corrispondere a una decisione già concordata.\nBilancio\nIl confronto finale distingue fatti comuni, differenze e questioni aperte.\nDomanda da discutere\nDue persone che vogliono entrambe guidare l’incontro rendono il lavoro più ordinato?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "Lavorare in coppia con una creatura · Nozioni",
       "folio": "60",
       "kind": "theory"
     },
     {
-      "image": "pages/page-61.svg?v=20261121-programma2",
+      "image": "pages/page-61.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno IV · Lectio 4\nIl confronto in aula\nLavorare in coppia con una creatura · Scheda della lezione\nApertura\nDue persone che vogliono entrambe guidare l’incontro rendono il lavoro più ordinato?\n1. Simulare un controllo del recinto senza animali, assegnando due ruoli.\n2. Inserire un cambiamento del quale solo l’osservatore si accorga.\n3. Concludere con una consegna scritta e il ripasso del quarto anno.\nDomanda di ripasso\nPerché un buon lavoro di squadra comincia prima dell’arrivo della creatura?\nRisposta ragionata\nPerché ruoli, segnali e limiti devono essere chiari prima che sia necessario usarli.\nConcluso il ciclo di due settimane. Si prosegue con l’anno V.",
       "title": "Lavorare in coppia con una creatura · Attività e ripasso",
       "folio": "61",
       "kind": "theory"
     },
     {
-      "image": "pages/page-62.svg?v=20261121-programma2",
+      "image": "pages/page-62.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno V\nSpecie eccezionali\nAnnus Quintus\nConoscere creature straordinarie senza ridurle alle proprietà dei loro materiali.\nL’annualità\nDue settimane. Due lezioni ogni settimana. Quattro incontri, ciascuno con spiegazione, nozioni e lavoro in aula.",
       "title": "Specie eccezionali",
       "folio": "62",
       "kind": "divider"
     },
     {
-      "image": "pages/page-63.svg?v=20261121-programma2",
+      "image": "pages/page-63.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno V\nIl programma dell’anno\nDue settimane · Quattro lezioni\nSettimana I\nLezione 1 · La Fenice 64\nUn ciclo vitale straordinario\nLezione 2 · Piume, tracce e segni di presenza 67\nPiume, impronte e materiali lasciati\nSettimana II\nLezione 3 · Etica della rarità e del segreto 70\nTutela, discrezione e curiosità\nLezione 4 · Progettare ambienti adatti 73\nIl buon ambiente non è uguale per tutti\nTraguardo\nConoscere creature straordinarie senza ridurle alle proprietà dei loro materiali.\nLe tre pagine di ogni lezione uniscono spiegazione, nozioni e confronto. Dopo il quarto incontro si passa all’annualità successiva.",
       "title": "Il programma dell’anno",
       "folio": "63",
       "kind": "theory"
     },
     {
-      "image": "pages/page-64.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno V · Settimana I\nLa Fenice\nUn ciclo vitale straordinario\nLa Fenice è un uccello scarlatto con coda, becco e artigli dorati. Nei repertori è associata a regioni montuose di Egitto, India e Cina e a una dieta vegetale.\nLa rigenerazione attraverso il fuoco fa parte del suo ciclo: la creatura risorge dalle ceneri come pulcino. Conoscere questo fenomeno non autorizza a provocarlo. Una condizione propria di una specie non diventa una procedura applicabile ad altri animali.\nCanto, lacrime e capacità di apparire altrove contribuiscono al suo carattere straordinario. La classificazione XXXX richiama una conoscenza specialistica, pur in presenza di un temperamento descritto come gentile. Il corso distingue ammirazione, cura e uso di materiali magici.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 5 · Lezione 1",
+      "image": "pages/page-64.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno V · Settimana I\nLa Fenice\nUn ciclo vitale straordinario\nLa Fenice è un uccello scarlatto con coda, becco e artigli dorati. Nei repertori è associata a regioni montuose di Egitto, India e Cina e a una dieta vegetale.\nLa rigenerazione attraverso il fuoco fa parte del suo ciclo: la creatura risorge dalle ceneri come pulcino. Conoscere questo fenomeno non autorizza a provocarlo. Una condizione propria di una specie non diventa una procedura applicabile ad altri animali.\nCanto, lacrime e capacità di apparire altrove contribuiscono al suo carattere straordinario. La classificazione XXXX richiama una conoscenza specialistica, pur in presenza di un temperamento descritto come gentile. Il corso distingue ammirazione, cura e uso di materiali magici.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "La Fenice",
       "folio": "64",
       "kind": "theory"
     },
     {
-      "image": "pages/page-65.svg?v=20261121-programma2",
+      "image": "pages/page-65.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno V · Lectio 1\nLe nozioni da ricordare\nLa Fenice\nCiclo\nUna trasformazione naturale della specie si studia senza cercare di accelerarla.\nProprietà\nLe nozioni sulle lacrime non costituiscono una lezione di cura medica.\nSpecializzazione\nGentilezza e semplicità di gestione non sono sinonimi.\nDomanda da discutere\nUna capacità straordinaria di rigenerazione elimina la responsabilità di chi accudisce?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "La Fenice · Nozioni",
       "folio": "65",
       "kind": "theory"
     },
     {
-      "image": "pages/page-66.svg?v=20261121-programma2",
+      "image": "pages/page-66.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno V · Lectio 1\nIl confronto in aula\nLa Fenice · Scheda della lezione\nApertura\nUna capacità straordinaria di rigenerazione elimina la responsabilità di chi accudisce?\n1. Distinguere su scheda aspetto, alimentazione e ciclo vitale.\n2. Indicare una domanda alla quale risponda il repertorio e una riservata al custode esperto.\n3. Confrontare la dieta con quella del Jobberknoll, evitando generalizzazioni sugli uccelli.\nDomanda di ripasso\nLa Fenice permette di trattare come innocuo il fuoco per qualunque creatura?\nRisposta ragionata\nNo. Una capacità specifica non si trasferisce ad altre specie.",
       "title": "La Fenice · Attività e ripasso",
       "folio": "66",
       "kind": "theory"
     },
     {
-      "image": "pages/page-67.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno V · Settimana I\nPiume, tracce e segni di presenza\nPiume, impronte e materiali lasciati\nUna piuma o un’impronta possono indicare una presenza senza identificarla con certezza. Vento, acqua, passaggi precedenti e altri animali possono spostare o modificare un segno.\nIl rilievo comincia dal luogo: posizione, condizioni del terreno e relazione con altre tracce. Un disegno misurato conserva informazioni prima di qualunque raccolta. Prelevare non è sempre necessario e può eliminare un indizio utile al confronto.\nIl naturalista segnala anche i limiti. Una traccia descritta con precisione ma lasciata senza nome può valere più di una rara attribuzione priva di riscontri. Si confrontano forme e contesto senza promettere che un solo frammento riveli l’intera storia.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 5 · Lezione 2",
+      "image": "pages/page-67.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno V · Settimana I\nPiume, tracce e segni di presenza\nPiume, impronte e materiali lasciati\nUna piuma o un’impronta possono indicare una presenza senza identificarla con certezza. Vento, acqua, passaggi precedenti e altri animali possono spostare o modificare un segno.\nIl rilievo comincia dal luogo: posizione, condizioni del terreno e relazione con altre tracce. Un disegno misurato conserva informazioni prima di qualunque raccolta. Prelevare non è sempre necessario e può eliminare un indizio utile al confronto.\nIl naturalista segnala anche i limiti. Una traccia descritta con precisione ma lasciata senza nome può valere più di una rara attribuzione priva di riscontri. Si confrontano forme e contesto senza promettere che un solo frammento riveli l’intera storia.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "Piume, tracce e segni di presenza",
       "folio": "67",
       "kind": "theory"
     },
     {
-      "image": "pages/page-68.svg?v=20261121-programma2",
+      "image": "pages/page-68.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno V · Lectio 2\nLe nozioni da ricordare\nPiume, tracce e segni di presenza\nProvenienza\nIl luogo del ritrovamento e il luogo d’origine possono non coincidere.\nDocumentazione\nUno schizzo con riferimenti è più controllabile di un aggettivo generico.\nRaccolta\nUn materiale apparentemente abbandonato resta soggetto alle regole del luogo.\nDomanda da discutere\nTrovare una piuma in un prato dimostra che l’uccello vi abbia appena sostato?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "Piume, tracce e segni di presenza · Nozioni",
       "folio": "68",
       "kind": "theory"
     },
     {
-      "image": "pages/page-69.svg?v=20261121-programma2",
+      "image": "pages/page-69.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno V · Lectio 2\nIl confronto in aula\nPiume, tracce e segni di presenza · Scheda della lezione\nApertura\nTrovare una piuma in un prato dimostra che l’uccello vi abbia appena sostato?\n1. Esaminare una traccia fittizia su tavola o un materiale autorizzato.\n2. Annotare forma, posizione e due spiegazioni possibili.\n3. Indicare quale ulteriore riscontro potrebbe aiutare l’identificazione.\nDomanda di ripasso\nPerché lasciare incerta un’attribuzione può essere una scelta accurata?\nRisposta ragionata\nPerché evita di trasformare un indizio limitato in una certezza non sostenuta.",
       "title": "Piume, tracce e segni di presenza · Attività e ripasso",
       "folio": "69",
       "kind": "theory"
     },
     {
-      "image": "pages/page-70.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno V · Settimana II\nEtica della rarità e del segreto\nTutela, discrezione e curiosità\nUna creatura rara può attirare visite, raccolte e richieste di possesso. La comunicazione della sua presenza ha conseguenze sul luogo e sull’animale. Il naturalista valuta quali informazioni debbano raggiungere il custode competente senza trasformarle in un invito all’affollamento.\nL’interesse per una specie non costituisce diritto di avvicinamento. Il segreto del mondo magico aggiunge un problema organizzativo, ma non rende irrilevanti l’habitat e il benessere.\nUn progetto di tutela deve precisare ciò che intende proteggere: sito, riproduzione, quiete o continuità delle osservazioni. Nascondere ogni informazione indiscriminatamente può impedire anche gli interventi utili; occorre riconoscere i destinatari e lo scopo della comunicazione.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 5 · Lezione 3",
+      "image": "pages/page-70.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno V · Settimana II\nEtica della rarità e del segreto\nTutela, discrezione e curiosità\nUna creatura rara può attirare visite, raccolte e richieste di possesso. La comunicazione della sua presenza ha conseguenze sul luogo e sull’animale. Il naturalista valuta quali informazioni debbano raggiungere il custode competente senza trasformarle in un invito all’affollamento.\nL’interesse per una specie non costituisce diritto di avvicinamento. Il segreto del mondo magico aggiunge un problema organizzativo, ma non rende irrilevanti l’habitat e il benessere.\nUn progetto di tutela deve precisare ciò che intende proteggere: sito, riproduzione, quiete o continuità delle osservazioni. Nascondere ogni informazione indiscriminatamente può impedire anche gli interventi utili; occorre riconoscere i destinatari e lo scopo della comunicazione.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "Etica della rarità e del segreto",
       "folio": "70",
       "kind": "theory"
     },
     {
-      "image": "pages/page-71.svg?v=20261121-programma2",
+      "image": "pages/page-71.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno V · Lectio 3\nLe nozioni da ricordare\nEtica della rarità e del segreto\nRarità\nNon misura il valore morale di una creatura e non autorizza il possesso.\nComunicazione\nDestinatario e dettaglio della notizia cambiano le conseguenze della divulgazione.\nTutela\nRichiede un obiettivo verificabile e responsabilità individuate.\nDomanda da discutere\nUna scoperta interessante deve essere raccontata nello stesso modo a chiunque?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "Etica della rarità e del segreto · Nozioni",
       "folio": "71",
       "kind": "theory"
     },
     {
-      "image": "pages/page-72.svg?v=20261121-programma2",
+      "image": "pages/page-72.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno V · Lectio 3\nIl confronto in aula\nEtica della rarità e del segreto · Scheda della lezione\nApertura\nUna scoperta interessante deve essere raccontata nello stesso modo a chiunque?\n1. Preparare due comunicazioni immaginarie: una per il custode e una per una bacheca.\n2. Individuare quali dettagli potrebbero esporre inutilmente un luogo sensibile.\n3. Motivare la scelta senza inventare obblighi ministeriali specifici.\nDomanda di ripasso\nLa discrezione serve soltanto a impedire la conoscenza?\nRisposta ragionata\nNo. Può proteggere luoghi e creature, purché non impedisca le comunicazioni necessarie a chi deve occuparsene.",
       "title": "Etica della rarità e del segreto · Attività e ripasso",
       "folio": "72",
       "kind": "theory"
     },
     {
-      "image": "pages/page-73.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno V · Settimana II\nProgettare ambienti adatti\nIl buon ambiente non è uguale per tutti\nLa progettazione integra riparo, attività, alimentazione e possibilità di scelta. Una struttura ordinata per gli esseri umani può lasciare alla creatura poche occasioni di usare lo spazio.\nSi confrontano bisogni diversi: la quiete notturna del Mooncalf, l’esplorazione dello Snaso e i posatoi di un uccello. La semplice aggiunta di oggetti non rende un ambiente migliore; ogni scelta deve essere collegata a una funzione.\nIl controllo continua dopo l’allestimento. Zone non frequentate, materiali spostati e cambiamenti di routine possono indicare un problema o richiedere ulteriori osservazioni. Il progetto resta modificabile sulla base di riscontri, non del solo gusto del custode.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 5 · Lezione 4",
+      "image": "pages/page-73.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno V · Settimana II\nProgettare ambienti adatti\nIl buon ambiente non è uguale per tutti\nLa progettazione integra riparo, attività, alimentazione e possibilità di scelta. Una struttura ordinata per gli esseri umani può lasciare alla creatura poche occasioni di usare lo spazio.\nSi confrontano bisogni diversi: la quiete notturna del Mooncalf, l’esplorazione dello Snaso e i posatoi di un uccello. La semplice aggiunta di oggetti non rende un ambiente migliore; ogni scelta deve essere collegata a una funzione.\nIl controllo continua dopo l’allestimento. Zone non frequentate, materiali spostati e cambiamenti di routine possono indicare un problema o richiedere ulteriori osservazioni. Il progetto resta modificabile sulla base di riscontri, non del solo gusto del custode.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "Progettare ambienti adatti",
       "folio": "73",
       "kind": "theory"
     },
     {
-      "image": "pages/page-74.svg?v=20261121-programma2",
+      "image": "pages/page-74.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno V · Lectio 4\nLe nozioni da ricordare\nProgettare ambienti adatti\nFunzione\nLa scelta di un materiale deve rispondere a un bisogno identificato.\nUso reale\nL’intenzione del progettista va confrontata con il comportamento osservato.\nRevisione\nUn buon progetto include come valutarne gli effetti e quando riesaminarlo.\nDomanda da discutere\nUn recinto bello da vedere è necessariamente adatto alla creatura che ospita?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "Progettare ambienti adatti · Nozioni",
       "folio": "74",
       "kind": "theory"
     },
     {
-      "image": "pages/page-75.svg?v=20261121-programma2",
+      "image": "pages/page-75.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno V · Lectio 4\nIl confronto in aula\nProgettare ambienti adatti · Scheda della lezione\nApertura\nUn recinto bello da vedere è necessariamente adatto alla creatura che ospita?\n1. Scegliere una specie e disegnare due sistemazioni possibili.\n2. Motivare tre differenze sulla base delle sue abitudini.\n3. Indicare che cosa osservare per giudicare il progetto dopo l’allestimento.\nDomanda di ripasso\nPerché controllare il progetto dopo averlo realizzato?\nRisposta ragionata\nPerché il comportamento dell’animale può rivelare limiti non previsti nel disegno iniziale.\nConcluso il ciclo di due settimane. Si prosegue con l’anno VI.",
       "title": "Progettare ambienti adatti · Attività e ripasso",
       "folio": "75",
       "kind": "theory"
     },
     {
-      "image": "pages/page-76.svg?v=20261121-programma2",
+      "image": "pages/page-76.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno VI\nForza, territorio e squadra\nAnnus Sextus\nPianificare il lavoro di squadra e distinguere soccorso, osservazione e intervento specialistico.\nL’annualità\nDue settimane. Due lezioni ogni settimana. Quattro incontri, ciascuno con spiegazione, nozioni e lavoro in aula.",
       "title": "Forza, territorio e squadra",
       "folio": "76",
       "kind": "divider"
     },
     {
-      "image": "pages/page-77.svg?v=20261121-programma2",
+      "image": "pages/page-77.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno VI\nIl programma dell’anno\nDue settimane · Quattro lezioni\nSettimana I\nLezione 1 · Il Graphorn 78\nForza, territorio e competenza specialistica\nLezione 2 · Grandi recinti e sicurezza di squadra 81\nGrandi spazi, accessi e decisioni condivise\nSettimana II\nLezione 3 · Prendersi cura del territorio 84\nHabitat, stagioni e continuità\nLezione 4 · Gestire una creatura ferita 87\nAiutare senza aggravare la situazione\nTraguardo\nPianificare il lavoro di squadra e distinguere soccorso, osservazione e intervento specialistico.\nLe tre pagine di ogni lezione uniscono spiegazione, nozioni e confronto. Dopo il quarto incontro si passa all’annualità successiva.",
       "title": "Il programma dell’anno",
       "folio": "77",
       "kind": "theory"
     },
     {
-      "image": "pages/page-78.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno VI · Settimana I\nIl Graphorn\nForza, territorio e competenza specialistica\nIl Graphorn è una grande creatura delle regioni montuose europee. Il repertorio ne descrive le lunghe corna, il corpo robusto e una pelle particolarmente resistente agli incantesimi.\nIl temperamento e la forza rendono inadeguata un’improvvisazione scolastica. La classificazione XXXX orienta verso persone preparate e strutture appropriate. La lezione non propone tentativi di domarlo né di mettere alla prova la sua resistenza magica.\nIl suo interesse per altre discipline non autorizza il prelievo di materiali. Si studia il rapporto tra grande taglia, spazio di movimento e organizzazione del gruppo, attraverso tavole e progetti. L’osservazione non deve diventare una sfida alla creatura.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 6 · Lezione 1",
+      "image": "pages/page-78.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno VI · Settimana I\nIl Graphorn\nForza, territorio e competenza specialistica\nIl Graphorn è una grande creatura delle regioni montuose europee. Il repertorio ne descrive le lunghe corna, il corpo robusto e una pelle particolarmente resistente agli incantesimi.\nIl temperamento e la forza rendono inadeguata un’improvvisazione scolastica. La classificazione XXXX orienta verso persone preparate e strutture appropriate. La lezione non propone tentativi di domarlo né di mettere alla prova la sua resistenza magica.\nIl suo interesse per altre discipline non autorizza il prelievo di materiali. Si studia il rapporto tra grande taglia, spazio di movimento e organizzazione del gruppo, attraverso tavole e progetti. L’osservazione non deve diventare una sfida alla creatura.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "Il Graphorn",
       "folio": "78",
       "kind": "theory"
     },
     {
-      "image": "pages/page-79.svg?v=20261121-programma2",
+      "image": "pages/page-79.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno VI · Lectio 1\nLe nozioni da ricordare\nIl Graphorn\nTerritorio\nL’ambiente montuoso e gli spazi disponibili vanno considerati insieme alla forza dell’animale.\nResistenza\nUna capacità descritta non va verificata lanciando incantesimi per esperimento.\nOsservazione teorica\nUn progetto su tavola permette di comprendere problemi senza eseguire un incontro diretto.\nDomanda da discutere\nChe cosa cambia se la creatura è più forte delle strutture sulle quali avevamo fatto affidamento?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "Il Graphorn · Nozioni",
       "folio": "79",
       "kind": "theory"
     },
     {
-      "image": "pages/page-80.svg?v=20261121-programma2",
+      "image": "pages/page-80.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno VI · Lectio 1\nIl confronto in aula\nIl Graphorn · Scheda della lezione\nApertura\nChe cosa cambia se la creatura è più forte delle strutture sulle quali avevamo fatto affidamento?\n1. Progettare su scheda zone di lavoro e osservazione senza fissare misure non documentate.\n2. Indicare un motivo per affidare l’esecuzione a specialisti.\n3. Separare un dato del repertorio da una prova che non spetta agli studenti.\nDomanda di ripasso\nIl completamento di una lezione dà la capacità di gestire un Graphorn?\nRisposta ragionata\nNo. La conoscenza teorica non sostituisce esperienza, strutture e autorizzazioni.",
       "title": "Il Graphorn · Attività e ripasso",
       "folio": "80",
       "kind": "theory"
     },
     {
-      "image": "pages/page-81.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno VI · Settimana I\nGrandi recinti e sicurezza di squadra\nGrandi spazi, accessi e decisioni condivise\nCon una grande creatura aumentano anche le conseguenze di materiali fuori posto e comunicazioni confuse. L’organizzazione deve distinguere operatori, osservatori e persone incaricate di mantenere liberi gli accessi.\nUna via di uscita per gli esseri umani non coincide con una zona di movimento per l’animale. La distribuzione dei compiti viene progettata da chi conosce la specie e verificata prima di introdurla nello spazio.\nIl responsabile deve poter fermare la dimostrazione senza discussioni improvvisate. Il lavoro scolastico consiste nel comprendere il piano e nel riconoscerne le lacune. Aumentare il numero delle persone non rende automaticamente maggiore la competenza disponibile.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 6 · Lezione 2",
+      "image": "pages/page-81.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno VI · Settimana I\nGrandi recinti e sicurezza di squadra\nGrandi spazi, accessi e decisioni condivise\nCon una grande creatura aumentano anche le conseguenze di materiali fuori posto e comunicazioni confuse. L’organizzazione deve distinguere operatori, osservatori e persone incaricate di mantenere liberi gli accessi.\nUna via di uscita per gli esseri umani non coincide con una zona di movimento per l’animale. La distribuzione dei compiti viene progettata da chi conosce la specie e verificata prima di introdurla nello spazio.\nIl responsabile deve poter fermare la dimostrazione senza discussioni improvvisate. Il lavoro scolastico consiste nel comprendere il piano e nel riconoscerne le lacune. Aumentare il numero delle persone non rende automaticamente maggiore la competenza disponibile.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "Grandi recinti e sicurezza di squadra",
       "folio": "81",
       "kind": "theory"
     },
     {
-      "image": "pages/page-82.svg?v=20261121-programma2",
+      "image": "pages/page-82.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno VI · Lectio 2\nLe nozioni da ricordare\nGrandi recinti e sicurezza di squadra\nCoordinamento\nLe comunicazioni seguono responsabilità stabilite.\nAccessi\nUn percorso libero può essere necessario anche quando nessuno lo sta usando.\nDimensioni\nLa taglia modifica le conseguenze di un errore, senza essere l’unico elemento del rischio.\nDomanda da discutere\nUna squadra più numerosa è sempre una squadra meglio preparata?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "Grandi recinti e sicurezza di squadra · Nozioni",
       "folio": "82",
       "kind": "theory"
     },
     {
-      "image": "pages/page-83.svg?v=20261121-programma2",
+      "image": "pages/page-83.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno VI · Lectio 2\nIl confronto in aula\nGrandi recinti e sicurezza di squadra · Scheda della lezione\nApertura\nUna squadra più numerosa è sempre una squadra meglio preparata?\n1. Distribuire ruoli in un disegno di grande recinto.\n2. Inserire un accesso ostruito e chiedere come segnalarlo.\n3. Rivedere il piano prima di qualunque dimostrazione reale.\nDomanda di ripasso\nPerché gli osservatori non devono decidere ciascuno per sé quando avvicinarsi?\nRisposta ragionata\nPerché il movimento del gruppo cambia le condizioni dell’intero incontro e può ostacolare chi lavora.",
       "title": "Grandi recinti e sicurezza di squadra · Attività e ripasso",
       "folio": "83",
       "kind": "theory"
     },
     {
-      "image": "pages/page-84.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno VI · Settimana II\nPrendersi cura del territorio\nHabitat, stagioni e continuità\nLa tutela non riguarda soltanto l’animale visibile. Acqua, vegetazione, ripari e collegamenti tra aree sostengono la sua presenza. Un intervento locale può modificare anche le condizioni di altre creature.\nLe stagioni cambiano ombra, disponibilità di cibo e uso del terreno. Un’osservazione in un solo momento non descrive necessariamente l’intero anno. La manutenzione deve considerare ciò che viene rimosso e ciò che si desidera conservare.\nIl naturalista collega le proprie annotazioni a un luogo riconoscibile e riferisce le variazioni al custode. Prima di modificare un habitat si chiarisce lo scopo: rendere più comodo il passaggio umano non è sempre un miglioramento per le specie presenti.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 6 · Lezione 3",
+      "image": "pages/page-84.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno VI · Settimana II\nPrendersi cura del territorio\nHabitat, stagioni e continuità\nLa tutela non riguarda soltanto l’animale visibile. Acqua, vegetazione, ripari e collegamenti tra aree sostengono la sua presenza. Un intervento locale può modificare anche le condizioni di altre creature.\nLe stagioni cambiano ombra, disponibilità di cibo e uso del terreno. Un’osservazione in un solo momento non descrive necessariamente l’intero anno. La manutenzione deve considerare ciò che viene rimosso e ciò che si desidera conservare.\nIl naturalista collega le proprie annotazioni a un luogo riconoscibile e riferisce le variazioni al custode. Prima di modificare un habitat si chiarisce lo scopo: rendere più comodo il passaggio umano non è sempre un miglioramento per le specie presenti.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "Prendersi cura del territorio",
       "folio": "84",
       "kind": "theory"
     },
     {
-      "image": "pages/page-85.svg?v=20261121-programma2",
+      "image": "pages/page-85.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno VI · Lectio 3\nLe nozioni da ricordare\nPrendersi cura del territorio\nHabitat\nÈ un insieme di condizioni e relazioni, non un semplice sfondo.\nStagionalità\nLo stesso luogo può offrire risorse diverse in momenti differenti.\nInterdipendenza\nUna modifica può interessare più specie, comprese quelle non osservate direttamente.\nDomanda da discutere\nRimuovere tutti i cespugli rende un ambiente migliore o soltanto più facile da attraversare?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "Prendersi cura del territorio · Nozioni",
       "folio": "85",
       "kind": "theory"
     },
     {
-      "image": "pages/page-86.svg?v=20261121-programma2",
+      "image": "pages/page-86.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno VI · Lectio 3\nIl confronto in aula\nPrendersi cura del territorio · Scheda della lezione\nApertura\nRimuovere tutti i cespugli rende un ambiente migliore o soltanto più facile da attraversare?\n1. Disegnare una piccola area con acqua, vegetazione e ripari.\n2. Proporre una manutenzione e prevedere un possibile effetto su un’altra specie.\n3. Elencare i dati da raccogliere prima di intervenire.\nDomanda di ripasso\nUn luogo privo di creature visibili può comunque essere importante per la loro tutela?\nRisposta ragionata\nSì. Può offrire risorse, passaggi o ripari usati in altri momenti.",
       "title": "Prendersi cura del territorio · Attività e ripasso",
       "folio": "86",
       "kind": "theory"
     },
     {
-      "image": "pages/page-87.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno VI · Settimana II\nGestire una creatura ferita\nAiutare senza aggravare la situazione\nUna ferita può cambiare le reazioni di un animale anche familiare. Il disagio non annulla le capacità della specie e non rende automaticamente sicuro il contatto. Si riferiscono posizione, movimenti e condizioni del luogo al responsabile competente.\nIl gruppo evita accerchiamento e tentativi autonomi di cattura o trattamento. Un intervento appropriato dipende dalla specie e dalla situazione. Gli studenti possono contribuire mantenendo ordine e offrendo una descrizione chiara.\nIl caso conclude il sesto anno distinguendo intenzione e risultato. Voler aiutare non dimostra che il gesto scelto sia adeguato. La preparazione consiste anche nel riconoscere quando il contributo migliore è fermarsi e consentire il lavoro dello specialista.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 6 · Lezione 4",
+      "image": "pages/page-87.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno VI · Settimana II\nGestire una creatura ferita\nAiutare senza aggravare la situazione\nUna ferita può cambiare le reazioni di un animale anche familiare. Il disagio non annulla le capacità della specie e non rende automaticamente sicuro il contatto. Si riferiscono posizione, movimenti e condizioni del luogo al responsabile competente.\nIl gruppo evita accerchiamento e tentativi autonomi di cattura o trattamento. Un intervento appropriato dipende dalla specie e dalla situazione. Gli studenti possono contribuire mantenendo ordine e offrendo una descrizione chiara.\nIl caso conclude il sesto anno distinguendo intenzione e risultato. Voler aiutare non dimostra che il gesto scelto sia adeguato. La preparazione consiste anche nel riconoscere quando il contributo migliore è fermarsi e consentire il lavoro dello specialista.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "Gestire una creatura ferita",
       "folio": "87",
       "kind": "theory"
     },
     {
-      "image": "pages/page-88.svg?v=20261121-programma2",
+      "image": "pages/page-88.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno VI · Lectio 4\nLe nozioni da ricordare\nGestire una creatura ferita\nVariazione\nUn comportamento diverso può dipendere dalla condizione presente, non da un cambiamento del carattere.\nSoccorso e trattamento\nLa segnalazione organizzata non equivale alla cura della lesione.\nResoconto\nLe decisioni prese e ciò che è stato osservato vanno registrati senza colmare le lacune.\nDomanda da discutere\nL’urgenza rende adeguato qualsiasi tentativo di aiuto?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "Gestire una creatura ferita · Nozioni",
       "folio": "88",
       "kind": "theory"
     },
     {
-      "image": "pages/page-89.svg?v=20261121-programma2",
+      "image": "pages/page-89.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno VI · Lectio 4\nIl confronto in aula\nGestire una creatura ferita · Scheda della lezione\nApertura\nL’urgenza rende adeguato qualsiasi tentativo di aiuto?\n1. Esaminare un caso immaginario senza formulare una diagnosi.\n2. Preparare una comunicazione e indicare i compiti riservati all’esperto.\n3. Riprendere i princìpi di squadra e territorio per valutare l’insieme della scena.\nDomanda di ripasso\nPerché una buona intenzione non basta a giudicare l’intervento?\nRisposta ragionata\nPerché bisogna considerare competenze, conseguenze e condizioni della creatura, non soltanto lo scopo.\nConcluso il ciclo di due settimane. Si prosegue con l’anno VII.",
       "title": "Gestire una creatura ferita · Attività e ripasso",
       "folio": "89",
       "kind": "theory"
     },
     {
-      "image": "pages/page-90.svg?v=20261121-programma2",
+      "image": "pages/page-90.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno VII\nIl giudizio del naturalista\nAnnus Septimus\nCondurre osservazioni attendibili e trasformarle in progetti di tutela motivati.\nL’annualità\nDue settimane. Due lezioni ogni settimana. Quattro incontri, ciascuno con spiegazione, nozioni e lavoro in aula.",
       "title": "Il giudizio del naturalista",
       "folio": "90",
       "kind": "divider"
     },
     {
-      "image": "pages/page-91.svg?v=20261121-programma2",
+      "image": "pages/page-91.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno VII\nIl programma dell’anno\nDue settimane · Quattro lezioni\nSettimana I\nLezione 1 · Il Thestral 92\nVisibilità, conoscenza e pregiudizio\nLezione 2 · Ricerca sul campo 95\nUna domanda, un metodo e limiti dichiarati\nSettimana II\nLezione 3 · Piani di tutela 98\nDall’intenzione al controllo dei risultati\nLezione 4 · Il mestiere del magizoologo 101\nSapere, cura e responsabilità\nTraguardo\nCondurre osservazioni attendibili e trasformarle in progetti di tutela motivati.\nLe tre pagine di ogni lezione uniscono spiegazione, nozioni e confronto. Dopo il quarto incontro si passa all’annualità successiva.",
       "title": "Il programma dell’anno",
       "folio": "91",
       "kind": "theory"
     },
     {
-      "image": "pages/page-92.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno VII · Settimana I\nIl Thestral\nVisibilità, conoscenza e pregiudizio\nIl Thestral è un cavallo alato scuro, dall’aspetto scheletrico e dalle grandi ali membranose. Nei repertori rientra nel più ampio gruppo dei cavalli alati, le cui necessità non sono identiche per tutte le varietà.\nNon tutti possono vederlo: la percezione è legata all’esperienza della morte e alla sua comprensione. La differenza tra osservatori non dimostra un inganno. L’aspetto e la reputazione infausta non ne definiscono da soli il comportamento.\nIl corso affronta osservazione rispettosa e coordinamento del gruppo. Non chiede agli studenti di raccontare esperienze personali dolorose né di ottenere la capacità di vedere la creatura. Una descrizione condivisa può aiutare il lavoro senza imporre a tutti la stessa percezione.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 7 · Lezione 1",
+      "image": "pages/page-92.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno VII · Settimana I\nIl Thestral\nVisibilità, conoscenza e pregiudizio\nIl Thestral è un cavallo alato scuro, dall’aspetto scheletrico e dalle grandi ali membranose. Nei repertori rientra nel più ampio gruppo dei cavalli alati, le cui necessità non sono identiche per tutte le varietà.\nNon tutti possono vederlo: la percezione è legata all’esperienza della morte e alla sua comprensione. La differenza tra osservatori non dimostra un inganno. L’aspetto e la reputazione infausta non ne definiscono da soli il comportamento.\nIl corso affronta osservazione rispettosa e coordinamento del gruppo. Non chiede agli studenti di raccontare esperienze personali dolorose né di ottenere la capacità di vedere la creatura. Una descrizione condivisa può aiutare il lavoro senza imporre a tutti la stessa percezione.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "Il Thestral",
       "folio": "92",
       "kind": "theory"
     },
     {
-      "image": "pages/page-93.svg?v=20261121-programma2",
+      "image": "pages/page-93.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno VII · Lectio 1\nLe nozioni da ricordare\nIl Thestral\nPercezione\nUn limite dell’osservatore non equivale all’assenza della creatura.\nPregiudizio\nUn’apparenza inquietante non è una prova di intenzioni ostili.\nRiservatezza\nLa lezione riguarda la specie, non l’esposizione delle esperienze personali dei compagni.\nDomanda da discutere\nDue osservatori possono descrivere diversamente lo stesso luogo senza che uno dei due menta?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "Il Thestral · Nozioni",
       "folio": "93",
       "kind": "theory"
     },
     {
-      "image": "pages/page-94.svg?v=20261121-programma2",
+      "image": "pages/page-94.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno VII · Lectio 1\nIl confronto in aula\nIl Thestral · Scheda della lezione\nApertura\nDue osservatori possono descrivere diversamente lo stesso luogo senza che uno dei due menta?\n1. Confrontare su tavola la descrizione di chi vede il Thestral e quella di chi non lo distingue.\n2. Stabilire come comunicare posizione e movimenti nel gruppo.\n3. Separare reputazione, caratteri osservabili e deduzioni non sostenute.\nDomanda di ripasso\nNon vedere il Thestral permette di negarne la presenza?\nRisposta ragionata\nNo. La percezione della creatura non è uguale per tutti; si lavora rispettando questa differenza.",
       "title": "Il Thestral · Attività e ripasso",
       "folio": "94",
       "kind": "theory"
     },
     {
-      "image": "pages/page-95.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno VII · Settimana I\nRicerca sul campo\nUna domanda, un metodo e limiti dichiarati\nUna ricerca sul campo comincia con una domanda abbastanza precisa da poter essere confrontata con le osservazioni. “Quale parte del recinto viene usata al mattino?” è più controllabile di una richiesta generica sul carattere dell’animale.\nSi stabiliscono durata, punto di osservazione e informazioni da annotare. Cambiare tutte le condizioni tra una visita e l’altra rende difficile interpretare le differenze. Anche una mancata comparsa va registrata senza inventarne la causa.\nIl resoconto distingue dati, interpretazioni e limitazioni del lavoro. Più osservazioni aiutano il confronto, ma non trasformano automaticamente una coincidenza in una causa. Il metodo deve rimanere compatibile con la quiete delle creature.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 7 · Lezione 2",
+      "image": "pages/page-95.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno VII · Settimana I\nRicerca sul campo\nUna domanda, un metodo e limiti dichiarati\nUna ricerca sul campo comincia con una domanda abbastanza precisa da poter essere confrontata con le osservazioni. “Quale parte del recinto viene usata al mattino?” è più controllabile di una richiesta generica sul carattere dell’animale.\nSi stabiliscono durata, punto di osservazione e informazioni da annotare. Cambiare tutte le condizioni tra una visita e l’altra rende difficile interpretare le differenze. Anche una mancata comparsa va registrata senza inventarne la causa.\nIl resoconto distingue dati, interpretazioni e limitazioni del lavoro. Più osservazioni aiutano il confronto, ma non trasformano automaticamente una coincidenza in una causa. Il metodo deve rimanere compatibile con la quiete delle creature.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "Ricerca sul campo",
       "folio": "95",
       "kind": "theory"
     },
     {
-      "image": "pages/page-96.svg?v=20261121-programma2",
+      "image": "pages/page-96.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno VII · Lectio 2\nLe nozioni da ricordare\nRicerca sul campo\nDomanda\nDeve indicare che cosa si intende osservare.\nConfrontabilità\nCondizioni annotate permettono di capire somiglianze e differenze.\nLimite\nUna conclusione proporzionata ai dati è più utile di una risposta completa inventata.\nDomanda da discutere\nCome potreste capire se un cambiamento dipenda dall’orario o dalla presenza del gruppo?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "Ricerca sul campo · Nozioni",
       "folio": "96",
       "kind": "theory"
     },
     {
-      "image": "pages/page-97.svg?v=20261121-programma2",
+      "image": "pages/page-97.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno VII · Lectio 2\nIl confronto in aula\nRicerca sul campo · Scheda della lezione\nApertura\nCome potreste capire se un cambiamento dipenda dall’orario o dalla presenza del gruppo?\n1. Formulare una domanda su una specie già studiata.\n2. Predisporre tre righe di osservazione con condizioni confrontabili.\n3. Scrivere una conclusione possibile e un’informazione ancora necessaria.\nDomanda di ripasso\nUna sola differenza tra due visite dimostra già la sua causa?\nRisposta ragionata\nNo. Occorre considerare altre condizioni e raccogliere riscontri.",
       "title": "Ricerca sul campo · Attività e ripasso",
       "folio": "97",
       "kind": "theory"
     },
     {
-      "image": "pages/page-98.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno VII · Settimana II\nPiani di tutela\nDall’intenzione al controllo dei risultati\nUn piano di tutela precisa specie o ambiente interessati, problema osservato e cambiamento desiderato. La generica volontà di proteggere non dice ancora quali azioni siano necessarie.\nLe misure devono essere confrontate con possibilità, competenze e conseguenze per le altre specie. Un intervento utile in un punto può spostare il problema altrove. La decisione richiede responsabilità individuate e un modo per riesaminarla.\nGli indicatori permettono di valutare il lavoro: uso di un riparo, minore disturbo o continuità di una risorsa. Il piano scolastico rimane una proposta da discutere, non un’autorizzazione a modificare territori e custodie.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 7 · Lezione 3",
+      "image": "pages/page-98.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno VII · Settimana II\nPiani di tutela\nDall’intenzione al controllo dei risultati\nUn piano di tutela precisa specie o ambiente interessati, problema osservato e cambiamento desiderato. La generica volontà di proteggere non dice ancora quali azioni siano necessarie.\nLe misure devono essere confrontate con possibilità, competenze e conseguenze per le altre specie. Un intervento utile in un punto può spostare il problema altrove. La decisione richiede responsabilità individuate e un modo per riesaminarla.\nGli indicatori permettono di valutare il lavoro: uso di un riparo, minore disturbo o continuità di una risorsa. Il piano scolastico rimane una proposta da discutere, non un’autorizzazione a modificare territori e custodie.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "Piani di tutela",
       "folio": "98",
       "kind": "theory"
     },
     {
-      "image": "pages/page-99.svg?v=20261121-programma2",
+      "image": "pages/page-99.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno VII · Lectio 3\nLe nozioni da ricordare\nPiani di tutela\nObiettivo\nDescrive un risultato riconoscibile, non soltanto un valore generale.\nResponsabilità\nOgni attività richiede una persona competente e un compito definito.\nRiscontro\nSi decide in anticipo come valutare gli effetti e quando rivedere la proposta.\nDomanda da discutere\nCome sapreste se il vostro progetto abbia davvero migliorato la situazione?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "Piani di tutela · Nozioni",
       "folio": "99",
       "kind": "theory"
     },
     {
-      "image": "pages/page-100.svg?v=20261121-programma2",
+      "image": "pages/page-100.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno VII · Lectio 3\nIl confronto in aula\nPiani di tutela · Scheda della lezione\nApertura\nCome sapreste se il vostro progetto abbia davvero migliorato la situazione?\n1. Scegliere un problema immaginario di habitat o disturbo.\n2. Proporre una misura, una responsabilità e un indicatore.\n3. Indicare una conseguenza indesiderata da controllare.\nDomanda di ripasso\nLa bontà dell’obiettivo rende superfluo verificare il risultato?\nRisposta ragionata\nNo. L’intervento va giudicato anche attraverso ciò che produce, comprese le conseguenze inattese.",
       "title": "Piani di tutela · Attività e ripasso",
       "folio": "100",
       "kind": "theory"
     },
     {
-      "image": "pages/page-101.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAnno VII · Settimana II\nIl mestiere del magizoologo\nSapere, cura e responsabilità\nIl magizoologo collega conoscenza delle specie, osservazione e confronto con altri professionisti. Non deve conoscere soltanto le proprietà straordinarie: riconosce habitat, ritmi, segnali e limiti del proprio intervento.\nUn rapporto affidabile permette a chi non era presente di capire la situazione. La collaborazione con custodi, docenti e specialisti non riduce il valore del lavoro: rende più chiaro quale competenza risponda a ciascuna domanda.\nIl percorso termina con un progetto motivato su una creatura studiata. Si ricostruiscono bisogni, condizioni dell’incontro e decisioni da affidare a un esperto. La preparazione si misura nella precisione del giudizio, non nella rarità della creatura che si pretende di avvicinare.\nRiferimento: Programma di Cura delle Creature Magiche di Francis Lake · Anno 7 · Lezione 4",
+      "image": "pages/page-101.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAnno VII · Settimana II\nIl mestiere del magizoologo\nSapere, cura e responsabilità\nIl magizoologo collega conoscenza delle specie, osservazione e confronto con altri professionisti. Non deve conoscere soltanto le proprietà straordinarie: riconosce habitat, ritmi, segnali e limiti del proprio intervento.\nUn rapporto affidabile permette a chi non era presente di capire la situazione. La collaborazione con custodi, docenti e specialisti non riduce il valore del lavoro: rende più chiaro quale competenza risponda a ciascuna domanda.\nIl percorso termina con un progetto motivato su una creatura studiata. Si ricostruiscono bisogni, condizioni dell’incontro e decisioni da affidare a un esperto. La preparazione si misura nella precisione del giudizio, non nella rarità della creatura che si pretende di avvicinare.\nRiferimento: Ambrose Thornwick · Taccuino delle lezioni di Cura delle Creature Magiche",
       "title": "Il mestiere del magizoologo",
       "folio": "101",
       "kind": "theory"
     },
     {
-      "image": "pages/page-102.svg?v=20261121-programma2",
+      "image": "pages/page-102.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno VII · Lectio 4\nLe nozioni da ricordare\nIl mestiere del magizoologo\nConoscenza\nDescrivere una specie non equivale a saper gestire ogni suo individuo.\nCollaborazione\nRichiedere una competenza adatta è parte del lavoro, non una rinuncia.\nContinuità\nLa buona cura si costruisce con riscontri e consegne, non con un solo gesto spettacolare.\nDomanda da discutere\nQuale decisione vi farebbe considerare affidabile un custode anche senza una dimostrazione spettacolare?\nPer motivare una risposta, collegare il concetto a un esempio della spiegazione. Un’opinione ragionata può essere discussa; una notizia nuova richiede una fonte.",
       "title": "Il mestiere del magizoologo · Nozioni",
       "folio": "102",
       "kind": "theory"
     },
     {
-      "image": "pages/page-103.svg?v=20261121-programma2",
+      "image": "pages/page-103.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno VII · Lectio 4\nIl confronto in aula\nIl mestiere del magizoologo · Scheda della lezione\nApertura\nQuale decisione vi farebbe considerare affidabile un custode anche senza una dimostrazione spettacolare?\n1. Presentare una specie con aspetto, comportamento e bisogno ambientale.\n2. Motivare un progetto di osservazione e un limite all’intervento.\n3. Concludere con il confronto tra fatti, ipotesi e responsabilità.\nDomanda di ripasso\nChe cosa unisce il primo sguardo e il lavoro del magizoologo?\nRisposta ragionata\nL’attenzione ai fatti, il rispetto per la creatura e la capacità di scegliere un intervento proporzionato alle proprie competenze.\nConcluso il ciclo di due settimane. Il percorso dei sette anni è concluso.",
       "title": "Il mestiere del magizoologo · Attività e ripasso",
       "folio": "103",
       "kind": "theory"
     },
     {
-      "image": "pages/page-104.svg?v=20261121-programma2",
+      "image": "pages/page-104.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nInstrumenta\nGli strumenti del custode\nOgni oggetto deve avere uno scopo\nTaccuino e tavola del luogo\nData, ora, posizione e uno schizzo aiutano a ricostruire la scena. La tavola non deve indicare soltanto dove sia l’animale, ma anche dove si trovino gli osservatori.\nMateriali preparati\nSi portano soltanto oggetti necessari e adatti al compito. Gli strumenti da trattamento restano di competenza dello specialista: possederli non significa saperli usare.\nAbbigliamento e accessi\nIl docente stabilisce l’equipaggiamento per la specie e il luogo. Si controllano ingombri e percorsi, senza dedurre che un indumento renda sicuro qualsiasi incontro.\nConsegna finale\nI materiali vengono controllati e riposti. Il rapporto distingue ciò che è stato completato dalle verifiche ancora aperte.\nLa scelta corretta\nUna buona preparazione non si misura dal numero degli oggetti portati, ma dalla loro utilità nel compito previsto.",
       "title": "Gli strumenti del custode",
       "folio": "104",
       "kind": "theory"
     },
     {
-      "image": "pages/page-105.svg?v=20261121-programma2",
+      "image": "pages/page-105.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nDiarium\nIl diario di campo\nUna traccia che altri possano comprendere\nIdentificazione\nSpecie o descrizione provvisoria; individuo, se riconoscibile; osservatore e responsabile.\nCondizioni\nData, ora, luogo, luce, rumori, persone presenti e distanza concordata.\nFatti\nAttività, movimenti, uso dello spazio e sequenza dei cambiamenti osservati.\nIpotesi e limiti\nPossibili spiegazioni tenute separate dai fatti. Annotare che cosa non è stato possibile verificare.\nDecisioni e consegna\nIndicazioni ricevute, interventi effettuati da chi era competente e compiti da riprendere.\nEsempio immaginario\nAl passaggio del gruppo, l’animale si ritira nel riparo. Ipotesi: disturbo legato alla presenza umana. Limite: non sono disponibili osservazioni nello stesso orario senza visitatori.",
       "title": "Il diario di campo",
       "folio": "105",
       "kind": "theory"
     },
     {
-      "image": "pages/page-106.svg?v=20261121-programma2",
+      "image": "pages/page-106.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nClassificatio\nLeggere le classificazioni\nUna guida al rischio e alla competenza\nX\nDifficoltà generalmente contenuta: rimangono necessari identificazione e cura.\nXX\nGestione relativamente semplice e possibile familiarità con la custodia umana.\nXXX\nRichiede una preparazione capace e attenzione ai caratteri della specie.\nXXXX\nRischio o complessità che richiedono conoscenza specialistica e condizioni appropriate.\nXXXXX\nPericolosità estrema o impossibilità di normale gestione: non è un livello di pratica scolastica.\nUn numero non racconta tutto\nIl grado non misura il valore di una specie e non equivale a un giudizio di cattiveria. Rarità, capacità, circostanze e competenza richiesta devono essere letti insieme.\nI cavalli alati comprendono varietà con classificazioni diverse. Una voce generale non va trasferita indistintamente a ogni varietà.",
       "title": "Leggere le classificazioni",
       "folio": "106",
       "kind": "theory"
     },
     {
-      "image": "pages/page-107.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nAtlas Creaturarum\nL’atlante delle dodici creature\nTavola I · Riconoscimento e consultazione\nLa puffola pigmea\nAnno I · Lezione 2 · pagina 11 · Voce del programma\nPiccola creatura soffice trattata nella lezione del primo anno.\nConfrontare riposo, esplorazione e consumo del cibo. La docilità non richiede contatto continuo.\nKneazle\nAnno I · Lezione 3 · pagina 14 · XXX\nAspetto felino, grandi orecchie e coda da leone; intelligente e indipendente.\nPreparare riparo e possibilità di ritirata. Non leggere ogni reazione come un giudizio su una persona.\nJobberknoll\nAnno I · Lezione 4 · pagina 17 · XX\nUccellino azzurro a macchie, insettivoro e silenzioso durante la vita.\nUsare attività e alimentazione come riscontri. La capacità sonora descritta alla morte non si provoca.",
+      "image": "pages/page-107.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nAtlas Creaturarum\nL’atlante delle dodici creature\nTavola I · Riconoscimento e consultazione\nLa puffola pigmea\nAnno I · Lezione 2 · pagina 11 · Osservazione e custodia\nPiccola creatura soffice; la cura richiede una routine regolare e rispetto dei tempi di riposo.\nConfrontare riposo, esplorazione e consumo del cibo. La docilità non richiede contatto continuo.\nKneazle\nAnno I · Lezione 3 · pagina 14 · XXX\nAspetto felino, grandi orecchie e coda da leone; intelligente e indipendente.\nPreparare riparo e possibilità di ritirata. Non leggere ogni reazione come un giudizio su una persona.\nJobberknoll\nAnno I · Lezione 4 · pagina 17 · XX\nUccellino azzurro a macchie, insettivoro e silenzioso durante la vita.\nUsare attività e alimentazione come riscontri. La capacità sonora descritta alla morte non si provoca.",
       "title": "L’atlante delle dodici creature",
       "folio": "107",
       "kind": "theory"
     },
     {
-      "image": "pages/page-108.svg?v=20261121-programma2",
+      "image": "pages/page-108.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAtlas Creaturarum\nL’atlante delle dodici creature\nTavola II · Riconoscimento e consultazione\nSnaso · Niffler\nAnno II · Lezione 2 · pagina 25 · XXX\nCreatura scura, scavatrice e attratta dagli oggetti luccicanti.\nPreparare oggetti e accessi prima dell’incontro. Affettuosità e compatibilità con la casa sono questioni diverse.\nDiricawl\nAnno II · Lezione 3 · pagina 28 · XX\nUccello non volatore di Mauritius, capace di scomparire e riapparire.\nRidurre il disturbo. Non presumere che una barriera fisica risponda a ogni capacità magica.\nMooncalf\nAnno II · Lezione 4 · pagina 31 · XX\nCreatura schiva dai grandi piedi, osservabile fuori dalla tana con la luna piena.\nRegistrare orario e condizioni. Non cambiare il ritmo dell’animale per comodità dell’osservatore.",
       "title": "L’atlante delle dodici creature",
       "folio": "108",
       "kind": "theory"
     },
     {
-      "image": "pages/page-109.svg?v=20261121-programma2",
+      "image": "pages/page-109.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAtlas Creaturarum\nL’atlante delle dodici creature\nTavola III · Riconoscimento e consultazione\nFwooper\nAnno III · Lezione 3 · pagina 42 · XXX\nUccello africano dai colori vivaci e dal canto pericoloso per chi ascolta.\nTrattazione specialistica: la lezione non comprende ascolti di prova né gestione autonoma dei controlli magici.\nIppogrifo\nAnno III · Lezione 4 · pagina 45 · XXX\nCaratteri equini e aviarî; capo e arti anteriori da grande aquila.\nAvvicinamento soltanto guidato e con risposta della creatura. Nessuna prova scolastica di volo.\nUnicorno\nAnno IV · Lezione 2 · pagina 53 · XXXX\nUn corno; manto dorato nei giovani, poi argenteo e infine bianco.\nOsservare senza inseguire. L’interesse per i materiali non autorizza il prelievo.",
       "title": "L’atlante delle dodici creature",
       "folio": "109",
       "kind": "theory"
     },
     {
-      "image": "pages/page-110.svg?v=20261121-programma2",
+      "image": "pages/page-110.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAtlas Creaturarum\nL’atlante delle dodici creature\nTavola IV · Riconoscimento e consultazione\nFenice\nAnno V · Lezione 1 · pagina 64 · XXXX\nUccello scarlatto e dorato, dieta vegetale e ciclo di rigenerazione.\nNon provocare la fase di rinascita. La conoscenza delle proprietà non sostituisce la cura.\nGraphorn\nAnno VI · Lezione 1 · pagina 78 · XXXX\nGrande creatura montana, corna lunghe, forza e pelle resistente alla magia.\nStudio teorico e gestione specialistica. Non tentare prove di addomesticamento o resistenza.\nThestral\nAnno VII · Lezione 1 · pagina 92 · Cavalli alati: XX–XXXX\nCavallo alato scuro; non tutti gli osservatori possono percepirlo.\nDistinguere percezione e presenza; rispettare le esperienze personali senza chiederne una spiegazione pubblica.",
       "title": "L’atlante delle dodici creature",
       "folio": "110",
       "kind": "theory"
     },
     {
-      "image": "pages/page-111.svg?v=20261121-programma2",
+      "image": "pages/page-111.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nEthica\nL’animale prima del materiale\nConoscere non equivale a possedere\nProprietà e autorizzazione\nUna piuma, un pelo o un corno possono interessare ad altre discipline. La descrizione dell’uso non conferisce il diritto di ottenerli.\nRaccolta e provenienza\nUn materiale trovato può avere bisogno di identificazione, registrazione e permesso. Il luogo e le condizioni del ritrovamento restano informazioni importanti.\nDimostrazioni\nLa curiosità della classe non giustifica l’induzione di una capacità, una risposta di paura o una fase del ciclo vitale.\nIl limite del corso\nCura delle Creature Magiche sviluppa osservazione e giudizio. Incantesimi, preparazione delle pozioni e trattamenti specialistici rimangono competenze distinte.\nIl compito del custode\nProteggere le condizioni di vita della creatura, non soltanto la possibilità di utilizzarne le proprietà.",
       "title": "L’animale prima del materiale",
       "folio": "111",
       "kind": "theory"
     },
     {
-      "image": "pages/page-112.svg?v=20261121-programma2",
+      "image": "pages/page-112.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nLexicon\nLe parole della cura\nUn lessico da usare con precisione\nHabitat\nL’insieme di condizioni e relazioni che sostiene la presenza di una specie.\nRoutine\nSuccessione riconoscibile di attività e controlli, utile a rilevare cambiamenti.\nArricchimento\nOpportunità adatte alla specie per cercare, esplorare e scegliere.\nSegnale\nCambiamento da interpretare nel contesto, senza ricavarne automaticamente una causa.\nQuarantena\nOrganizzazione dell’osservazione e della separazione secondo valutazione competente.\nTutela\nProgetto di protezione con obiettivi, responsabilità e riscontri.\nCompetenza\nPreparazione effettiva rispetto a un compito; distinta dalla sola lettura di una descrizione.",
       "title": "Le parole della cura",
       "folio": "112",
       "kind": "theory"
     },
     {
-      "image": "pages/page-113.svg?v=20261121-programma2",
-      "text": "DE CREATURIS MAGICIS\nNota dell’edizione\nI materiali e il percorso\nUna rielaborazione per l’insegnamento\nIl programma\nLe ventotto lezioni conservano anni e ordine del programma di Cura delle Creature Magiche pubblicato da Francis Lake. Ogni annualità comprende quattro incontri: due lezioni a settimana per due settimane. Dodici incontri sono dedicati alle creature e gli altri sviluppano metodo e custodia.\nI repertori naturalistici\nIl programma di partenza è consultabile su francislake.altervista.org, alla voce NightfallRP_Cura_Creature_1890_Nomi_Corretti.php. I testi sono rielaborati per questa edizione. Le schede distinguono caratteristiche delle creature e attività proposte in aula. Le classificazioni orientano la lettura e non sostituiscono una valutazione della situazione.\nNomi e orizzonte\nI titoli mantengono le denominazioni del programma di riferimento, compresa «La puffola pigmea». Nomi simili non autorizzano a trasferire automaticamente proprietà e classificazioni fra varietà diverse. Snaso e Niffler sono affiancati per la consultazione. L’orizzonte narrativo è Hogwarts nel 1890: non si introducono personaggi o avvenimenti successivi.\nAttività originali\nI casi dichiarati immaginari e le proposte su tavola servono a discutere. Non costituiscono procedure di trattamento, nuovi poteri o autorizzazioni al possesso e alla gestione delle creature.\nEdizione di Ambrose Thornwick · Hogwarts · MDCCCXC",
-      "title": "I materiali e il percorso",
+      "image": "pages/page-113.svg?v=20261122-inrole4",
+      "text": "DE CREATURIS MAGICIS\nConsilium Custodis\nIl consiglio del custode\nAl termine delle sette annualità\nOsservare\nIl primo compito del custode rimane quello di guardare con attenzione. Una buona descrizione permette a un compagno di comprendere ciò che è accaduto anche quando non era presente.\nRiconoscere\nNomi simili possono indicare creature con necessità differenti. Non trasferite una classificazione o un’abitudine soltanto per somiglianza: confrontate più caratteri e chiedete consiglio quando l’identificazione è incerta.\nCustodire\nLa cura comprende ambiente, quiete e possibilità di scelta. L’interesse per una proprietà magica non deve mai far dimenticare la creatura dalla quale proviene.\nProseguire\nConservate il diario di campo, confrontate le osservazioni e dichiarate i limiti delle vostre conclusioni. Chi sa riferire un dubbio con precisione rende un servizio migliore di chi nasconde un’incertezza.\nProfessor Ambrose Thornwick · Hogwarts · MDCCCXC",
+      "title": "Il consiglio del custode",
       "folio": "113",
       "kind": "theory"
     },
     {
-      "image": "pages/page-114.svg?v=20261121-programma2",
+      "image": "pages/page-114.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nFinis\nPrima comprendere.\nPoi avvicinarsi.\nSette annualità. Quattordici settimane. Ventotto lezioni per conoscere le creature, rispettarne gli ambienti e diventare custodi affidabili.\nAmbrose Thornwick\nHogwarts · MDCCCXC",
       "title": "Prima comprendere.",
       "folio": "114",
       "kind": "theory"
     },
     {
-      "image": "pages/page-115.svg?v=20261121-programma2",
+      "image": "pages/page-115.svg?v=20261122-inrole4",
       "text": "Controguardia posteriore marmorizzata.",
       "title": "Controguardia posteriore",
       "folio": "Controguardia",
       "kind": "endpaper"
     },
     {
-      "image": "pages/page-116.svg?v=20261121-programma2",
+      "image": "pages/page-116.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAmbrose Thornwick\nHogwarts · 1890\nOsservazione, cura e tutela",
       "title": "Quarta di copertina",
       "folio": "Quarta di copertina",
@@ -1011,7 +1011,7 @@
       "page": 112
     },
     {
-      "title": "I materiali del volume",
+      "title": "Il consiglio del custode",
       "page": 113
     },
     {
@@ -1073,7 +1073,7 @@
       111
     ],
     [
-      "Fonti",
+      "Consiglio",
       112
     ]
   ]
