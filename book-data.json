@@ -43,7 +43,7 @@
       "kind": "divider"
     },
     {
-      "image": "illustrations/plate-I.svg?v=20261207-illustrated",
+      "image": "illustrations/plate-I.svg?v=20261207-engraved-b",
       "text": "DE CREATURIS MAGICIS\nTAVOLA I\nLa puffola pigmea",
       "title": "Tavola I · La puffola pigmea",
       "folio": "Tav. I",
@@ -149,7 +149,7 @@
       "kind": "divider"
     },
     {
-      "image": "illustrations/plate-II.svg?v=20261207-illustrated",
+      "image": "illustrations/plate-II.svg?v=20261207-engraved-b",
       "text": "DE CREATURIS MAGICIS\nTAVOLA II\nLo Snaso",
       "title": "Tavola II · Lo Snaso",
       "folio": "Tav. II",
@@ -255,7 +255,7 @@
       "kind": "divider"
     },
     {
-      "image": "illustrations/plate-III.svg?v=20261207-illustrated",
+      "image": "illustrations/plate-III.svg?v=20261207-engraved-b",
       "text": "DE CREATURIS MAGICIS\nTAVOLA III\nL’Ippogrifo",
       "title": "Tavola III · L’Ippogrifo",
       "folio": "Tav. III",
@@ -361,7 +361,7 @@
       "kind": "divider"
     },
     {
-      "image": "illustrations/plate-IV.svg?v=20261207-illustrated",
+      "image": "illustrations/plate-IV.svg?v=20261207-engraved-b",
       "text": "DE CREATURIS MAGICIS\nTAVOLA IV\nL’Unicorno",
       "title": "Tavola IV · L’Unicorno",
       "folio": "Tav. IV",
@@ -467,7 +467,7 @@
       "kind": "divider"
     },
     {
-      "image": "illustrations/plate-V.svg?v=20261207-illustrated",
+      "image": "illustrations/plate-V.svg?v=20261207-engraved-b",
       "text": "DE CREATURIS MAGICIS\nTAVOLA V\nLa Fenice",
       "title": "Tavola V · La Fenice",
       "folio": "Tav. V",
@@ -573,7 +573,7 @@
       "kind": "divider"
     },
     {
-      "image": "illustrations/plate-VI.svg?v=20261207-illustrated",
+      "image": "illustrations/plate-VI.svg?v=20261207-engraved-b",
       "text": "DE CREATURIS MAGICIS\nTAVOLA VI\nIl Graphorn",
       "title": "Tavola VI · Il Graphorn",
       "folio": "Tav. VI",
@@ -679,7 +679,7 @@
       "kind": "divider"
     },
     {
-      "image": "illustrations/plate-VII.svg?v=20261207-illustrated",
+      "image": "illustrations/plate-VII.svg?v=20261207-engraved-b",
       "text": "DE CREATURIS MAGICIS\nTAVOLA VII\nIl Thestral",
       "title": "Tavola VII · Il Thestral",
       "folio": "Tav. VII",
@@ -1162,5 +1162,7 @@
     ]
   ],
   "illustration_edition": "2026-12-07",
-  "illustration_count": 7
+  "illustration_count": 7,
+  "illustration_style": "Incisione a inchiostro bruno su pergamena · variante B",
+  "paper_color": "#f2e6c6"
 }
