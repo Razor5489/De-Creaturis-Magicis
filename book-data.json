@@ -43,6 +43,14 @@
       "kind": "divider"
     },
     {
+      "image": "illustrations/plate-I.svg?v=20261207-illustrated",
+      "text": "DE CREATURIS MAGICIS\nTAVOLA I\nLa puffola pigmea",
+      "title": "Tavola I · La puffola pigmea",
+      "folio": "Tav. I",
+      "kind": "plate",
+      "illustration_year": 1
+    },
+    {
       "image": "pages/page-07.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno I\nIl programma dell’anno\nDue settimane · Quattro lezioni\nSettimana I\nLezione 1 · Il primo sguardo 8\nDare un nome ai fatti, prima delle intenzioni\nLezione 2 · La puffola pigmea 11\nRoutine, fiducia e cura quotidiana\nSettimana II\nLezione 3 · Lo Kneazle 14\nIntelligenza felina e spazio personale\nLezione 4 · Jobberknoll 17\nUn uccello silenzioso non è un uccello assente\nTraguardo\nOsservare le creature comuni, riconoscerne i bisogni e costruire una routine rispettosa.\nLe tre pagine di ogni lezione uniscono spiegazione, nozioni e confronto. Dopo il quarto incontro si passa all’annualità successiva.",
       "title": "Il programma dell’anno",
@@ -139,6 +147,14 @@
       "title": "Comprendere le abitudini",
       "folio": "20",
       "kind": "divider"
+    },
+    {
+      "image": "illustrations/plate-II.svg?v=20261207-illustrated",
+      "text": "DE CREATURIS MAGICIS\nTAVOLA II\nLo Snaso",
+      "title": "Tavola II · Lo Snaso",
+      "folio": "Tav. II",
+      "kind": "plate",
+      "illustration_year": 2
     },
     {
       "image": "pages/page-21.svg?v=20261122-inrole4",
@@ -239,6 +255,14 @@
       "kind": "divider"
     },
     {
+      "image": "illustrations/plate-III.svg?v=20261207-illustrated",
+      "text": "DE CREATURIS MAGICIS\nTAVOLA III\nL’Ippogrifo",
+      "title": "Tavola III · L’Ippogrifo",
+      "folio": "Tav. III",
+      "kind": "plate",
+      "illustration_year": 3
+    },
+    {
       "image": "pages/page-35.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno III\nIl programma dell’anno\nDue settimane · Quattro lezioni\nSettimana I\nLezione 1 · Avvicinarsi senza spaventare 36\nLa distanza come parte dell’incontro\nLezione 2 · Alimentazione e arricchimento 39\nDieta, ricerca e arricchimento dell’ambiente\nSettimana II\nLezione 3 · Il Fwooper 42\nPiumaggio vistoso e rischio sonoro\nLezione 4 · L'Ippogrifo 45\nIl rispetto non è un gesto meccanico\nTraguardo\nComprendere avvicinamento, alimentazione e rischi delle capacità magiche.\nLe tre pagine di ogni lezione uniscono spiegazione, nozioni e confronto. Dopo il quarto incontro si passa all’annualità successiva.",
       "title": "Il programma dell’anno",
@@ -335,6 +359,14 @@
       "title": "Tutela e metodo",
       "folio": "48",
       "kind": "divider"
+    },
+    {
+      "image": "illustrations/plate-IV.svg?v=20261207-illustrated",
+      "text": "DE CREATURIS MAGICIS\nTAVOLA IV\nL’Unicorno",
+      "title": "Tavola IV · L’Unicorno",
+      "folio": "Tav. IV",
+      "kind": "plate",
+      "illustration_year": 4
     },
     {
       "image": "pages/page-49.svg?v=20261122-inrole4",
@@ -435,6 +467,14 @@
       "kind": "divider"
     },
     {
+      "image": "illustrations/plate-V.svg?v=20261207-illustrated",
+      "text": "DE CREATURIS MAGICIS\nTAVOLA V\nLa Fenice",
+      "title": "Tavola V · La Fenice",
+      "folio": "Tav. V",
+      "kind": "plate",
+      "illustration_year": 5
+    },
+    {
       "image": "pages/page-63.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno V\nIl programma dell’anno\nDue settimane · Quattro lezioni\nSettimana I\nLezione 1 · La Fenice 64\nUn ciclo vitale straordinario\nLezione 2 · Piume, tracce e segni di presenza 67\nPiume, impronte e materiali lasciati\nSettimana II\nLezione 3 · Etica della rarità e del segreto 70\nTutela, discrezione e curiosità\nLezione 4 · Progettare ambienti adatti 73\nIl buon ambiente non è uguale per tutti\nTraguardo\nConoscere creature straordinarie senza ridurle alle proprietà dei loro materiali.\nLe tre pagine di ogni lezione uniscono spiegazione, nozioni e confronto. Dopo il quarto incontro si passa all’annualità successiva.",
       "title": "Il programma dell’anno",
@@ -533,6 +573,14 @@
       "kind": "divider"
     },
     {
+      "image": "illustrations/plate-VI.svg?v=20261207-illustrated",
+      "text": "DE CREATURIS MAGICIS\nTAVOLA VI\nIl Graphorn",
+      "title": "Tavola VI · Il Graphorn",
+      "folio": "Tav. VI",
+      "kind": "plate",
+      "illustration_year": 6
+    },
+    {
       "image": "pages/page-77.svg?v=20261122-inrole4",
       "text": "DE CREATURIS MAGICIS\nAnno VI\nIl programma dell’anno\nDue settimane · Quattro lezioni\nSettimana I\nLezione 1 · Il Graphorn 78\nForza, territorio e competenza specialistica\nLezione 2 · Grandi recinti e sicurezza di squadra 81\nGrandi spazi, accessi e decisioni condivise\nSettimana II\nLezione 3 · Prendersi cura del territorio 84\nHabitat, stagioni e continuità\nLezione 4 · Gestire una creatura ferita 87\nAiutare senza aggravare la situazione\nTraguardo\nPianificare il lavoro di squadra e distinguere soccorso, osservazione e intervento specialistico.\nLe tre pagine di ogni lezione uniscono spiegazione, nozioni e confronto. Dopo il quarto incontro si passa all’annualità successiva.",
       "title": "Il programma dell’anno",
@@ -629,6 +677,14 @@
       "title": "Il giudizio del naturalista",
       "folio": "90",
       "kind": "divider"
+    },
+    {
+      "image": "illustrations/plate-VII.svg?v=20261207-illustrated",
+      "text": "DE CREATURIS MAGICIS\nTAVOLA VII\nIl Thestral",
+      "title": "Tavola VII · Il Thestral",
+      "folio": "Tav. VII",
+      "kind": "plate",
+      "illustration_year": 7
     },
     {
       "image": "pages/page-91.svg?v=20261122-inrole4",
@@ -839,184 +895,212 @@
       "page": 6
     },
     {
+      "title": "Tavola I · La puffola pigmea",
+      "page": 7
+    },
+    {
       "title": "I.1 · Il primo sguardo",
-      "page": 8
+      "page": 9
     },
     {
       "title": "I.2 · La puffola pigmea",
-      "page": 11
+      "page": 12
     },
     {
       "title": "I.3 · Lo Kneazle",
-      "page": 14
+      "page": 15
     },
     {
       "title": "I.4 · Jobberknoll",
-      "page": 17
+      "page": 18
     },
     {
       "title": "Anno II · Comprendere le abitudini",
-      "page": 20
+      "page": 21
     },
     {
-      "title": "II.1 · Preparare un recinto sicuro",
+      "title": "Tavola II · Lo Snaso",
       "page": 22
     },
     {
+      "title": "II.1 · Preparare un recinto sicuro",
+      "page": 24
+    },
+    {
       "title": "II.2 · Lo Snaso",
-      "page": 25
+      "page": 27
     },
     {
       "title": "II.3 · Il Diricawl",
-      "page": 28
+      "page": 30
     },
     {
       "title": "II.4 · Il Mooncalf",
-      "page": 31
+      "page": 33
     },
     {
       "title": "Anno III · Prime responsabilità",
-      "page": 34
-    },
-    {
-      "title": "III.1 · Avvicinarsi senza spaventare",
       "page": 36
     },
     {
-      "title": "III.2 · Alimentazione e arricchimento",
+      "title": "Tavola III · L’Ippogrifo",
+      "page": 37
+    },
+    {
+      "title": "III.1 · Avvicinarsi senza spaventare",
       "page": 39
     },
     {
-      "title": "III.3 · Il Fwooper",
+      "title": "III.2 · Alimentazione e arricchimento",
       "page": 42
     },
     {
-      "title": "III.4 · L'Ippogrifo",
+      "title": "III.3 · Il Fwooper",
       "page": 45
     },
     {
-      "title": "Anno IV · Tutela e metodo",
+      "title": "III.4 · L'Ippogrifo",
       "page": 48
     },
     {
+      "title": "Anno IV · Tutela e metodo",
+      "page": 51
+    },
+    {
+      "title": "Tavola IV · L’Unicorno",
+      "page": 52
+    },
+    {
       "title": "IV.1 · Pronto soccorso non invasivo",
-      "page": 50
+      "page": 54
     },
     {
       "title": "IV.2 · L'Unicorno",
-      "page": 53
+      "page": 57
     },
     {
       "title": "IV.3 · Registri, quarantena e trasporto",
-      "page": 56
+      "page": 60
     },
     {
       "title": "IV.4 · Lavorare in coppia con una creatura",
-      "page": 59
+      "page": 63
     },
     {
       "title": "Anno V · Specie eccezionali",
-      "page": 62
+      "page": 66
     },
     {
-      "title": "V.1 · La Fenice",
-      "page": 64
-    },
-    {
-      "title": "V.2 · Piume, tracce e segni di presenza",
+      "title": "Tavola V · La Fenice",
       "page": 67
     },
     {
+      "title": "V.1 · La Fenice",
+      "page": 69
+    },
+    {
+      "title": "V.2 · Piume, tracce e segni di presenza",
+      "page": 72
+    },
+    {
       "title": "V.3 · Etica della rarità e del segreto",
-      "page": 70
+      "page": 75
     },
     {
       "title": "V.4 · Progettare ambienti adatti",
-      "page": 73
-    },
-    {
-      "title": "Anno VI · Forza, territorio e squadra",
-      "page": 76
-    },
-    {
-      "title": "VI.1 · Il Graphorn",
       "page": 78
     },
     {
-      "title": "VI.2 · Grandi recinti e sicurezza di squadra",
+      "title": "Anno VI · Forza, territorio e squadra",
       "page": 81
     },
     {
-      "title": "VI.3 · Prendersi cura del territorio",
+      "title": "Tavola VI · Il Graphorn",
+      "page": 82
+    },
+    {
+      "title": "VI.1 · Il Graphorn",
       "page": 84
     },
     {
-      "title": "VI.4 · Gestire una creatura ferita",
+      "title": "VI.2 · Grandi recinti e sicurezza di squadra",
       "page": 87
     },
     {
-      "title": "Anno VII · Il giudizio del naturalista",
+      "title": "VI.3 · Prendersi cura del territorio",
       "page": 90
     },
     {
+      "title": "VI.4 · Gestire una creatura ferita",
+      "page": 93
+    },
+    {
+      "title": "Anno VII · Il giudizio del naturalista",
+      "page": 96
+    },
+    {
+      "title": "Tavola VII · Il Thestral",
+      "page": 97
+    },
+    {
       "title": "VII.1 · Il Thestral",
-      "page": 92
+      "page": 99
     },
     {
       "title": "VII.2 · Ricerca sul campo",
-      "page": 95
+      "page": 102
     },
     {
       "title": "VII.3 · Piani di tutela",
-      "page": 98
-    },
-    {
-      "title": "VII.4 · Il mestiere del magizoologo",
-      "page": 101
-    },
-    {
-      "title": "Gli strumenti del custode",
-      "page": 104
-    },
-    {
-      "title": "Il diario di campo",
       "page": 105
     },
     {
-      "title": "Le classificazioni",
-      "page": 106
-    },
-    {
-      "title": "Atlante · I",
-      "page": 107
-    },
-    {
-      "title": "Atlante · II",
+      "title": "VII.4 · Il mestiere del magizoologo",
       "page": 108
     },
     {
-      "title": "Atlante · III",
-      "page": 109
-    },
-    {
-      "title": "Atlante · IV",
-      "page": 110
-    },
-    {
-      "title": "Etica della custodia",
+      "title": "Gli strumenti del custode",
       "page": 111
     },
     {
-      "title": "Lessico essenziale",
+      "title": "Il diario di campo",
       "page": 112
     },
     {
-      "title": "Il consiglio del custode",
+      "title": "Le classificazioni",
       "page": 113
     },
     {
-      "title": "Finis",
+      "title": "Atlante · I",
       "page": 114
+    },
+    {
+      "title": "Atlante · II",
+      "page": 115
+    },
+    {
+      "title": "Atlante · III",
+      "page": 116
+    },
+    {
+      "title": "Atlante · IV",
+      "page": 117
+    },
+    {
+      "title": "Etica della custodia",
+      "page": 118
+    },
+    {
+      "title": "Lessico essenziale",
+      "page": 119
+    },
+    {
+      "title": "Il consiglio del custode",
+      "page": 120
+    },
+    {
+      "title": "Finis",
+      "page": 121
     }
   ],
   "sections": [
@@ -1034,47 +1118,49 @@
     ],
     [
       "II",
-      19
+      20
     ],
     [
       "III",
-      33
+      35
     ],
     [
       "IV",
-      47
+      50
     ],
     [
       "V",
-      61
+      65
     ],
     [
       "VI",
-      75
+      80
     ],
     [
       "VII",
-      89
+      95
     ],
     [
       "Cura",
-      103
+      110
     ],
     [
       "Classi",
-      105
+      112
     ],
     [
       "Atlante",
-      106
+      113
     ],
     [
       "Lessico",
-      111
+      118
     ],
     [
       "Consiglio",
-      112
+      119
     ]
-  ]
+  ],
+  "illustration_edition": "2026-12-07",
+  "illustration_count": 7
 }
