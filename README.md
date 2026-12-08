@@ -4,7 +4,7 @@ Libro scolastico di Ambrose Thornwick, autore fittizio, per Hogwarts nel 1890.
 
 [Apri il libro](https://razor5489.github.io/De-Creaturis-Magicis/)
 
-116 pagine, sette annualità e 28 lezioni. Due lezioni a settimana per due settimane per anno. Spiegazioni, nozioni, attività, domande e risposte di ripasso. Dodici lezioni sulle creature e sedici su metodo e custodia. Tema verde bosco e rame.
+116 pagine, sette annualità e 28 lezioni. Due lezioni per semestre, per due semestri per anno. Spiegazioni, nozioni, attività, domande e risposte di ripasso. Dodici lezioni sulle creature e sedici su metodo e custodia. Tema verde bosco e rame.
 
 ## Programma della fonte
 
@@ -23,3 +23,5 @@ Anni, ordine e titoli delle 28 lezioni seguono il [programma Francis Lake](https
 ## Aggiornamento
 
 Modificare `content.json`, quindi eseguire `python build-book.py` (Python e ReportLab). Il generatore aggiorna pagine SVG e dati del lettore. GitHub Pages: main, radice. Ricerca, indice, segnalibri e modalità a una o due pagine inclusi.
+
+Il Semestre 1 (Settimana 1) comprende le lezioni 1 e 2. Il Semestre 2 (Settimana 2) comprende le lezioni 3 e 4.

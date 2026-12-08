@@ -88,19 +88,19 @@ def cover(back=False):
 cover();CHAPTERS.append(dict(title='Copertina',page=1))
 p=Leaf('Praefatio','Conoscere prima di custodire','Prefazione di Ambrose Thornwick')
 p.paragraph('Una creatura non è una dimostrazione in attesa di uno spettatore. Possiede ritmi, necessità e possibilità di scelta. La buona cura comincia quando smettiamo di chiederle soltanto che cosa sappia fare e impariamo a riconoscere le condizioni nelle quali vive.')
-p.paragraph('Queste pagine accompagnano sette annualità. Ogni anno comprende quattro incontri in due settimane, due lezioni per settimana. Alle dodici creature studiate si affiancano il lavoro sull’ambiente, i registri, il confronto in squadra e la tutela del territorio.')
+p.paragraph('Queste pagine accompagnano sette annualità. Ogni anno comprende quattro incontri in due semestri, due lezioni per semestre. Alle dodici creature studiate si affiancano il lavoro sull’ambiente, i registri, il confronto in squadra e la tutela del territorio.')
 p.heading('Il sapere diventa giudizio')
 p.paragraph('L’aspetto aiuta a riconoscere; le abitudini aiutano a comprendere; le osservazioni permettono di scegliere. Una creatura familiare non è priva di bisogni e una creatura rara non vale più delle altre soltanto perché è difficile incontrarla.')
 p.box('Hogwarts · 1890','Il corso distingue ciò che si studia, ciò che si osserva e ciò che richiede una persona esperta. Le proprietà magiche non sono un invito a procurarsi materiali o a sperimentare interventi.')
 p.paragraph('Il custode affidabile non promette di risolvere ogni problema. Sa descriverlo con precisione, riconoscere il limite del proprio compito e chiedere la competenza adatta.',11)
 p.paragraph('Ambrose Thornwick',13,GREEN,True);add(p,'Prefazione')
 p=Leaf('Tabula Materiarum','Indice del volume','Sette annualità · Ventotto lezioni');add(p,'Indice del volume');SECTIONS.append(['Indice',2])
-p=Leaf('Cursus Septem Annorum','Il percorso delle due settimane','Quattro lezioni per ciascuna annualità')
-p.heading('Settimana I');p.paragraph('Primo incontro: introdurre il problema o la specie. Secondo incontro: sviluppare riconoscimento, ambiente e abitudini attraverso un confronto concreto.')
-p.heading('Settimana II');p.paragraph('Terzo incontro: approfondire comportamenti e responsabilità. Quarto incontro: applicare il metodo e raccogliere il ripasso dell’annualità.')
+p=Leaf('Cursus Septem Annorum','Il percorso dei due semestri','Quattro lezioni per ciascuna annualità')
+p.heading('Semestre 1 (Settimana 1)');p.paragraph('Primo incontro: introdurre il problema o la specie. Secondo incontro: sviluppare riconoscimento, ambiente e abitudini attraverso un confronto concreto.')
+p.heading('Semestre 2 (Settimana 2)');p.paragraph('Terzo incontro: approfondire comportamenti e responsabilità. Quarto incontro: applicare il metodo e raccogliere il ripasso dell’annualità.')
 p.box('Quindici minuti in aula','2 minuti per la domanda iniziale; 5 per spiegazione e nozioni; 5 per attività o dimostrazione; 3 per confronto e risposta ragionata.')
 p.heading('Tre pagine, un solo incontro');p.paragraph('Ogni lezione comprende spiegazione, nozioni e scheda per l’aula. Le tavole finali aiutano la consultazione; non introducono incontri aggiuntivi.')
-p.paragraph('Gli appunti sostengono studio e recupero. Dimostrazioni, verifiche e attività reali seguono le disposizioni della scuola.',11);add(p,'Il percorso delle due settimane')
+p.paragraph('Gli appunti sostengono studio e recupero. Dimostrazioni, verifiche e attività reali seguono le disposizioni della scuola.',11);add(p,'Il percorso dei due semestri')
 p=Leaf('Methodus','Il metodo del custode','Quattro passaggi da portare sul campo')
 for h,t in [('Identificare','Riconoscere la specie e le caratteristiche del singolo individuo. Un nome plausibile non basta quando gli indizi sono insufficienti.'),('Preparare','Chiarire compito, persone presenti, materiali e limiti dell’osservazione. Il luogo deve permettere anche di interrompere il lavoro.'),('Osservare e registrare','Annotare posizione, attività, condizioni e cambiamenti. Tenere distinti ciò che si è visto e la spiegazione che si propone.'),('Confrontare e decidere','Valutare i dati con il docente, senza forzare un contatto o un intervento per completare a ogni costo una dimostrazione.')]:p.heading(h);p.paragraph(t,11.5,leading=17)
 p.box('Il principio comune','Una scelta si giudica dai bisogni della creatura e dalle condizioni dell’incontro, non soltanto dall’intenzione di chi agisce.');add(p,'Il metodo del custode');SECTIONS.append(['Metodo',4])
@@ -110,12 +110,12 @@ for yi,y in enumerate(DATA['years']):
     p=Leaf('Anno '+ROMAN[yi],y['name'],'Annus '+['Primus','Secundus','Tertius','Quartus','Quintus','Sextus','Septimus'][yi],kind='divider')
     p.y+=36;p.parts.append(text(297.5,p.y,ROMAN[yi],100,GREEN,anchor='middle'));p.y+=60
     p.paragraph(y['goal'],16,GREEN,True,24)
-    p.box('L’annualità','Due settimane. Due lezioni ogni settimana. Quattro incontri, ciascuno con spiegazione, nozioni e lavoro in aula.')
+    p.box('L’annualità','Due semestri. Due lezioni per semestre. Quattro incontri, ciascuno con spiegazione, nozioni e lavoro in aula.')
     add(p,'Anno '+ROMAN[yi]+' · '+y['name']);SECTIONS.append([ROMAN[yi],len(PAGES)-1])
     ANNUAL.append((len(PAGES),year))
-    add(Leaf('Anno '+ROMAN[yi],'Il programma dell’anno','Due settimane · Quattro lezioni'))
+    add(Leaf('Anno '+ROMAN[yi],'Il programma dell’anno','Due semestri · Quattro lezioni'))
     for l in annual:
-        section=f"Anno {ROMAN[yi]} · Settimana {ROMAN[l['week']-1]}"
+        section=f"Anno {ROMAN[yi]} · Semestre {l['week']}"
         LESSON_POS[(year,l['meeting'])]=len(PAGES)+1
         p=Leaf(section,l['title'],l['subtitle'])
         p.parts.insert(3,text(52,72,f"LECTIO {l['meeting']} · SPIEGAZIONE",8,GOLD))
@@ -132,7 +132,7 @@ for yi,y in enumerate(DATA['years']):
         for i,step in enumerate(l['steps']):p.paragraph(f'{i+1}. '+step,11.5,leading=17)
         p.heading('Domanda di ripasso');p.paragraph(l['question'],11.5,leading=17)
         p.heading('Risposta ragionata');p.paragraph(l['answer'],11,leading=16)
-        if l['meeting']==4:p.paragraph('Concluso il ciclo di due settimane. '+('Si prosegue con l’anno '+ROMAN[year]+'.' if year<7 else 'Il percorso dei sette anni è concluso.'),9,GOLD)
+        if l['meeting']==4:p.paragraph('Concluso il ciclo di due semestri. '+('Si prosegue con l’anno '+ROMAN[year]+'.' if year<7 else 'Il percorso dei sette anni è concluso.'),9,GOLD)
         add(p);PAGES[-1]['title']=l['title']+' · Attività e ripasso'
 
 SECTIONS.append(['Cura',len(PAGES)])
@@ -183,7 +183,7 @@ p.heading('Proseguire');p.paragraph('Conservate il diario di campo, confrontate 
 p.paragraph('Professor Ambrose Thornwick · Hogwarts · MDCCCXC',11,GREEN,True)
 add(p,'Il consiglio del custode');SECTIONS.append(['Consiglio',len(PAGES)-1])
 p=Leaf('Finis','Prima comprendere.','Poi avvicinarsi.')
-p.y=370;p.paragraph('Sette annualità. Quattordici settimane. Ventotto lezioni per conoscere le creature, rispettarne gli ambienti e diventare custodi affidabili.',19,GREEN,True,29)
+p.y=370;p.paragraph('Sette annualità. Quattordici semestri. Ventotto lezioni per conoscere le creature, rispettarne gli ambienti e diventare custodi affidabili.',19,GREEN,True,29)
 p.y+=42;p.paragraph('Ambrose Thornwick',15,GREEN);p.paragraph('Hogwarts · MDCCCXC',10,GOLD);add(p,'Finis')
 name=f'page-{len(PAGES)+1:02}.svg';body='<rect width="595" height="842" fill="#1a2e1c"/>'
 for i in range(38):
@@ -195,16 +195,16 @@ def replace_leaf(index,p):
     (OUT/f'page-{index+1:02}.svg').write_text(p.finish(f'{index+1:02}'))
     PAGES[index]['text']=BOOK_TITLE+'\n'+'\n'.join(p.plain)
 for index,year in ANNUAL:
-    p=Leaf('Anno '+ROMAN[year-1],'Il programma dell’anno','Due settimane · Quattro lezioni')
+    p=Leaf('Anno '+ROMAN[year-1],'Il programma dell’anno','Due semestri · Quattro lezioni')
     for l in [l for l in DATA['lessons'] if l['year']==year]:
-        if l['meeting'] in [1,3]:p.heading('Settimana '+ROMAN[l['week']-1])
+        if l['meeting'] in [1,3]:p.heading('Semestre '+str(l['week']))
         p.row(f"Lezione {l['meeting']} · {l['title']}",str(LESSON_POS[(year,l['meeting'])]))
         p.paragraph(l['subtitle'],10,MUTED,True,15)
     p.box('Traguardo',DATA['years'][year-1]['goal']);p.paragraph('Le tre pagine di ogni lezione uniscono spiegazione, nozioni e confronto. Dopo il quarto incontro si passa all’annualità successiva.',11)
     replace_leaf(index,p)
 chapter_pages={c['title']:c['page'] for c in CHAPTERS}
 p=Leaf('Tabula Materiarum','Indice del volume','Sette annualità · Ventotto lezioni')
-for title in ['Prefazione','Il percorso delle due settimane','Il metodo del custode']+['Anno '+ROMAN[i]+' · '+y['name'] for i,y in enumerate(DATA['years'])]+['Gli strumenti del custode','Il diario di campo','Le classificazioni','Atlante · I','Lessico essenziale','Il consiglio del custode','Finis']:p.row(title,str(chapter_pages[title]))
+for title in ['Prefazione','Il percorso dei due semestri','Il metodo del custode']+['Anno '+ROMAN[i]+' · '+y['name'] for i,y in enumerate(DATA['years'])]+['Gli strumenti del custode','Il diario di campo','Le classificazioni','Atlante · I','Lessico essenziale','Il consiglio del custode','Finis']:p.row(title,str(chapter_pages[title]))
 p.paragraph('L’atlante contiene quattro tavole. La ricerca permette di trovare specie, argomenti e singole lezioni.',10,MUTED)
 replace_leaf(2,p)
 assert len(PAGES)==116,len(PAGES)
